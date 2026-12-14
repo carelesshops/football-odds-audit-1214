@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>竞彩5场赛前研判 2026-12-07</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f8;color:#1a1a1a;font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:14px}
+h1{font-size:21px;margin:0 0 4px} h2{font-size:16px;margin:0 0 8px}
+.sub{color:#888;font-size:12px;margin-bottom:14px}
+.intro{background:#fff;border-radius:12px;padding:14px;margin-bottom:14px;box-shadow:0 1px 3px #0000000d}
+.intro b{color:#c62828}
+.card{background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px #0000000d;border-left:4px solid #2e7d32}
+.card.mid{border-left-color:#f9a825} .card.low{border-left-color:#c62828}
+.card-h{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:#888}
+.num{font-weight:700;color:#333;font-size:13px}
+.lg{background:#eef3fb;color:#345;padding:1px 7px;border-radius:10px}
+.cut{margin-left:auto}
+.conf{padding:1px 7px;border-radius:10px;font-size:11px}
+.conf-高{background:#e8f5e9;color:#2e7d32} .conf-中{background:#fff8e1;color:#f57f17} .conf-低{background:#ffebee;color:#c62828}
+.teams{font-size:16px;font-weight:700;margin:7px 0}
+.vs{color:#bbb;font-weight:400;font-size:13px}
+.odds{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#555;background:#fafafa;border-radius:8px;padding:6px 9px}
+.ol{color:#999;margin-right:5px}
+.probs{display:flex;gap:12px;align-items:center;margin:8px 0;font-size:13px;flex-wrap:wrap}
+.pk{font-weight:700}
+.pick{margin-left:auto;background:#e8f5e9;color:#2e7d32;padding:2px 9px;border-radius:10px;font-weight:700}
+.score{font-size:13px;color:#333}
+.meta{font-size:11px;color:#999;margin-top:5px}
+.flag{display:inline-block;background:#fff3e0;color:#e65100;font-size:11px;padding:1px 7px;border-radius:10px;margin:5px 5px 0 0}
+.flag.hot{background:#c62828;color:#fff;font-weight:700}
+.reason{font-size:11px;color:#666;margin-top:6px;background:#fafafa;border-radius:6px;padding:5px 8px}
+.disclose{font-size:11px;color:#e65100;margin-top:6px;background:#fff8e1;border-radius:6px;padding:5px 8px}
+.evo{font-size:10px;color:#888;margin-top:4px}
+.sec{background:#fff;border-radius:12px;padding:14px;margin:14px 0;box-shadow:0 1px 3px #0000000d}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{text-align:left;padding:5px 6px;border-bottom:1px solid #eee} th{color:#888;font-weight:500}
+.foot{font-size:11px;color:#999;text-align:center;padding:16px 8px;line-height:1.7}
+</style></head><body><div class="wrap">
+<h1>竞彩 5 场赛前研判</h1>
+<div class="sub">2026-12-07 周一 · 数据截点 09:29</div>
+<div class="intro">
+<p><b>一句话结论：</b>5 场里模型给出主队方向 4 场、客队方向 1 场，<b>没有一场把平局列为首选</b>（平局单场概率 20–27%，三选一里从来不是最可能项）。真正要盯的是三场：<b>003 罗德兹</b>（领先仅 6.4pp，全批最接近，平局型风险高）、<b>001 威尼斯</b>（领先 12.5pp，平台字段防冷）、<b>004 塞维利亚</b>（领先 49.3pp，强热门，防翻车）。</p>
+<p><b>方法：</b>每场用「不让球 + 让球」两组赔率同时反推主客进球率（Shin 去水 → NB2/DC 比分矩阵 → 双约束拟合）。5 场 RMSE 0.006–0.011，解稳定。总进球按联赛历史基线参照，但<b>昨天复盘已证明 22 场样本下校准无统计可辨收益</b>，故本批不做机械平移，只列基线供参考。</p>
+<p><b>重要边界：</b>平台赔率 argmin 与我们模型方向在可比对的 4 场里<b>4 场全一致</b>——同源，都来自市场赔率，不是"双重验证"。平台 <code>predict_type</code> 有 <code>away</code>/<code>home/draw</code> 这类<b>双选防冷字段</b>，与 argmin 不是同一口径，字面不同≠方向相反。</p>
+<p><b>昨天复盘教训已应用：</b>①"低置信"分档只能防平局型冷门，防不住直胜型强热门翻车——所以 004 虽被列高置信，仍单独打"强热门观察"标签；②让球盘最低赔率是盘口结构（如 001/002/005 让球盘客胜赔率低），<b>不是方向信号</b>；③平局一场都没进首选是结构性必然，不是漏判。</p>
+</div>
+<div class="card mid">
+      <div class="card-h"><span class="num">周一001</span><span class="lg">意甲</span>
+        <span class="cut">21:50截止</span><span class="conf conf-中">中置信</span></div>
+      <div class="teams">威尼斯[20] <span class="vs">vs</span> 萨索洛[18]</div>
+      <div class="odds"><div><span class="ol">不让球</span>2.02/3.35/2.9</div><div><span class="ol">让球(主让1)</span>4.2/3.8/1.57</div></div>
+      <div class="probs"><span class="pk">主 43%</span><span>平 26%</span><span>客 31%</span>
+        <span class="pick">方向：主</span></div>
+      <div class="score">比分参考：1-1(12.5%) / 1-0(10.9%) / 0-1(8.9%)</div>
+      <div class="meta">总进球 2.56 · 大2.5 47%/大3.5 25% · 平台argmin=主 · 字段=away · λ=1.41/1.15 · 领先12.5pp</div>
+      <span class="flag">lead偏低12.5pp</span><span class="flag">平台pt=away防客队冷门</span><span class="flag">排名[20]主却低赔率需留意</span><div class="reason">三方同向主，但领先幅度小且平台提示客队冷门，方向为弱倾向；pt=away解读为防冷非方向相反。</div>
+    </div><div class="card ">
+      <div class="card-h"><span class="num">周一002</span><span class="lg">意甲</span>
+        <span class="cut">21:50截止</span><span class="conf conf-高">高置信</span></div>
+      <div class="teams">佛罗伦萨[16] <span class="vs">vs</span> 卡利亚里[12]</div>
+      <div class="odds"><div><span class="ol">不让球</span>1.51/3.75/4.75</div><div><span class="ol">让球(主让1)</span>2.56/3.45/2.18</div></div>
+      <div class="probs"><span class="pk">主 60%</span><span>平 23%</span><span>客 17%</span>
+        <span class="pick">方向：主</span></div>
+      <div class="score">比分参考：1-0(12.5%) / 2-0(11.3%) / 1-1(10.8%)</div>
+      <div class="meta">总进球 2.67 · 大2.5 50%/大3.5 28% · 平台argmin=主 · 字段=home · λ=1.81/0.86 · 领先37.2pp</div>
+      <span class="flag">直胜型强热门需平衡表述(教训6)</span><div class="reason">三方同向主、平台pt=home一致、RMSE全批最低，方向最稳；但仍不得写成承诺/稳。</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周一003</span><span class="lg">法乙</span>
+        <span class="cut">21:50截止</span><span class="conf conf-低">低置信</span></div>
+      <div class="teams">罗德兹[14] <span class="vs">vs</span> 兰斯[5]</div>
+      <div class="odds"><div><span class="ol">不让球</span>2.63/3.35/2.17</div><div><span class="ol">让球(主受让1)</span>1.51/4.0/4.4</div></div>
+      <div class="probs"><span class="pk">主 34%</span><span>平 26%</span><span>客 40%</span>
+        <span class="pick">方向：客</span></div>
+      <div class="score">比分参考：1-1(12.3%) / 0-1(9.7%) / 1-0(8.7%)</div>
+      <div class="meta">总进球 2.68 · 大2.5 50%/大3.5 28% · 平台argmin=客 · 字段=home/draw · λ=1.27/1.41 · 领先6.4pp</div>
+      <span class="flag">lead仅6.4pp全批最接近平局</span><span class="flag">平台pt=home/draw防主胜或平冷门</span><span class="flag">平局型风险高(平概率0.2586接近主0.3385)</span><div class="reason">三方同向客但优势极弱，平台明确提示防主/平冷门，方向客只能作弱参考；pt字段解读为防冷非方向相反。本批最高风险场。</div><div class="evo">进化继承：法乙/葡超平台样本偏薄，方向沿用同级联赛池继承参数，非无能力，仅不确定性较高。</div>
+    </div><div class="card mid">
+      <div class="card-h"><span class="num">周一004</span><span class="lg">西甲</span>
+        <span class="cut">21:50截止</span><span class="conf conf-中">中置信</span></div>
+      <div class="teams">塞维利亚[5] <span class="vs">vs</span> 马拉加[20]</div>
+      <div class="odds"><div><span class="ol">不让球</span>1.31/4.3/7.0</div><div><span class="ol">让球(主让1)</span>2.11/3.25/2.8</div></div>
+      <div class="probs"><span class="pk">主 69%</span><span>平 20%</span><span>客 10%</span>
+        <span class="pick">方向：主</span></div>
+      <div class="score">比分参考：1-0(15.5%) / 2-0(15.0%) / 3-0(9.7%)</div>
+      <div class="meta">总进球 2.52 · 大2.5 46%/大3.5 25% · 平台argmin=主 · 字段=home · λ=1.93/0.59 · 领先49.3pp</div>
+      <span class="flag hot">高领先强热门</span><span class="flag">直胜型强热门lead49.3pp翻车代价高(教训6)</span><span class="flag">联赛归属存疑(标西甲但排名组合疑似西乙,competition_name=null)</span><div class="reason">三方同向主且有双平台模型背书；不满足裸奔判据(缺验证条件不成立)。但lead全批最高属直胜型强热门，仍存在冷门可能，请理性看待。</div><div class="disclose">⚠ 联赛归属存疑：截图标西甲，但排名组合疑似西乙，平台无联赛字段可核验。本场方向按赔率计算不受影响，但不用西甲历史命中率背书。</div>
+    </div><div class="card mid">
+      <div class="card-h"><span class="num">周一005</span><span class="lg">葡超</span>
+        <span class="cut">21:50截止</span><span class="conf conf-中">中置信</span></div>
+      <div class="teams">阿尔维卡[9] <span class="vs">vs</span> 摩雷伦斯[10]</div>
+      <div class="odds"><div><span class="ol">不让球</span>1.72/3.25/4.0</div><div><span class="ol">让球(主让1)</span>3.5/3.35/1.81</div></div>
+      <div class="probs"><span class="pk">主 51%</span><span>平 27%</span><span>客 21%</span>
+        <span class="pick">方向：主</span></div>
+      <div class="score">比分参考：1-0(15.4%) / 1-1(12.4%) / 0-0(11.0%)</div>
+      <div class="meta">总进球 2.21 · 大2.5 38%/大3.5 18% · 平台无对应 · λ=1.41/0.80 · 领先23.9pp</div>
+      <span class="flag">无平台预测(缺交叉验证)</span><span class="flag">队名平台写阿维卡/录入阿尔维卡(译名差异)</span><span class="flag">mu_total=2.209全批最低</span><div class="reason">竞彩+模型两方一致主，无平台验证故agree_all=false(仅指三方不齐，非方向矛盾)；队名为标签差异不影响计算。</div><div class="disclose">⚠ 队名：平台写"阿维卡"、截图"阿尔维卡"为同一队译名差异；本场无平台预测，缺交叉验证。</div><div class="evo">进化继承：法乙/葡超平台样本偏薄，方向沿用同级联赛池继承参数，非无能力，仅不确定性较高。</div>
+    </div>
+<div class="sec">
+<h2>平台历史方向能力（本批5场均无直接背书）</h2>
+<p>平台全局主推命中率 53.8%（n=6913）对盲选 43.1% 有 +10.7pp 超额，但这是<strong>全量口径</strong>，不能直接套到本批 5 场。</p>
+<p>逐联赛看：意甲（001/002）、法乙（003）、葡超（005）在能力分层里<strong>没有足够样本记录</strong>；004 截图虽标西甲，但联赛归属存疑（排名组合疑似西乙、平台无联赛字段），<strong>故不用西甲 58.2%（n=842）的历史命中率为其背书</strong>。</p>
+<p>结论：本批 5 场方向<strong>全部只由赔率给出</strong>，不附带任何联赛历史命中背书。盲选基准 43.1% 仅供对照。</p>
+</div>
+<div class="sec">
+<h2>总进球参照系</h2>
+<p>5 场模型原始 μ 在 2.21–2.68 之间。对照平台历史基线（男足完赛样本）：</p>
+<table><tr><th>联赛</th><th>历史基线 μ</th><th>样本 n</th><th>来源</th></tr>
+<tr><td>西甲（004）</td><td>2.56</td><td>1934</td><td>自身样本</td></tr>
+<tr><td>意甲（001/002）</td><td>2.75</td><td>4354</td><td>借用 EU_TOP 池</td></tr>
+<tr><td>葡超（005）</td><td>2.75</td><td>4354</td><td>借用 EU_TOP 池</td></tr>
+<tr><td>法乙（003）</td><td>—</td><td>—</td><td>本地无完场样本，不设基线</td></tr></table>
+<p style="color:#888;font-size:12px">昨天复盘已证明：22 场样本下，按联赛基线平移校准在 MAE/RMSE 上无统计可辨收益（符号检验 p=1.0）。故本批<strong>不做机械平移</strong>，模型 μ 与基线并列供参考。法乙本地无完场样本，003 的总进球完全由赔率反推，参照价值最低。</p>
+</div>
+<div class="sec">
+<h2>质量审计裁决</h2>
+<p><b>采信（零阻塞，4项披露已落实）</b></p>
+<ul><li>无阻塞项</li></ul>
+</div>
+<div class="foot">
+数据为赛前赔率推演，非结果预测。所有概率为模型估计值，存在不确定性。<br>
+术语统一使用数据分析 / 研判 / 模型方向 / 总进球区间。<br>
+生成于 2026-12-07 09:29:05
+</div>
+</div></body></html>

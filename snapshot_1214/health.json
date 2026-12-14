@@ -1,0 +1,137 @@
+{
+  "ok": true,
+  "overall": "critical",
+  "checks": [
+    {
+      "label": "指数管道",
+      "status": "ok",
+      "detail": "最近1小时新增 431 条"
+    },
+    {
+      "label": "预测引擎",
+      "status": "warning",
+      "detail": "最近2小时新增 0 条"
+    },
+    {
+      "label": "结算系统",
+      "status": "critical",
+      "detail": "竞彩/北单待结算: 13 场 (最老 356.7h)（另有推迟/取消/腰斩 9 条待补赛, 不参与结算）"
+    },
+    {
+      "label": "同赔覆盖",
+      "status": "ok",
+      "detail": "57.3%"
+    },
+    {
+      "label": "联赛模型",
+      "status": "ok",
+      "detail": "14 个联赛覆盖"
+    },
+    {
+      "label": "数据库",
+      "status": "ok",
+      "detail": "19 连接"
+    },
+    {
+      "label": "AI模型",
+      "status": "ok",
+      "detail": "2425 活跃"
+    },
+    {
+      "label": "Agent引擎",
+      "status": "ok",
+      "detail": "正常 (0 分钟前)"
+    },
+    {
+      "label": "服务: agent_runtime_v2_service",
+      "status": "ok",
+      "detail": "active"
+    },
+    {
+      "label": "服务: cold_hunter",
+      "status": "ok",
+      "detail": "active"
+    },
+    {
+      "label": "服务: notifier",
+      "status": "ok",
+      "detail": "active"
+    },
+    {
+      "label": "服务: self_heal",
+      "status": "ok",
+      "detail": "active"
+    }
+  ],
+  "raw": {
+    "code": 0,
+    "data": {
+      "overall": "critical",
+      "checks": {
+        "odds_pipeline": {
+          "status": "ok",
+          "label": "指数管道",
+          "detail": "最近1小时新增 431 条"
+        },
+        "prediction": {
+          "status": "warning",
+          "label": "预测引擎",
+          "detail": "最近2小时新增 0 条"
+        },
+        "settlement": {
+          "status": "critical",
+          "label": "结算系统",
+          "detail": "竞彩/北单待结算: 13 场 (最老 356.7h)（另有推迟/取消/腰斩 9 条待补赛, 不参与结算）"
+        },
+        "odds_coverage": {
+          "status": "ok",
+          "label": "同赔覆盖",
+          "detail": "57.3%"
+        },
+        "league_models": {
+          "status": "ok",
+          "label": "联赛模型",
+          "detail": "14 个联赛覆盖"
+        },
+        "database": {
+          "status": "ok",
+          "label": "数据库",
+          "detail": "19 连接"
+        },
+        "ai_models": {
+          "status": "ok",
+          "label": "AI模型",
+          "detail": "2425 活跃"
+        },
+        "agent_engine": {
+          "status": "ok",
+          "label": "Agent引擎",
+          "detail": "正常 (0 分钟前)"
+        },
+        "agent_runtime_v2_service": {
+          "status": "ok",
+          "label": "服务: agent_runtime_v2_service",
+          "detail": "active"
+        },
+        "cold_hunter": {
+          "status": "ok",
+          "label": "服务: cold_hunter",
+          "detail": "active"
+        },
+        "notifier": {
+          "status": "ok",
+          "label": "服务: notifier",
+          "detail": "active"
+        },
+        "self_heal": {
+          "status": "ok",
+          "label": "服务: self_heal",
+          "detail": "active"
+        }
+      },
+      "database": "connected",
+      "redis": "connected",
+      "uptime_seconds": 3135220
+    }
+  }
+}

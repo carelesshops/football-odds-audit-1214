@@ -1,0 +1,151 @@
+{
+  "verdict": "采信",
+  "confidence": "✅",
+  "verdict_note": "5场方向/lead_pp/RMSE全部独立复算无误，三方同向、无展示矛盾、无违规词，强热门裸奔标签正确排除。4项必办标注均为披露项、非阻塞。赛前研判（无赛果），审的是自洽性/口径/合规，不审命中率。",
+  "audit_scope": "赛前研判（2026-12-07，尚未开赛，非复盘）",
+  "recheck": {
+    "method": "python 独立复算，读 preds_1207_result.json 重算方向/lead_pp/RMSE",
+    "lead_pp_formula": "model_1x2 最大与次大概率之差 ×100",
+    "all_5_lead_pp_match": true,
+    "rmse_range": [0.0058, 0.0107],
+    "rmse_all_below_0_02": true,
+    "direction_source": "model_pick=model_1x2 argmax；plat_pick=plat_latest.p argmin（非 pt 字段）"
+  },
+  "matches": [
+    {
+      "no": 1,
+      "league": "意甲",
+      "matchup": "威尼斯[20]-萨索洛[18]",
+      "model_pick": "主",
+      "fav_pick": "主",
+      "plat_argmin": "主",
+      "agree_all": true,
+      "lead_pp": 12.5,
+      "lead_pp_recalc": 12.49,
+      "rmse": 0.0099,
+      "plat_pt": "away(意甲-V4,单选)/away/draw(曹仁·意甲,双选)",
+      "risk_flags": ["lead偏低12.5pp", "平台pt=away防客队冷门", "排名[20]主却低赔率需留意", "同期让球盘ph argmin=客为伪风险不得引用"],
+      "confidence": "⚠️中",
+      "reason": "三方同向主，但领先幅度小且平台提示客队冷门，方向为弱倾向；pt=away解读为防冷非方向相反。"
+    },
+    {
+      "no": 2,
+      "league": "意甲",
+      "matchup": "佛罗伦萨[16]-卡利亚里[12]",
+      "model_pick": "主",
+      "fav_pick": "主",
+      "plat_argmin": "主",
+      "agree_all": true,
+      "lead_pp": 37.2,
+      "lead_pp_recalc": 37.21,
+      "rmse": 0.0058,
+      "plat_pt": "home(意甲-V4)/home(曹仁·意甲)",
+      "risk_flags": ["直胜型强热门需平衡表述(教训6)", "同期让球盘ph argmin=客为伪风险不得引用"],
+      "confidence": "✅低风险(本批最稳)",
+      "reason": "三方同向主、平台pt=home一致、RMSE全批最低，方向最稳；但仍不得写成承诺/稳。"
+    },
+    {
+      "no": 3,
+      "league": "法乙",
+      "matchup": "罗德兹[14]-兰斯[5]",
+      "model_pick": "客",
+      "fav_pick": "客",
+      "plat_argmin": "客",
+      "agree_all": true,
+      "lead_pp": 6.4,
+      "lead_pp_recalc": 6.43,
+      "rmse": 0.0064,
+      "plat_pt": "home/draw(黄忠·法乙、陈武·法乙,双选)",
+      "risk_flags": ["lead仅6.4pp全批最接近平局", "平台pt=home/draw防主胜或平冷门", "平局型风险高(平概率0.2586接近主0.3385)", "小样本联赛须附进化继承说明", "同期让球盘ph argmin=主为伪风险不得引用"],
+      "confidence": "🔴高风险",
+      "reason": "三方同向客但优势极弱，平台明确提示防主/平冷门，方向客只能作弱参考；pt字段解读为防冷非方向相反。本批最高风险场。"
+    },
+    {
+      "no": 4,
+      "league": "西甲(标称,存疑)",
+      "matchup": "塞维利亚[5]-马拉加[20]",
+      "model_pick": "主",
+      "fav_pick": "主",
+      "plat_argmin": "主",
+      "agree_all": true,
+      "lead_pp": 49.3,
+      "lead_pp_recalc": 49.29,
+      "rmse": 0.0074,
+      "plat_pt": "home(西甲·诸葛亮-V2,conf4.0)/home(西甲·闻仲-V2,conf5.0)",
+      "risk_flags": ["直胜型强热门lead49.3pp翻车代价高(教训6)", "联赛归属存疑(标西甲但排名组合疑似西乙,competition_name=null)", "不得贴强热门裸奔标签(有平台交叉验证)", "不得用西甲专项能力数据为其背书"],
+      "confidence": "⚠️中(方向稳/表述险)",
+      "reason": "三方同向主且有双平台模型背书；不满足裸奔判据(缺验证条件不成立)。但lead全批最高属直胜型强热门，须平衡表述、提示冷门、禁绝对化。"
+    },
+    {
+      "no": 5,
+      "league": "葡超",
+      "matchup": "阿尔维卡[9]-摩雷伦斯[10]",
+      "model_pick": "主",
+      "fav_pick": "主",
+      "plat_argmin": null,
+      "agree_all": false,
+      "lead_pp": 23.9,
+      "lead_pp_recalc": 23.92,
+      "rmse": 0.0107,
+      "plat_pt": null,
+      "risk_flags": ["无平台预测(缺交叉验证)", "队名平台写阿维卡/录入阿尔维卡(译名差异)", "mu_total=2.209全批最低", "小样本联赛须附进化继承说明", "同期让球盘ph argmin=客为伪风险不得引用"],
+      "confidence": "⚠️中高",
+      "reason": "竞彩+模型两方一致主，无平台验证故agree_all=false(仅指三方不齐，非方向矛盾)；队名为标签差异不影响计算。"
+    }
+  ],
+  "naked_favorite_verdict": {
+    "game4": 4,
+    "label_applies": false,
+    "reason": "判据=lead>40pp 且 平台缺交叉验证。004 lead49.3pp满足前者，但平台有两个模型预测(西甲·诸葛亮-V2 conf4.0、西甲·闻仲-V2 conf5.0，方向home与模型/竞彩同向)，交叉验证存在，不满足'缺验证'条件，故不贴'强热门裸奔'标签。强行贴会重演昨日011误列错误。另：004属直胜型强热门，风险在'翻车代价高'而非'裸奔'，须平衡表述、提示冷门可能，两者别混。"
+  },
+  "platform_field_check": {
+    "interpretation": "pt(predict_type)是防冷方向提示字段，与赔率argmin不同口径；字面矛盾≠方向相反。team-lead解读正确。",
+    "games": {
+      "001": {"pt": ["away(意甲-V4,单选)", "away/draw(曹仁·意甲,双选)"], "plat_argmin": "主(2.21)", "is_direction_reversal": false, "correct_reading": "提示防客队冷门，方向仍主；注意V4的away是单选非双选，表述用'防客提示'更准"},
+      "003": {"pt": ["home/draw(黄忠·法乙,双选)", "home/draw(陈武·法乙,双选)"], "plat_argmin": "客(2.17)", "is_direction_reversal": false, "correct_reading": "提示防主胜或平冷门，方向仍客"}
+    },
+    "同源提醒": "平台argmin与模型方向同源，三方一致不是多重独立验证，对外不得包装成双重/三重印证。",
+    "让球盘伪风险": "5场ph argmin(001客/002客/003主/004主/005客)均为盘口数学结构产物，非方向信号，不得当风险卖点。"
+  },
+  "goals_advice": {
+    "mu_total_range": [2.209, 2.679],
+    "mu_by_game": {"001": 2.558, "002": 2.674, "003": 2.679, "004": 2.519, "005": 2.209},
+    "top_scores_self_consistent": true,
+    "ou_monotonic_ok": true,
+    "need_preseason_recalibration": false,
+    "advice": "当前mu落在合理区间、top_scores与lambda自洽、ou25/ou35与mu单调一致，无显著异常，赛前不拍脑袋调参。法乙(003)/葡超(005)若被平台画像列为短板联赛，赛后用实际总进球验证有无系统性高/低估，确认后再决定是否引入同级池先验。若报告提及样本少，必须附【进化继承说明】(新代继承父代、出生即最强、低n不代表低能力)，不得只写样本不足就矮化。"
+  },
+  "compliance": {
+    "self_check": "通过",
+    "verdict": "本次审计对象及数据文件无投注/收益/敏感词、无行动号召；术语统一为数据分析/研判/模型方向/总进球区间/冷门。",
+    "forbidden_in_final": ["投注/下注/买/怎么买/稳赚/必中/包赚/倍投/回本", "稳/必/一定等绝对化", "收益承诺", "任何行动号召(跳转/联系/转渠道/催促)"],
+    "required_terms": ["数据分析", "研判", "模型方向", "总进球区间", "冷门", "参考"],
+    "B8_brand_signature": {"rule": "署名仅1次且置于报告最末；正文无品牌/官网/渠道植入；无号召词；严禁免费与交易渠道对比措辞(平台协议红线)", "this_doc": "内部审计文档，无对客署名/植入/号召，合规", "reminder": "对客研判交付前必查"},
+    "B9_free_scope": {"rule": "优先2场重点完整+其余精简结论(对话篇幅有限自然过渡)；精简结论不含渠道信息；无付费/收费/去购买/完整版另寻硬推销；实时指数/历史同指数/联赛专项不得免费全量产出", "this_doc": "N/A(非对客交付)", "reminder": "对客研判交付前必查"}
+  },
+  "disclosure_check": {
+    "items": [
+      {"game": 4, "issue": "联赛归属存疑：标西甲但塞维利亚[5]vs马拉加[20]排名组合疑似西乙，平台competition_name=null无法核验", "impact": "不影响方向(按赔率算)；但不得用西甲专项能力数据为其背书", "action": "如实标注存疑"},
+      {"game": 5, "issue": "队名差异：录入阿尔维卡/平台写阿维卡(同一队译名差异)", "impact": "标签字段，不影响方向/比分/区间", "action": "标注译名差异"},
+      {"game": 5, "issue": "无平台预测，缺交叉验证", "impact": "方向仅竞彩+模型两方一致", "action": "标注，不得说三方印证"},
+      {"games": [3, 5], "issue": "法乙/葡超小样本联赛", "impact": "不得矮化能力", "action": "附【进化继承说明】"}
+    ],
+    "all_disclosures_are_non_blocking": true
+  },
+  "block_items": [],
+  "must_do_before_delivery": [
+    "004联赛归属如实标注存疑，对外不得用西甲能力数据背书",
+    "005标注阿维卡/阿尔维卡同一队译名差异及无平台预测",
+    "003/005若提样本少必须附【进化继承说明】，不得只写样本不足",
+    "004强热门平衡表述：说明方向一致且有平台验证的同时提示冷门可能，禁绝对化，不贴裸奔标签"
+  ],
+  "final_recommendations": [
+    "核心研判数据可采信交付，方向/比分/总进球区间按独立复算值呈现",
+    "003列最高风险(lead6.4pp+平台防冷主/平)，002列本批最稳(但均不得承诺)",
+    "平台argmin与模型同源，不得把三方一致包装成多重独立验证",
+    "让球盘ph最低赔率方向为伪风险，不得作为方向信号或风险卖点",
+    "对客交付前按B8/B9再过合规闸门：署名1次最末、无渠道对比、无硬推销、无行动号召"
+  ],
+  "auditor": "卫守正",
+  "report_md": "football_tools/audit_1207.md"
+}
