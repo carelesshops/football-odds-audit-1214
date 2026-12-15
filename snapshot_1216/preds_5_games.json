@@ -1,0 +1,108 @@
+{
+ "26146662": [
+  {
+   "id": 1483947,
+   "match_id": 26146662,
+   "home_team": "水晶宫",
+   "away_team": "桑德兰",
+   "league": "",
+   "model_name": "世界杯·司马懿",
+   "predict_type": "home",
+   "home_predict": 2.05,
+   "draw_predict": 3.32,
+   "away_predict": 3.5,
+   "confidence": 5.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:16:52.904692",
+   "status": "pending"
+  }
+ ],
+ "26144936": [
+  {
+   "id": 1481574,
+   "match_id": 26144936,
+   "home_team": "鹿岛鹿角",
+   "away_team": "町田泽维亚",
+   "league": "日本职业足球甲级联赛（J1）",
+   "model_name": "日职专精-669",
+   "predict_type": "away/draw",
+   "home_predict": 2.5,
+   "draw_predict": 3.1,
+   "away_predict": 2.7,
+   "confidence": 5.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-13 18:37:10.150733",
+   "status": "pending"
+  }
+ ],
+ "26144935": [
+  {
+   "id": 1481578,
+   "match_id": 26144935,
+   "home_team": "大阪钢巴",
+   "away_team": "柏太阳神",
+   "league": "日本职业足球甲级联赛（J1）",
+   "model_name": "日职专精-669",
+   "predict_type": "away",
+   "home_predict": 3.7,
+   "draw_predict": 3.7,
+   "away_predict": 1.85,
+   "confidence": 4.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-13 18:37:31.173833",
+   "status": "pending"
+  },
+  {
+   "id": 1483979,
+   "match_id": 26144935,
+   "home_team": "大阪钢巴",
+   "away_team": "柏太阳神",
+   "league": "日本职业足球甲级联赛（J1）",
+   "model_name": "赵云·日职",
+   "predict_type": "away",
+   "home_predict": 3.7,
+   "draw_predict": 3.7,
+   "away_predict": 1.85,
+   "confidence": 3.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 12:14:25.204140",
+   "status": "pending"
+  }
+ ],
+ "26146663": [
+  {
+   "id": 1483961,
+   "match_id": 26146663,
+   "home_team": "利物浦",
+   "away_team": "AFC伯恩茅斯",
+   "league": "",
+   "model_name": "西甲·关胜",
+   "predict_type": "home",
+   "home_predict": 1.85,
+   "draw_predict": 3.75,
+   "away_predict": 3.75,
+   "confidence": 4.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:34:28.154316",
+   "status": "pending"
+  }
+ ],
+ "26145153": [
+  {
+   "id": 1483968,
+   "match_id": 26145153,
+   "home_team": "那不勒斯",
+   "away_team": "佛罗伦萨",
+   "league": "意大利杯",
+   "model_name": "乐进·意大利杯",
+   "predict_type": "away/draw",
+   "home_predict": 1.75,
+   "draw_predict": 3.8,
+   "away_predict": 4.1,
+   "confidence": 3.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:35:41.924442",
+   "status": "pending"
+  }
+ ]
+}
