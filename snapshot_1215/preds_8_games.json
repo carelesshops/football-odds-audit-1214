@@ -1,0 +1,178 @@
+{
+ "26144871": [
+  {
+   "id": 1483904,
+   "match_id": 26144871,
+   "home_team": "唐卡斯特",
+   "away_team": "牛津联",
+   "league": "英格兰甲级联赛",
+   "model_name": "凌统·英甲",
+   "predict_type": "away",
+   "home_predict": 2.8,
+   "draw_predict": 3.58,
+   "away_predict": 2.2,
+   "confidence": 3.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:11:50.584707",
+   "status": "pending"
+  }
+ ],
+ "26144873": [
+  {
+   "id": 1483902,
+   "match_id": 26144873,
+   "home_team": "彼得堡联",
+   "away_team": "诺茨郡",
+   "league": "英格兰甲级联赛",
+   "model_name": "凌统·英甲",
+   "predict_type": "home",
+   "home_predict": 2.12,
+   "draw_predict": 3.5,
+   "away_predict": 2.97,
+   "confidence": 4.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:11:45.838176",
+   "status": "pending"
+  }
+ ],
+ "26144765": [
+  {
+   "id": 1483824,
+   "match_id": 26144765,
+   "home_team": "阿德莱德联",
+   "away_team": "布里斯班狮吼",
+   "league": "澳大利亚足球超级联赛",
+   "model_name": "司马懿·澳大利亚超",
+   "predict_type": "away/draw",
+   "home_predict": 2.17,
+   "draw_predict": 3.7,
+   "away_predict": 2.9,
+   "confidence": 4.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 02:45:35.410600",
+   "status": "pending"
+  },
+  {
+   "id": 1483088,
+   "match_id": 26144765,
+   "home_team": "阿德莱德联",
+   "away_team": "布里斯班狮吼",
+   "league": "澳大利亚足球超级联赛",
+   "model_name": "澳大利亚超专精-蒙古超·进化V2",
+   "predict_type": "away",
+   "home_predict": 2.17,
+   "draw_predict": 3.7,
+   "away_predict": 2.9,
+   "confidence": 3.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-14 13:13:33.585778",
+   "status": "pending"
+  }
+ ],
+ "26144870": [
+  {
+   "id": 1483952,
+   "match_id": 26144870,
+   "home_team": "科尔切斯特联",
+   "away_team": "维尔港",
+   "league": "英格兰乙级联赛",
+   "model_name": "英乙·孟达-V2",
+   "predict_type": "away",
+   "home_predict": 2.62,
+   "draw_predict": 3.21,
+   "away_predict": 2.48,
+   "confidence": 4.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:18:46.479584",
+   "status": "pending"
+  },
+  {
+   "id": 1483907,
+   "match_id": 26144870,
+   "home_team": "科尔切斯特联",
+   "away_team": "维尔港",
+   "league": "英格兰乙级联赛",
+   "model_name": "英乙专精-294",
+   "predict_type": "away",
+   "home_predict": 2.62,
+   "draw_predict": 3.21,
+   "away_predict": 2.48,
+   "confidence": 3.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:12:09.539376",
+   "status": "pending"
+  }
+ ],
+ "26146660": [
+  {
+   "id": 1483915,
+   "match_id": 26146660,
+   "home_team": "曼彻斯特城",
+   "away_team": "布拉德福德城",
+   "league": "",
+   "model_name": "世界杯·花荣",
+   "predict_type": "home",
+   "home_predict": 1.11,
+   "draw_predict": 9.5,
+   "away_predict": 18.0,
+   "confidence": 6.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:14:17.537908",
+   "status": "pending"
+  }
+ ],
+ "26144867": [
+  {
+   "id": 1483906,
+   "match_id": 26144867,
+   "home_team": "邓弗姆林",
+   "away_team": "摩顿",
+   "league": "苏格兰冠军联赛",
+   "model_name": "马超·苏冠",
+   "predict_type": "home",
+   "home_predict": 1.28,
+   "draw_predict": 5.0,
+   "away_predict": 9.3,
+   "confidence": 7.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:12:09.471237",
+   "status": "pending"
+  }
+ ],
+ "26144872": [
+  {
+   "id": 1483905,
+   "match_id": 26144872,
+   "home_team": "巴恩斯利",
+   "away_team": "米尔顿凯恩斯",
+   "league": "英格兰甲级联赛",
+   "model_name": "凌统·英甲",
+   "predict_type": "away",
+   "home_predict": 2.49,
+   "draw_predict": 3.7,
+   "away_predict": 2.47,
+   "confidence": 3.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:12:09.366295",
+   "status": "pending"
+  }
+ ],
+ "26145037": [
+  {
+   "id": 1483901,
+   "match_id": 26145037,
+   "home_team": "博洛尼亚",
+   "away_team": "巴勒莫",
+   "league": "意大利杯",
+   "model_name": "于禁·意大利杯",
+   "predict_type": "away/draw",
+   "home_predict": 1.56,
+   "draw_predict": 4.0,
+   "away_predict": 5.3,
+   "confidence": 4.0,
+   "actual_result": null,
+   "predicted_at": "2026-12-15 10:11:45.841684",
+   "status": "pending"
+  }
+ ]
+}
