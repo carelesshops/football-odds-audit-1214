@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-15T21:55:00+08:00",
+  "batch": "2026-12-16 竞彩5场",
+  "skill_sources": {
+    "football-data": "machina-sports/sports-skills v0.45.4（本地安装）",
+    "betting": "machina-sports/sports-skills betting.devig(method=shin)"
+  },
+  "shin_crosscheck": {
+    "source_file": "skill_crosscheck_1216.json",
+    "n_odds_sets": 10,
+    "all_match": true,
+    "max_abs_prob_diff": 4.7e-07,
+    "interpretation": "10组赔率（5场×不让球/让球）公平概率、Shin z、overround 逐项一致；偏差仅在CLI六位小数舍入量级。新技能可作为本地引擎的独立算法互校层。"
+  },
+  "football_data_coverage_probe": [
+    {
+      "command": "football get_competitions",
+      "result": "OK",
+      "evidence": "返回 premier-league / la-liga / bundesliga / serie-a 等联赛清单"
+    },
+    {
+      "command": "football search_team --query=Crystal Palace",
+      "result": "TIMEOUT",
+      "evidence": "运行 4 分 23 秒无任何输出，已终止；底层 ESPN 实时端点在当前网络不可达"
+    },
+    {
+      "command": "football search_team --query=Napoli",
+      "result": "NOT_REACHED",
+      "evidence": "前序命令阻塞，未执行"
+    },
+    {
+      "command": "football get_daily_schedule --date=2026-12-16",
+      "result": "NOT_REACHED",
+      "evidence": "前序命令阻塞，未执行"
+    }
+  ],
+  "independent_data_claim": "本批次新技能的实时结构化数据层（Elo/H2H/积分/赛程）未取得可用证据，一律标注未覆盖/不可核验；不引用记忆或估算数据。可验证的新技能贡献仅限 Shin 去水算法互校（10/10 一致）。",
+  "compliance_note": "所有结论为数据分析，不含任何交易类表述；平台 conf 为未校准自评，不据其升格。"
+}
