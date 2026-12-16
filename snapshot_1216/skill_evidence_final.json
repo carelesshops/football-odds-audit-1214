@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-16T20:07:00+08:00",
+  "board": "20:02 终盘（21:50 截止 5 场：003/004/005/006/007）",
+  "skill": "machina-sports/sports-skills v0.45.4",
+  "layer": "独立算法互校层（非独立数据源验证）",
+  "coverage": {
+    "betting.devig(method=shin)": {
+      "status": "可用",
+      "note": "8 组赔率（3 场双盘口各 2 组 + 2 场仅让球各 1 组）去水与本地 goals_engine_v2.shin_devig 逐项一致，详见 skill_crosscheck_1216_final.json"
+    },
+    "football-data.search_team": {
+      "status": "未覆盖",
+      "note": "实时端点在 13:50 临场版两轮尝试均超时（4分23秒 / 30秒），本终盘版不再重试；Elo/H2H/积分未取得，如实标注空值，未编造"
+    },
+    "football-data.get_daily_schedule": {
+      "status": "未覆盖",
+      "note": "同上，未取得独立赛前数据"
+    }
+  },
+  "platform_snapshot": {
+    "file": "platform_capability_final.json",
+    "captured_at": "2026-12-16T20:06:41+08:00",
+    "blind_home_pct": 43.1,
+    "global_primary": 53.9,
+    "scale": {
+      "总模型数": 12908, "活跃模型数": 2413, "覆盖联赛数": 101,
+      "累计已结算_当前窗口": 7133, "累计已结算_全量": 54510,
+      "历史同指数样本": 1211967, "统计窗口天": 365
+    },
+    "note": "优势层以 Wilson95% 下界 > 盲选基准判定；本批 5 场所属赛事（杯赛/英联赛杯/意大利杯/荷兰杯）均无大样本优势层，命中率不可核验"
+  },
+  "integrity": "所有未取字段均标注未覆盖，未引用任何记忆值或估算值填补"
+}

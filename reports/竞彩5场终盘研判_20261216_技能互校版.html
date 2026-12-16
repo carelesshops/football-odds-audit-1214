@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>竞彩5场终盘数据研判·技能互校版 2026-12-16</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f8;color:#1a1a1a;font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:840px;margin:0 auto;padding:14px}
+h1{font-size:21px;margin:0 0 4px} h2{font-size:16px;margin:0 0 8px}
+.sub{color:#888;font-size:12px;margin-bottom:14px}
+.sec{background:#fff;border-radius:12px;padding:14px;margin-bottom:14px;box-shadow:0 1px 3px #0000000d}
+.sec h2{border-left:4px solid #c62828;padding-left:8px}
+.card{background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px #0000000d;border-left:4px solid #2e7d32}
+.card.mid{border-left-color:#f9a825} .card.low{border-left-color:#e65100} .card.novalue{border-left-color:#9e9e9e;background:#fafafa}
+.card-h{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:12px;color:#888}
+.num{font-weight:700;color:#333;font-size:13px}
+.lg{background:#eef3fb;color:#345;padding:1px 7px;border-radius:10px}
+.cut{margin-left:auto}
+.conf{padding:1px 7px;border-radius:10px;font-size:11px}
+.conf-中{background:#fff8e1;color:#f57f17} .conf-低{background:#ffebee;color:#c62828}
+.conf-观察级{background:#fce4ec;color:#ad1457} .conf-不可辨识{background:#e0e0e0;color:#424242}
+.flag{background:#fff3e0;color:#e65100;font-size:11px;padding:1px 7px;border-radius:10px}
+.teams{font-size:16px;font-weight:700;margin:7px 0}
+.vs{color:#bbb;font-weight:400;font-size:13px}
+.probs{display:flex;gap:12px;align-items:center;margin:8px 0;font-size:13px;flex-wrap:wrap}
+.na{color:#9e9e9e}.pick{margin-left:auto;background:#e8f5e9;color:#2e7d32;padding:2px 9px;border-radius:10px;font-weight:700}
+.score{font-size:13px;color:#333;margin:2px 0}
+.note{font-size:12px;color:#666;margin-top:6px}
+.meta{font-size:11px;color:#999;margin-top:6px}
+.tagline{margin-top:6px}
+.tg{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;margin:3px 5px 0 0}
+.tg.trend{background:#e3f2fd;color:#1565c0} .tg.risk{background:#fff3e0;color:#e65100}
+.novalue-box{background:#eee;border-left:3px solid #9e9e9e;padding:8px 10px;border-radius:6px;font-size:12px;color:#555;margin:8px 0}
+.hl{background:#fff8e1;border-left:3px solid #f9a825;padding:8px 10px;border-radius:6px;font-size:12px;color:#664d00}
+.warn{background:#ffebee;border-left:3px solid #c62828;padding:8px 10px;border-radius:6px;font-size:12px;color:#8e0000}
+.okbox{background:#e8f5e9;border-left:3px solid #2e7d32;padding:8px 10px;border-radius:6px;font-size:12px;color:#1b5e20}
+table{width:100%;border-collapse:collapse;font-size:11px;margin-top:8px}
+th,td{border:1px solid #e8e8e8;padding:4px 6px;text-align:left} th{background:#fafafa;color:#555}
+td.ok{color:#2e7d32;font-weight:600}
+.mrow{display:flex;gap:8px;font-size:12px;padding:6px 0;border-bottom:1px solid #f2f2f2}
+.mrole{flex:0 0 84px;color:#1565c0;font-weight:600}.mtext{flex:1;color:#555}
+.foot{font-size:11px;color:#999;text-align:center;padding:16px 8px;line-height:1.7}
+.brand{font-size:11px;color:#aaa;text-align:center;padding:0 8px 18px}
+</style></head><body><div class="wrap">
+<h1>竞彩 5 场 · 20:02 终盘数据研判 <span style="font-size:13px;color:#c62828">技能互校版</span></h1>
+<div class="sub">2026-12-16 周三 · 21:50 统一截止 · 生成 20:10 · 赛前数据分析</div>
+
+<div class="sec"><h2>① 一句话结论</h2><p><b>20:02终盘5场：场4双约束拟合可用、场5因盘口反转与场6因张力持续加剧降级为观察级；场3巴黎、场7埃因霍温不让球未开售仅让球深盘，总进球与方向不可辨识，依规拒绝给结论。全场为概率分布的数据研判，不承诺赛果。</b></p>
+<div class="warn"><b>⛔ 两场不给结论：</b>周三003 巴黎圣日耳曼 vs 马姆洛迪、周三007 埃因霍温 vs 维迪斯——不让球未开售，只有让球深盘（-2/-3）。单让球约束只锁定净胜球差，多个不同总进球 μ 都能拟合出相近让球概率，属<b>欠定不可辨识</b>。本报告对这两场不出具方向、比分与总进球区间，严禁事后回填。</div>
+<div class="hl"><b>⚠️ 场6 盘口张力持续加剧：</b>那不勒斯不让球主胜 1.58→1.47→1.45 持续走热，但让球客受让 2.04→2.20→2.26 反向走冷；双约束 RMSE 由昨晚 0.0082 → 13:50 的 0.0208 → 终盘 <b>0.0241</b>，两盘口隐含强度背离。该场降级为参考，不与其他场次同权。</div>
+<div class="hl"><b>⚠️ 场5 盘口反转：</b>利物浦不让球客胜 3.77→3.46、让球客受让 1.86→1.78 双双走热，引擎客胜由 22% 升至 25%，主队方向降温——本版最显著的方向变化。</div>
+</div>
+
+<div class="sec"><h2>② 能力分层画像（本次 20:06 实时调用）</h2>
+<div class="okbox"><b>优势层</b>（Wilson 95% 下界 &gt; 盲选基准 43.1%）——我们真正擅长的联赛：<br>
+盲选主胜基准 <b>43.1%</b> · 全局主推命中率 <b>53.9%</b>。<br>
+规模证据：覆盖 101 个联赛 · 模型总量 12908 · 累计已结算 54510 场 · 历史同指数样本 1211967。</div>
+<table><tr><th>优势层联赛</th><th>命中率</th><th>样本 n</th><th>Wilson 下界</th><th>超额 pp</th></tr><tr><td>国际友谊赛</td><td>62.7%</td><td>834</td><td>59.4%</td><td class="ok">+19.6pp</td></tr><tr><td>斯洛伐克丙组</td><td>70.9%</td><td>55</td><td>57.9%</td><td class="ok">+27.8pp</td></tr><tr><td>西班牙甲级联赛</td><td>57.8%</td><td>888</td><td>54.5%</td><td class="ok">+14.7pp</td></tr><tr><td>捷克丁组联赛</td><td>64.0%</td><td>86</td><td>53.4%</td><td class="ok">+20.9pp</td></tr><tr><td>土耳其乙级联赛</td><td>63.3%</td><td>79</td><td>52.3%</td><td class="ok">+20.2pp</td></tr><tr><td>泰国乙级联赛</td><td>62.8%</td><td>86</td><td>52.2%</td><td class="ok">+19.7pp</td></tr></table>
+<p style="font-size:12px;color:#666;margin-top:8px">一句话总结：优势层覆盖多个联赛、命中率显著高于盲选基准；<b>但本批 5 场所属赛事（杯赛 / 英联赛杯 / 意大利杯 / 荷兰杯）均无大样本优势层</b>，命中率不可核验，一律按观察级处理，不套用其他联赛命中率。</p>
+<p style="font-size:12px;color:#e65100">进化继承说明：平台模型由 Life Engine 持续自进化，新代进化体能力继承自父代，低 n 不代表低能力；但本期无对应赛事的可核验画像，故不作能力主张。</p>
+</div>
+
+<div class="sec"><h2>③ 5 场研判卡片</h2></div>
+<div class="card novalue">
+      <div class="card-h"><span class="num">周三003</span><span class="lg">杯赛（图内未明示具体赛事）</span>
+        <span class="cut">21:50截止</span><span class="conf conf-不可辨识">不可辨识</span></div>
+      <div class="teams">巴黎圣日耳曼 <span class="vs">vs</span> 马姆洛迪</div>
+      <div class="probs"><span class="na">不让球未开售 · 不给1X2方向</span><span class="pick">不给方向（不让球未开售）</span></div>
+      <div class='novalue-box'>⛔ 单让球约束只锁定净胜球差，总进球水位不可辨识。诊断显示多组不同 μ 下让球误差均接近零，故不出具比分、总进球区间与胜平负方向。此处刻意留空，严禁事后回填。</div>
+      <div class="score">让球盘（主-2让球）：主 50.9% / 平 21.4% / 客 27.7%</div>
+      <div class="tagline"><span class="tg trend">信号：仅-2让球盘，主胜1.84→1.78走热、客胜2.9→3.11走冷</span><span class="tg risk">风险：单约束深盘总进球不可辨识；诊断 μ=3.5/4.0/4.5 让球误差 0.034/0.020/0.0085 均极小，λ绝对值不可信，严禁事后回填方向</span></div>
+      <div class="note">不让球未开售；仅-2让球盘。较13:50临场盘主胜1.84→1.78走热、客胜2.9→3.11走冷。跨洲对阵无不让球约束，总进球与不让球方向不可辨识</div>
+      <div class="meta">λ=3.13/0.45（绝对值不可信） · 诊断 μ=3.0:err=0.02535 · μ=3.5:err=0.00312 · μ=4.0:err=0.0155 · μ=4.5:err=0.03144</div>
+    </div><div class="card mid">
+      <div class="card-h"><span class="num">周三004</span><span class="lg">英联赛杯</span>
+        <span class="cut">21:50截止</span><span class="conf conf-中">中</span></div>
+      <div class="teams">水晶宫 <span class="vs">vs</span> 桑德兰</div>
+      <div class="probs"><span>主 45.6%</span><span>平 31.0%</span><span>客 23.4%</span><span class="pick">平局方向参考（平31%）</span></div>
+      <div class='score'><b>比分参考：</b>1-0(17.5%) / 0-0(15.2%) / 1-1(12.8%) / 0-1(11.2%)</div><div class='score'>总进球 μ=1.88 · 主区间 1-2球（55.6%） · ≥3球 29.1%</div>
+      <div class="score">让球盘（主-1让球）：主 19.6% / 平 26.0% / 客 54.4%</div>
+      <div class="tagline"><span class="tg trend">信号：不让球平赔3.10→2.95→2.88持续走低、客赔升3.65，平局升温</span><span class="tg risk">风险：μ终盘1.88较13:50的1.98再下移、1-2球收敛；0球闷平尾部约14%；让-1最低赔率为受让方结构非方向信号</span></div>
+      <div class="note">较13:50临场盘不让球1.96/2.95/3.45→1.93/2.88/3.65（主胜与平赔齐降、客赔升）；让球客受让1.63→1.65</div>
+      <div class="meta">λ=1.15/0.73 · RMSE=0.0079 · 领先 14.6pp</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周三005</span><span class="lg">英联赛杯</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span></div>
+      <div class="teams">利物浦 <span class="vs">vs</span> 伯恩茅斯</div>
+      <div class="probs"><span>主 50.0%</span><span>平 25.4%</span><span>客 24.6%</span><span class="pick">客队方向参考（客25%，较13:50升3pp）</span></div>
+      <div class='score'><b>比分参考：</b>1-1(12.1%) / 1-0(11.9%) / 2-1(9.4%) / 2-0(9.3%)</div><div class='score'>总进球 μ=2.57 · 主区间 2-3球（46.9%） · ≥3球 47.4%</div>
+      <div class="score">让球盘（主-1让球）：主 25.9% / 平 24.2% / 客 50.0%</div>
+      <div class="tagline"><span class="tg trend">信号：终盘反转：不让球客赔3.77→3.46、让球客受让1.86→1.78双双走热，主队降温1.68→1.75</span><span class="tg risk">风险：双约束RMSE0.0133可用，但引擎主客反转与平台home(conf4)相悖、客胜仅升3pp且conf未校准；客队方向仅列次要观察，不据此强判</span></div>
+      <div class="note">盘口反转：较13:50临场盘不让球1.68/3.58/3.77→1.75/3.58/3.46（客胜大幅走热），让球客受让1.86→1.78走热；主队方向明显降温</div>
+      <div class="meta">λ=1.56/1.01 · RMSE=0.0133 · 领先 24.7pp</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周三006</span><span class="lg">意大利杯</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span><span class="flag">张力/分歧</span></div>
+      <div class="teams">那不勒斯 <span class="vs">vs</span> 佛罗伦萨</div>
+      <div class="probs"><span>主 61.0%</span><span>平 24.7%</span><span>客 14.3%</span><span class="pick">主胜存疑·双选防冷</span></div>
+      <div class='score'><b>比分参考：</b>1-0(17.3%) / 2-0(13.8%) / 0-0(10.9%) / 1-1(10.8%)</div><div class='score'>总进球 μ=2.22 · 主区间 1-2球（50.9%） · ≥3球 38.3%</div>
+      <div class="score">让球盘（主-1让球）：主 33.4% / 平 27.5% / 客 39.0%</div>
+      <div class="tagline"><span class="tg trend">信号：不让球主胜1.58→1.47→1.45持续大热，但让球客受让2.04→2.20→2.26反向走冷</span><span class="tg risk">风险：双约束RMSE 0.0082→0.0208→0.0241持续抬升，两盘口隐含λ背离=张力加剧；主胜61%不作主推、降级参考，不与其他场次同权</span></div>
+      <div class="note">较13:50临场盘不让球1.47/3.9/4.95→1.45/3.95/5.1（主胜继续走热）；让球客受让2.20→2.26走冷，13:50盘口张力或已缓解</div>
+      <div class="meta">λ=1.59/0.62 · RMSE=0.0241 · 领先 36.3pp</div>
+    </div><div class="card novalue">
+      <div class="card-h"><span class="num">周三007</span><span class="lg">荷兰杯</span>
+        <span class="cut">21:50截止</span><span class="conf conf-不可辨识">不可辨识</span></div>
+      <div class="teams">埃因霍温 <span class="vs">vs</span> 维迪斯</div>
+      <div class="probs"><span class="na">不让球未开售 · 不给1X2方向</span><span class="pick">不给方向（不让球未开售）</span></div>
+      <div class='novalue-box'>⛔ 单让球约束只锁定净胜球差，总进球水位不可辨识。诊断显示多组不同 μ 下让球误差均接近零，故不出具比分、总进球区间与胜平负方向。此处刻意留空，严禁事后回填。</div>
+      <div class="score">让球盘（主-3让球）：主 39.4% / 平 18.6% / 客 42.0%</div>
+      <div class="tagline"><span class="tg trend">信号：仅-3让球盘，2.2/4.5/2.16→2.26/4.4/2.13，深盘结构</span><span class="tg risk">风险：单约束深盘总进球不可辨识；多组μ让球误差均极小，λ绝对值不可信，严禁事后回填方向</span></div>
+      <div class="note">不让球未开售；仅-3让球盘。较13:50临场盘2.2/4.5/2.16→2.26/4.4/2.13。深盘三项接近均势，总进球不可辨识</div>
+      <div class="meta">λ=4.00/0.91（绝对值不可信） · 诊断 μ=3.5:err=0.03417 · μ=4.0:err=0.02025 · μ=4.5:err=0.0085</div>
+    </div>
+
+<div class="sec"><h2>④ 新技能互校证据（GitHub sports-skills v0.45.4）</h2>
+<div class="okbox"><b>Shin 去水全量互校：8/8 组一致</b>　3 场双盘口各 2 组 + 2 场仅让球各 1 组，betting.devig(shin) 与本地 goals_engine_v2.shin_devig 的公平概率、Shin z、overround 逐项吻合；最大偏差 <b>4.4e-07</b>（仅 CLI 六位小数舍入）。<br>
+<b>边界：</b>同源赔率复算只升格「工程实现正确、可复现」，<b>不构成独立数据源验证、不提升预测能力</b>。</div>
+<table><tr><th>场次</th><th>盘口</th><th>GitHub 技能公平概率</th><th>本地引擎公平概率</th><th>最大偏差</th></tr><tr><td>周三003 巴黎圣日耳曼–马姆洛迪</td><td>让球</td><td>0.5092 / 0.2140 / 0.2768</td><td>0.5092 / 0.2140 / 0.2768</td><td class="ok">8.0e-08</td></tr><tr><td>周三004 水晶宫–桑德兰</td><td>不让球</td><td>0.4671 / 0.3018 / 0.2311</td><td>0.4671 / 0.3018 / 0.2311</td><td class="ok">3.5e-07</td></tr><tr><td>周三004 水晶宫–桑德兰</td><td>让球</td><td>0.1861 / 0.2616 / 0.5522</td><td>0.1861 / 0.2616 / 0.5522</td><td class="ok">3.9e-07</td></tr><tr><td>周三005 利物浦–伯恩茅斯</td><td>不让球</td><td>0.5185 / 0.2361 / 0.2454</td><td>0.5185 / 0.2361 / 0.2454</td><td class="ok">1.8e-07</td></tr><tr><td>周三005 利物浦–伯恩茅斯</td><td>让球</td><td>0.2422 / 0.2486 / 0.5092</td><td>0.2422 / 0.2486 / 0.5092</td><td class="ok">3.0e-07</td></tr><tr><td>周三006 那不勒斯–佛罗伦萨</td><td>不让球</td><td>0.6333 / 0.2107 / 0.1560</td><td>0.6333 / 0.2107 / 0.1560</td><td class="ok">4.0e-07</td></tr><tr><td>周三006 那不勒斯–佛罗伦萨</td><td>让球</td><td>0.3058 / 0.2999 / 0.3943</td><td>0.3058 / 0.2999 / 0.3943</td><td class="ok">1.3e-07</td></tr><tr><td>周三007 埃因霍温–维迪斯</td><td>让球</td><td>0.3938 / 0.1862 / 0.4199</td><td>0.3938 / 0.1862 / 0.4199</td><td class="ok">4.4e-07</td></tr></table>
+<p style="font-size:12px;color:#e65100;margin-top:10px"><b>实时取数未覆盖：</b>football-data 的 search_team / get_daily_schedule 两轮均超时；<b>未取得 Elo/H2H/积分证据</b>，不引用记忆或估算数据（见 skill_evidence_final.json）。</p>
+</div>
+
+<div class="sec"><h2>⑤ 专家团复核摘要</h2><div class="mrow"><span class="mrole">欧亚指数</span><div class="mtext">终盘指数复核（20:02｜21:50截止）：口径为竞彩不让球/让球楼层，与欧系不同源、不可混算；仅昨晚→13:50→20:02三时点快照，非完整时序指数流；随机基准33%、单点远低于30场阈值，一律观察级。场6（首要）不让球主指1.58→1.47→1.45走热、客指4.37→5.1走冷，但让-1楼平指3.0→2.9逆势走低、主指2.85停滞，两楼层平局反向移动=张力；引擎61/25/14、RMSE=0.0241续升，主胜置信下修，平台昨日away/draw(conf3)双选防冷非argmin，倾向主队存疑🔴。场5（次要）两楼客队齐走热、主队降温，引擎52/25/22→50/25/25主客反转，与平台home(conf4)相悖，倾向客队方向⚠️。场4平指续低、客指终盘升3.65，引擎46/31/23抬平，平局升温⚠️。003/007不让球未开售、口径残缺，不给方向。平台conf未校准、跨赛事模型名不套命中率。不构成投注建议。</div></div><div class="mrow"><span class="mrole">总进球/比分</span><div class="mtext">终盘总进球研判（20:02盘）：可辨识3场按μ映射区间——004水晶宫-桑德兰μ1.88（0球14%/1球26%/2球24%/3球21%/4+球15%），主区间1-2球约50%，终盘μ自1.98再下移、平赔走低压低总球；005利物浦-伯恩茅斯μ2.57（8/20/25/22/25%），主区间2-3球约47%，客队走热反转抬μ；006那不勒斯-佛罗伦萨μ2.22（10/23/25/21/21%），主区间1-2球但置信⚠️下调——RMSE 0.0082→0.0208→0.0241持续走高、两盘口隐含λ分歧，区间稳定性不足。比分参考：三场TOP1仅10-16%（004/006=1-0、005=1-1），格局分散，不作收敛依据。尾部预警：0球闷平敏感在004(≈14%)与006(≈10%)；高比分尾部集中005(4+≈25%)属μ内正常形态。003/007单约束μ≈4.91，多μ让球误差均极小，不可辨识、留空不回填。以上为概率数据分析，不构成购买建议。</div></div><div class="mrow"><span class="mrole">冷门与分歧</span><div class="mtext">冷门猎手·终盘风险复核（20:02）：基率边界——本批皆杯赛无大样本优势层，football-data超时、Shin去水8组一致(4.4e-7)仅证算法收敛非历史冷门基率；依「无基率不谈冷门」铁律，不给冷门概率与倍数。数据边界风险（非冷门）：003巴黎-马姆洛迪、007埃因霍温-维迪斯仅让球深盘(-2/-3)，多μ让球误差近零，不可辨识、拒给方向结论。首要观察006那不勒斯：主胜1.45大热（引擎主61%）但RMSE 0.0082→0.0208→0.0241持续抬升、让球客受让2.20→2.26反向走冷、两盘隐含λ背离=张力加剧，降置信观察级；平台away/draw双选非argmin、conf未校准不予采信。次要观察005利物浦：客队走热反转、引擎客22%→25%、主队降温，本版最显著方向变化。004水晶宫平赔续降、客赔升，引擎平31%，杯赛轮换不可量化。结论：高风险场次0场（不判冷门）、数据边界2场、观察级2场。仅为风险提示，不含方向建议。</div></div><div class="mrow"><span class="mrole">模型仲裁</span><div class="mtext">模型仲裁｜终盘5场（20:02）：优势面先行——国际友谊赛62.7%(n834,Wilson59.4,+16.3pp)、西甲57.8%(n888,Wilson54.5,+11.4pp)、英超55.0%(n771,Wilson51.5,+8.4pp)；盲选43.1%、全局主推53.9%(n7133,下界52.7)；规模101联赛/12908模型/54510已结算/1211967同指数样本。但本批属杯赛/英联赛杯/意大利杯/荷兰杯，均无大样本优势层，命中率不可核验——优势不自动迁移。逐场分层：场4 RMSE0.0079可用✅；场5 0.0133盘口反转观察⚠️审慎；场6 0.0241（0.0082→0.0208→0.0241）观察↓降级；场3/7让球深盘-2/-3不可辨识🔴。结论：本批无可升格项。点估计排序误导实例——场6单点0.0241看似尚可，持续走高序列才是真信号；场3/7单约束深盘μ=3.5/4.0/4.5让球误差0.034/0.020/0.0085皆小，λ绝对值不可信=辨识陷阱，away/draw非argmin。sports-skills v0.45.4 Shin去水8组逐项一致(4.4e-7)仅升格算法工程正确性，同源赔率复算非独立数据源、不升格预测能力；football-data超时、Elo/H2H未覆盖、conf未校准(avg=0)。非投注建议。</div></div></div>
+
+<div class="sec"><h2>⑥ 证据链与口径声明</h2>
+<p style="font-size:12px">· 输入：20:02 竞彩混合投注截图，5 场（3 场双盘口 + 2 场仅让球深盘），逐场人工核准赔率</p>
+<p style="font-size:12px">· 本地拟合：<code>predict_1216_final.py</code> → Shin 去水 + 双约束/单约束 NB2·Dixon-Coles；双盘口 RMSE 0.0079~0.0241</p>
+<p style="font-size:12px">· 不可辨识性诊断：单盘口两场扫描 μ=3.5~4.5，多组 μ 让球误差均 &lt;0.05，证实 λ 绝对值不可信</p>
+<p style="font-size:12px">· 算法互校：<code>skill_crosscheck_1216_final.py</code>（8 组）；独立复现 <code>verify_1216_final.py</code>（94 项断言全通过）</p>
+<p style="font-size:12px;color:#e65100"><b>能力口径：</b>平台优势层见 ②；本批赛事无大样本分层，命中率不可核验。平台 conf 未校准(avg=0)，away/draw 是双选防冷字段非 argmin，一律观察级。赔率移动为静态多点对比、非完整时序指数流。</p>
+</div>
+
+<div class="sec"><h2>⑦ 质量审计裁决：<span style="color:#e65100">附条件采信（分层）</span></h2>
+<p style="font-size:12px;color:#555">本批分层采信：场4双约束RMSE0.0079链路一致、附条件采信；场5客队走热反转引擎22%→25%仅+3pp且conf未校准，列次要观察、审慎标注；场6 RMSE由0.0082→0.0208→0.0241持续抬升、两盘口隐含λ背离=张力加剧，降级为参考、不作主推、不与他场同权；场3巴黎/场7埃因霍温单盘口总进球不可辨识，依规不输出方向、比分与区间，体现必要诚实，严禁事后回填。新技能Shin去水8组与本地逐项一致(4.4e-7)，仅证工程正确、非独立数据源验证，不升格预测能力；football-data超时、Elo/H2H缺位如实标注。能力分层画像（优势层西甲/英超/国际友谊赛等）属平台整体分层、非本批赛事能力，本批杯赛无大样本优势层，不得外推背书；平台conf未校准、away/draw为双选防冷字段非argmin。研判仅供参考，不承诺赛果、不构成投注建议。</p>
+</div>
+
+<div class="foot">
+数据为赛前赔率推演，非结果预测；比分 TOP1 通常仅 10~16%，两场不可辨识已明确留空。<br>
+术语统一为数据分析 / 数据研判 / 比分参考 / 总进球数区间 / 风险观察；不含任何交易类表述。<br>
+生成于 2026-12-16 20:10:19
+</div>
+<div class="brand">— 数据与研判：凤凰涅槃AI ｜ 官网 soccerdreamai.com ｜ 小程序 / 公众号：足球梦AI</div>
+</div></body></html>
