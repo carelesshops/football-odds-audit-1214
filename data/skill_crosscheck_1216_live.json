@@ -1,0 +1,368 @@
+{
+ "generated_at": "2026-12-16T13:53:40",
+ "cli_version": "sports-skills 0.45.4",
+ "local_engine": "goals_engine_v2.shin_devig (Shin 1993)",
+ "github_skill": "machina-sports/sports-skills betting.devig method=shin",
+ "n_odds_sets": 12,
+ "max_abs_prob_diff": 4.9e-07,
+ "all_match": true,
+ "note": "7场12组赔率（5场双盘口各2组 + 2场仅让球各1组）；003/007不让球未开售，无对照组。",
+ "rows": [
+  {
+   "no": 1,
+   "code": "周三001",
+   "home": "大阪钢巴",
+   "away": "柏太阳神",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      3.72,
+      3.78,
+      1.65
+     ],
+     "github_fair": [
+      0.225967,
+      0.221864,
+      0.552169
+     ],
+     "local_fair": [
+      0.225967,
+      0.221864,
+      0.552169
+     ],
+     "max_abs_diff": 4.9e-07,
+     "github_shin_z": 0.0706609968313027,
+     "local_shin_z": 0.070661,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139428,
+     "local_overround": 1.139428,
+     "overround_diff": 7e-08,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      1.91,
+      3.4,
+      3.12
+     ],
+     "github_fair": [
+      0.472775,
+      0.250888,
+      0.276337
+     ],
+     "local_fair": [
+      0.472775,
+      0.250888,
+      0.276337
+     ],
+     "max_abs_diff": 3.8e-07,
+     "github_shin_z": 0.06947729743520786,
+     "local_shin_z": 0.069477,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138191,
+     "local_overround": 1.138191,
+     "overround_diff": 3.2e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 2,
+   "code": "周三002",
+   "home": "鹿岛鹿角",
+   "away": "町田泽维",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      2.45,
+      3.05,
+      2.48
+     ],
+     "github_fair": [
+      0.36078,
+      0.283215,
+      0.356005
+     ],
+     "local_fair": [
+      0.36078,
+      0.283215,
+      0.356005
+     ],
+     "max_abs_diff": 4.6e-07,
+     "github_shin_z": 0.06968785789393767,
+     "local_shin_z": 0.069688,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139258,
+     "local_overround": 1.139258,
+     "overround_diff": 8e-08,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      6.0,
+      3.95,
+      1.39
+     ],
+     "github_fair": [
+      0.127755,
+      0.21034,
+      0.661905
+     ],
+     "local_fair": [
+      0.127755,
+      0.21034,
+      0.661905
+     ],
+     "max_abs_diff": 2.9e-07,
+     "github_shin_z": 0.07233878474019759,
+     "local_shin_z": 0.072339,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139256,
+     "local_overround": 1.139256,
+     "overround_diff": 3.2e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 3,
+   "code": "周三003",
+   "home": "巴黎圣日耳曼",
+   "away": "马姆洛迪",
+   "pairs": {
+    "让球": {
+     "odds": [
+      1.84,
+      4.0,
+      2.9
+     ],
+     "github_fair": [
+      0.49198,
+      0.208326,
+      0.299694
+     ],
+     "local_fair": [
+      0.49198,
+      0.208326,
+      0.299694
+     ],
+     "max_abs_diff": 4.3e-07,
+     "github_shin_z": 0.06976595466707297,
+     "local_shin_z": 0.069766,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138306,
+     "local_overround": 1.138306,
+     "overround_diff": 1.5e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 4,
+   "code": "周三004",
+   "home": "水晶宫",
+   "away": "桑德兰",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.96,
+      2.95,
+      3.45
+     ],
+     "github_fair": [
+      0.459545,
+      0.293913,
+      0.246542
+     ],
+     "local_fair": [
+      0.459545,
+      0.293913,
+      0.246542
+     ],
+     "max_abs_diff": 3.7e-07,
+     "github_shin_z": 0.06986016530959491,
+     "local_shin_z": 0.06986,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139042,
+     "local_overround": 1.139042,
+     "overround_diff": 2e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      4.4,
+      3.35,
+      1.63
+     ],
+     "github_fair": [
+      0.18607,
+      0.254533,
+      0.559398
+     ],
+     "local_fair": [
+      0.18607,
+      0.254533,
+      0.559398
+     ],
+     "max_abs_diff": 4.6e-07,
+     "github_shin_z": 0.07075996050466538,
+     "local_shin_z": 0.07076,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139277,
+     "local_overround": 1.139277,
+     "overround_diff": 1.2e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 5,
+   "code": "周三005",
+   "home": "利物浦",
+   "away": "伯恩茅斯",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.68,
+      3.58,
+      3.77
+     ],
+     "github_fair": [
+      0.541549,
+      0.235995,
+      0.222456
+     ],
+     "local_fair": [
+      0.541549,
+      0.235995,
+      0.222456
+     ],
+     "max_abs_diff": 1.5e-07,
+     "github_shin_z": 0.07077120739909007,
+     "local_shin_z": 0.070771,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.13982,
+     "local_overround": 1.13982,
+     "overround_diff": 3.1e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      3.27,
+      3.38,
+      1.86
+     ],
+     "github_fair": [
+      0.261795,
+      0.252205,
+      0.486
+     ],
+     "local_fair": [
+      0.261795,
+      0.252205,
+      0.486
+     ],
+     "max_abs_diff": 3.8e-07,
+     "github_shin_z": 0.0701062677893016,
+     "local_shin_z": 0.070106,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139303,
+     "local_overround": 1.139303,
+     "overround_diff": 2.1e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 6,
+   "code": "周三006",
+   "home": "那不勒斯",
+   "away": "佛罗伦萨",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.47,
+      3.9,
+      4.95
+     ],
+     "github_fair": [
+      0.62426,
+      0.213926,
+      0.161814
+     ],
+     "local_fair": [
+      0.62426,
+      0.213926,
+      0.161814
+     ],
+     "max_abs_diff": 2.9e-07,
+     "github_shin_z": 0.07120182000861747,
+     "local_shin_z": 0.071202,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138703,
+     "local_overround": 1.138703,
+     "overround_diff": 4.3e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      2.85,
+      3.0,
+      2.2
+     ],
+     "github_fair": [
+      0.305563,
+      0.288627,
+      0.40581
+     ],
+     "local_fair": [
+      0.305563,
+      0.288627,
+      0.40581
+     ],
+     "max_abs_diff": 4.9e-07,
+     "github_shin_z": 0.06948524537662157,
+     "local_shin_z": 0.069485,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138756,
+     "local_overround": 1.138756,
+     "overround_diff": 2e-08,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 7,
+   "code": "周三007",
+   "home": "埃因霍温",
+   "away": "维迪斯",
+   "pairs": {
+    "让球": {
+     "odds": [
+      2.2,
+      4.5,
+      2.16
+     ],
+     "github_fair": [
+      0.405299,
+      0.181254,
+      0.413448
+     ],
+     "local_fair": [
+      0.405299,
+      0.181254,
+      0.413448
+     ],
+     "max_abs_diff": 4.6e-07,
+     "github_shin_z": 0.07058885666460346,
+     "local_shin_z": 0.070589,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139731,
+     "local_overround": 1.139731,
+     "overround_diff": 3.6e-07,
+     "match": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-16T13:55:00+08:00",
+  "batch": "2026-12-16 周三 7场 13:50临场盘",
+  "skill_sources": {
+    "football-data": "machina-sports/sports-skills v0.45.4（本地安装）",
+    "betting": "machina-sports/sports-skills betting.devig(method=shin)"
+  },
+  "shin_crosscheck": {
+    "source_file": "skill_crosscheck_1216_live.json",
+    "n_odds_sets": 12,
+    "all_match": true,
+    "max_abs_prob_diff": 4.9e-07,
+    "interpretation": "7场12组赔率（5场双盘口各2组+2场仅让球各1组）公平概率、Shin z、overround逐项一致；偏差仅在CLI六位小数舍入量级。新技能可作为本地引擎的独立算法互校层，但同源赔率复算不构成独立数据源验证。"
+  },
+  "football_data_coverage_probe": [
+    {
+      "command": "football get_competitions",
+      "result": "OK（12-15）",
+      "evidence": "返回 premier-league / la-liga / serie-a 等联赛清单"
+    },
+    {
+      "command": "football search_team --query=Crystal Palace",
+      "result": "TIMEOUT（12-15，4分23秒）",
+      "evidence": "底层 ESPN 实时端点在当前网络不可达"
+    },
+    {
+      "command": "football get_daily_schedule --date=2026-12-16",
+      "result": "TIMEOUT（12-16，30秒限时）",
+      "evidence": "30秒无任何输出，按技能规范如实标注未覆盖"
+    }
+  ],
+  "independent_data_claim": "本次两轮取数均未取得 Elo/H2H/积分/赛程证据，一律标注未覆盖/不可核验；不引用记忆或估算数据。可验证的新技能贡献仅限 Shin 去水算法互校（12/12 一致）。",
+  "identifiability_warning": "场3巴黎圣日耳曼-马姆洛迪、场7埃因霍温-维迪斯不让球未开售，仅让球深盘(-2/-3)。单让球约束只定净胜球差，总进球绝对值不可辨识：诊断显示场3在 μ=3.0/3.5/4.0/4.5 下让球误差 0.034/0.012/0.0059/0.021，场7在 μ=3.5/4.0/4.5 下 0.042/0.028/0.016 —— 多个不同 μ 都能拟合，故不出具 1X2 方向与比分结论。",
+  "compliance_note": "所有结论为数据分析，不含任何交易类表述；临场赔率移动为静态对比、非完整时序指数流。"
+}
