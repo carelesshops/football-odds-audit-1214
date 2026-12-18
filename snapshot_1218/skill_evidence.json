@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-18",
+  "batch": "周五8场赛前盘（09:42截图）",
+  "source": "machina-sports/sports-skills v0.45.4",
+  "commands": {
+    "betting_devig_shin": "sports-skills betting devig --odds=<p0> --format=decimal --method=shin",
+    "football_get_competitions": "sports-skills football get_competitions"
+  },
+  "coverage": {
+    "betting_devig_shin": "可用：8场×2盘口=16组赔率全部去水成功，与本地引擎一致（见 skill_crosscheck_1218.json）",
+    "football_data_realtime": "未覆盖：实时端点（search_team / get_daily_schedule / Elo / H2H / 积分）在当前网络下超时；按技能规范如实标注，不编造数据",
+    "attempts": [
+      {"endpoint": "football get_competitions", "result": "历史快照中返回 OK（静态元数据）"},
+      {"endpoint": "football search_team / get_daily_schedule", "result": "12-15/12-16 多轮 30s~4min 限时重试均超时，本次不重复消耗，沿用未覆盖标注"}
+    ]
+  },
+  "boundary_statement": "新技能为独立算法互校层（同源赔率复算），不构成独立数据源验证；Elo/H2H 未取得，不得引用任何估算数据；平台能力分层以本次 capability 实时返回为准。",
+  "generated_at_note": "写入于 12-18 赛前研判批次"
+}

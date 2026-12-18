@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>竞彩8场赛前数据研判·技能互校版 2026-12-18</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f8;color:#1a1a1a;font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:840px;margin:0 auto;padding:14px}
+h1{font-size:21px;margin:0 0 4px} h2{font-size:16px;margin:0 0 8px}
+.sub{color:#888;font-size:12px;margin-bottom:14px}
+.sec{background:#fff;border-radius:12px;padding:14px;margin-bottom:14px;box-shadow:0 1px 3px #0000000d}
+.sec h2{border-left:4px solid #c62828;padding-left:8px}
+.card{background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px #0000000d;border-left:4px solid #2e7d32}
+.card.mid{border-left-color:#f9a825} .card.low{border-left-color:#e65100}
+.card-h{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:12px;color:#888}
+.num{font-weight:700;color:#333;font-size:13px}
+.lg{background:#eef3fb;color:#345;padding:1px 7px;border-radius:10px}
+.cut{margin-left:auto}
+.conf{padding:1px 7px;border-radius:10px;font-size:11px}
+.conf-中{background:#fff8e1;color:#f57f17} .conf-低{background:#ffebee;color:#c62828} .conf-观察级{background:#fce4ec;color:#ad1457}
+.flag{background:#fff3e0;color:#e65100;font-size:11px;padding:1px 7px;border-radius:10px}
+.teams{font-size:16px;font-weight:700;margin:7px 0}
+.vs{color:#bbb;font-weight:400;font-size:13px}
+.probs{display:flex;gap:12px;align-items:center;margin:8px 0;font-size:13px;flex-wrap:wrap}
+.pick{margin-left:auto;background:#e8f5e9;color:#2e7d32;padding:2px 9px;border-radius:10px;font-weight:700}
+.score{font-size:13px;color:#333;margin:2px 0}
+.note{font-size:12px;color:#666;margin-top:6px}
+.meta{font-size:11px;color:#999;margin-top:6px}
+.tagline{margin-top:6px}
+.tg{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;margin:3px 5px 0 0}
+.tg.trend{background:#e3f2fd;color:#1565c0} .tg.risk{background:#fff3e0;color:#e65100}
+.hl{background:#fff8e1;border-left:3px solid #f9a825;padding:8px 10px;border-radius:6px;font-size:12px;color:#664d00}
+.warn{background:#ffebee;border-left:3px solid #c62828;padding:8px 10px;border-radius:6px;font-size:12px;color:#8e0000}
+.okbox{background:#e8f5e9;border-left:3px solid #2e7d32;padding:8px 10px;border-radius:6px;font-size:12px;color:#1b5e20}
+table{width:100%;border-collapse:collapse;font-size:11px;margin-top:8px}
+th,td{border:1px solid #e8e8e8;padding:4px 6px;text-align:left} th{background:#fafafa;color:#555}
+td.ok{color:#2e7d32;font-weight:600}
+.mrow{display:flex;gap:8px;font-size:12px;padding:6px 0;border-bottom:1px solid #f2f2f2}
+.mrole{flex:0 0 84px;color:#1565c0;font-weight:600}.mtext{flex:1;color:#555}
+.foot{font-size:11px;color:#999;text-align:center;padding:16px 8px;line-height:1.7}
+.brand{font-size:11px;color:#aaa;text-align:center;padding:0 8px 18px}
+</style></head><body><div class="wrap">
+<h1>竞彩 8 场 · 赛前数据研判 <span style="font-size:13px;color:#c62828">技能互校版</span></h1>
+<div class="sub">2026-12-18 周五 · 8 场全部双盘口 · 场1 18:30 / 余 21:50 截止 · 生成 09:48 · 赛前数据分析</div>
+
+<div class="sec"><h2>① 一句话结论</h2><p><b>8 场全部双盘口拟合、让球方向试算判定无歧义（场4/5主受让+1），市场指数与引擎零背离；因本批赛事无大样本优势层且第三方数据未覆盖，全部按观察级数据研判参考，置信度⚠️。</b></p>
+<div class="hl"><b>🔑 让球方向自动试算：</b>图中 8 场让球行均标注「1」，但方向各异。引擎对每场试算主让 -1 与主受让 +1 两个方向，按双约束 RMSE 取优——<b>场 4 弗洛西诺内、场 5 格拉夫夏普判为主受让 +1</b>（客队让球），其余 6 场为主让 -1。反向 RMSE 高一个数量级（0.13~0.19 vs 0.005~0.010），判定无歧义。</div>
+<div class="warn"><b>⚠️ 场 5 结构张力：</b>格拉夫夏普客胜 1.51 大热、引擎客 60%（领先 39pp），但让球盘判为主受让 +1、三项 40/23/37 接近——客队大热未获盘口结构同步支持，列首要观察。</div>
+</div>
+
+<div class="sec"><h2>② 能力分层画像（本次 09:46 实时调用）</h2>
+<div class="okbox"><b>优势层</b>（Wilson 95% 下界 &gt; 盲选基准 43.1%）——我们真正擅长的联赛：<br>
+盲选主胜基准 <b>43.1%</b> · 全局主推命中率 <b>53.9%</b>。<br>
+规模证据：覆盖 101 个联赛 · 模型总量 13040（活跃 2324） · 累计已结算 54679 场 · 历史同指数样本 1213258。</div>
+<table><tr><th>优势层联赛</th><th>命中率</th><th>样本 n</th><th>Wilson 下界</th><th>超额 pp</th></tr><tr><td>国际友谊赛</td><td>62.7%</td><td>834</td><td>59.4%</td><td class="ok">+19.6pp</td></tr><tr><td>斯洛伐克丙组</td><td>70.9%</td><td>55</td><td>57.9%</td><td class="ok">+27.8pp</td></tr><tr><td>西班牙甲级联赛</td><td>57.8%</td><td>894</td><td>54.5%</td><td class="ok">+14.7pp</td></tr><tr><td>捷克丁组联赛</td><td>64.0%</td><td>86</td><td>53.4%</td><td class="ok">+20.9pp</td></tr><tr><td>土耳其乙级联赛</td><td>63.3%</td><td>79</td><td>52.3%</td><td class="ok">+20.2pp</td></tr><tr><td>泰国乙级联赛</td><td>62.8%</td><td>86</td><td>52.2%</td><td class="ok">+19.7pp</td></tr></table>
+<p style="font-size:12px;color:#e65100;margin-top:8px"><b>短板层（诚实列示，已列进化队列）：</b></p>
+<table><tr><th>短板联赛</th><th>命中率</th><th>样本 n</th><th>对自身缺口</th><th>可挽回场次</th></tr><tr><td>意大利丙级联赛</td><td>45.7%</td><td>186</td><td>-8.2pp</td><td>15.3 场</td></tr><tr><td>德国地区联赛</td><td>42.4%</td><td>100</td><td>-11.5pp</td><td>11.5 场</td></tr><tr><td>阿根廷后备联赛</td><td>46.7%</td><td>159</td><td>-7.2pp</td><td>11.4 场</td></tr><tr><td>英格兰足总杯赛</td><td>48.4%</td><td>159</td><td>-5.5pp</td><td>8.7 场</td></tr></table>
+<p style="font-size:12px;color:#666;margin-top:8px">一句话总结：优势层多个联赛命中率显著高于盲选基准；短板层已列入进化队列（按缺口×样本量排序）。<b>但本批 8 场赛事（澳超/法外围杯/德乙/意甲/荷甲/德甲/英冠/美职）均不在优势层</b>，命中率不可核验，一律按观察级处理，不套用其他联赛命中率。</p>
+<p style="font-size:12px;color:#e65100">进化继承说明：平台模型由 Life Engine 持续自进化，新代进化体能力继承自父代，低 n 不代表低能力；但本期无对应赛事的可核验画像，故不作能力主张。</p>
+</div>
+
+<div class="sec"><h2>③ 8 场研判卡片</h2></div>
+<div class="card low">
+      <div class="card-h"><span class="num">周五001</span><span class="lg">澳超</span>
+        <span class="cut">18:30截止</span><span class="conf conf-观察级">观察级</span></div>
+      <div class="teams">悉尼FC <span class="vs">vs</span> 珀斯光荣</div>
+      <div class="probs"><span>主 56.6%</span><span>平 23.9%</span><span>客 19.4%</span><span class="pick">倾向主队（57%）</span></div>
+      <div class='score'><b>比分参考：</b>1-0(12.8%) / 1-1(11.3%) / 2-0(10.9%) / 2-1(9.6%)</div><div class='score'>总进球 μ=2.58 · 主区间 2-3球（46.9%） · ≥3球 47.7%</div>
+      <div class="score">让球盘（主让1球）：主 31.4% / 平 25.2% / 客 43.4%</div>
+      <div class="tagline"><span class="tg trend">信号：澳超主胜1.58，强弱分明；18:30提前截止</span><span class="tg risk">风险：澳超样本小；让-1客受让2.03</span></div>
+      <div class="note">不让球主胜1.58大热；让球行主胜升至2.84、客胜降至2.03，方向指向主让1球。18:30提前截止</div>
+      <div class="meta">λ=1.70/0.88 · RMSE=0.0078 · 领先 32.7pp · 让球方向试算 h=-1（反向RMSE差 0.17181）</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周五002</span><span class="lg">法外围杯</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span></div>
+      <div class="teams">尼斯 <span class="vs">vs</span> 图卢兹</div>
+      <div class="probs"><span>主 45.2%</span><span>平 25.1%</span><span>客 29.8%</span><span class="pick">倾向主队（45%，领先20pp）</span></div>
+      <div class='score'><b>比分参考：</b>1-1(11.9%) / 1-0(9.8%) / 2-1(9.2%) / 0-1(7.7%)</div><div class='score'>总进球 μ=2.76 · 主区间 2-3球（46.3%） · ≥3球 52.1%</div>
+      <div class="score">让球盘（主让1球）：主 22.8% / 平 22.4% / 客 54.8%</div>
+      <div class="tagline"><span class="tg trend">信号：尼斯主胜1.95略热，让-1客受让1.63</span><span class="tg risk">风险：法外围杯轮换不可量化</span></div>
+      <div class="note">不让球主胜1.95略热；让球行主胜升至3.75、客胜降至1.63，方向指向主让1球。杯赛轮换不可量化</div>
+      <div class="meta">λ=1.55/1.21 · RMSE=0.0075 · 领先 15.4pp · 让球方向试算 h=-1（反向RMSE差 0.16761）</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周五003</span><span class="lg">德乙</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span></div>
+      <div class="teams">纽伦堡 <span class="vs">vs</span> 奥斯纳布吕克</div>
+      <div class="probs"><span>主 55.0%</span><span>平 23.5%</span><span>客 21.6%</span><span class="pick">倾向主队（55%）</span></div>
+      <div class='score'><b>比分参考：</b>1-1(11.1%) / 1-0(11.1%) / 2-1(9.8%) / 2-0(9.7%)</div><div class='score'>总进球 μ=2.77 · 主区间 2-3球（46.2%） · ≥3球 52.3%</div>
+      <div class="score">让球盘（主让1球）：主 30.8% / 平 24.2% / 客 45.0%</div>
+      <div class="tagline"><span class="tg trend">信号：纽伦堡排名5vs16，主胜1.62，让-1客受让1.95</span><span class="tg risk">风险：德乙单季状态难核</span></div>
+      <div class="note">不让球主胜1.62大热；让球行主胜升至2.9、客胜降至1.95，方向指向主让1球</div>
+      <div class="meta">λ=1.76/1.01 · RMSE=0.009 · 领先 31.5pp · 让球方向试算 h=-1（反向RMSE差 0.16682）</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周五004</span><span class="lg">意甲</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span></div>
+      <div class="teams">弗洛西诺内 <span class="vs">vs</span> 拉齐奥</div>
+      <div class="probs"><span>主 32.8%</span><span>平 22.7%</span><span>客 44.5%</span><span class="pick">倾向客队（45%，领先12pp）</span></div>
+      <div class='score'><b>比分参考：</b>1-1(9.9%) / 1-2(8.9%) / 2-1(7.5%) / 2-2(6.8%)</div><div class='score'>总进球 μ=3.33 · 主区间 2-3球（41.9%） · ≥3球 64.6%</div>
+      <div class="score">让球盘（主受让1球）：主 55.5% / 平 20.5% / 客 24.0%</div>
+      <div class="tagline"><span class="tg trend">信号：拉齐奥客胜1.96，主受让+1</span><span class="tg risk">风险：均势偏客；客队排名1却让主+1，市场未视为碾压</span></div>
+      <div class="note">不让球客胜1.96客队占优；让球行主胜降至1.61、客胜升至3.65，方向指向主受让1球(+1)</div>
+      <div class="meta">λ=1.52/1.80 · RMSE=0.0096 · 领先 11.7pp · 让球方向试算 h=+1（反向RMSE差 0.1531）</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周五005</span><span class="lg">荷甲</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span><span class="flag">张力/分歧</span></div>
+      <div class="teams">格拉夫夏普 <span class="vs">vs</span> 赫拉克勒斯</div>
+      <div class="probs"><span>主 19.9%</span><span>平 20.5%</span><span>客 59.6%</span><span class="pick">倾向客队（60%，领先39pp）</span></div>
+      <div class='score'><b>比分参考：</b>1-2(9.8%) / 1-1(9.3%) / 0-2(8.6%) / 0-1(8.1%)</div><div class='score'>总进球 μ=3.27 · 主区间 2-3球（42.5%） · ≥3球 63.4%</div>
+      <div class="score">让球盘（主受让1球）：主 40.4% / 平 22.8% / 客 36.8%</div>
+      <div class="tagline"><span class="tg trend">信号：赫拉克勒斯客胜1.51大热，主受让+1</span><span class="tg risk">风险：结构张力：客大热但让球盘40/23/37接近，穿盘不稳</span></div>
+      <div class="note">不让球客胜1.51客队大热；让球行主胜降至2.17、客胜升至2.45，方向指向主受让1球(+1)</div>
+      <div class="meta">λ=1.15/2.12 · RMSE=0.0071 · 领先 39.1pp · 让球方向试算 h=+1（反向RMSE差 0.15373）</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周五006</span><span class="lg">德甲</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span></div>
+      <div class="teams">拜仁慕尼黑 <span class="vs">vs</span> 云达不来梅</div>
+      <div class="probs"><span>主 73.2%</span><span>平 15.1%</span><span>客 11.7%</span><span class="pick">倾向主队（73%，领先58pp）</span></div>
+      <div class='score'><b>比分参考：</b>2-1(8.9%) / 2-0(8.6%) / 3-1(8.2%) / 3-0(7.9%)</div><div class='score'>总进球 μ=3.78 · 主区间 4+球（51.0%） · ≥3球 72.9%</div>
+      <div class="score">让球盘（主让1球）：主 52.6% / 平 20.5% / 客 26.8%</div>
+      <div class="tagline"><span class="tg trend">信号：拜仁主胜1.25超短，让-1主53%，μ3.78全场最高</span><span class="tg risk">风险：低赔价值有限；单点概率≠赛果</span></div>
+      <div class="note">不让球主胜1.25超级大热；让球行主胜升至1.74、客胜降至3.12，方向指向主让1球。让球数标注1，按赔率结构判为主让</div>
+      <div class="meta">λ=2.75/1.04 · RMSE=0.0056 · 领先 58.0pp · 让球方向试算 h=-1（反向RMSE差 0.13092）</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周五007</span><span class="lg">英冠</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span></div>
+      <div class="teams">西布罗姆维奇 <span class="vs">vs</span> 谢菲尔德联</div>
+      <div class="probs"><span>主 50.4%</span><span>平 27.1%</span><span>客 22.6%</span><span class="pick">倾向主队（50%，领先23pp）</span></div>
+      <div class='score'><b>比分参考：</b>1-0(14.6%) / 1-1(12.5%) / 2-0(10.4%) / 0-0(10.3%)</div><div class='score'>总进球 μ=2.28 · 主区间 1-2球（50.0%） · ≥3球 39.8%</div>
+      <div class="score">让球盘（主让1球）：主 24.9% / 平 25.5% / 客 49.6%</div>
+      <div class="tagline"><span class="tg trend">信号：西布罗姆主胜1.77，让-1三项25/25/50均势</span><span class="tg risk">风险：英冠轮换不确定；μ2.28最低、0球尾部约10%</span></div>
+      <div class="note">不让球主胜1.77主队占优；让球行主胜升至3.45、客胜降至1.79，方向指向主让1球</div>
+      <div class="meta">λ=1.42/0.85 · RMSE=0.0071 · 领先 23.3pp · 让球方向试算 h=-1（反向RMSE差 0.18307）</div>
+    </div><div class="card low">
+      <div class="card-h"><span class="num">周五008</span><span class="lg">美职联</span>
+        <span class="cut">21:50截止</span><span class="conf conf-观察级">观察级</span></div>
+      <div class="teams">温哥华白帽 <span class="vs">vs</span> 新英格兰革命</div>
+      <div class="probs"><span>主 63.5%</span><span>平 22.3%</span><span>客 14.1%</span><span class="pick">倾向主队（64%，领先42pp）</span></div>
+      <div class='score'><b>比分参考：</b>1-0(14.6%) / 2-0(13.2%) / 1-1(10.4%) / 2-1(9.3%)</div><div class='score'>总进球 μ=2.51 · 主区间 2-3球（47.0%） · ≥3球 45.9%</div>
+      <div class="score">让球盘（主让1球）：主 37.4% / 平 26.2% / 客 36.4%</div>
+      <div class="tagline"><span class="tg trend">信号：温哥华主胜1.43，主场优势强</span><span class="tg risk">风险：美职联跨赛季状态难核；单点概率≠赛果</span></div>
+      <div class="note">不让球主胜1.43主队大热；让球行主胜升至2.38、客胜降至2.37，方向指向主让1球</div>
+      <div class="meta">λ=1.80/0.71 · RMSE=0.0064 · 领先 41.2pp · 让球方向试算 h=-1（反向RMSE差 0.1697）</div>
+    </div>
+
+<div class="sec"><h2>④ 新技能互校证据（GitHub sports-skills v0.45.4）</h2>
+<div class="okbox"><b>Shin 去水全量互校：16/16 组一致</b>　8 场双盘口各 2 组，betting.devig(shin) 与本地 goals_engine_v2.shin_devig 的公平概率、Shin z、overround 逐项吻合；最大偏差 <b>4.8e-07</b>（仅 CLI 六位小数舍入）。<br>
+<b>边界：</b>同源赔率复算只升格「工程实现正确、可复现」，<b>不构成独立数据源验证、不提升预测能力</b>。</div>
+<table><tr><th>场次</th><th>盘口</th><th>GitHub 技能公平概率</th><th>本地引擎公平概率</th><th>最大偏差</th></tr><tr><td>周五001 悉尼FC–珀斯光荣</td><td>不让球</td><td>0.5781 / 0.2308 / 0.1910</td><td>0.5781 / 0.2308 / 0.1910</td><td class="ok">2.0e-07</td></tr><tr><td>周五001 悉尼FC–珀斯光荣</td><td>让球</td><td>0.3067 / 0.2507 / 0.4426</td><td>0.3067 / 0.2507 / 0.4426</td><td class="ok">4.1e-07</td></tr><tr><td>周五002 尼斯–图卢兹</td><td>不让球</td><td>0.4620 / 0.2464 / 0.2916</td><td>0.4620 / 0.2464 / 0.2916</td><td class="ok">3.9e-07</td></tr><tr><td>周五002 尼斯–图卢兹</td><td>让球</td><td>0.2237 / 0.2171 / 0.5592</td><td>0.2237 / 0.2171 / 0.5592</td><td class="ok">1.2e-07</td></tr><tr><td>周五003 纽伦堡–奥斯纳布吕克</td><td>不让球</td><td>0.5631 / 0.2260 / 0.2109</td><td>0.5631 / 0.2260 / 0.2109</td><td class="ok">2.6e-07</td></tr><tr><td>周五003 纽伦堡–奥斯纳布吕克</td><td>让球</td><td>0.2995 / 0.2386 / 0.4620</td><td>0.2995 / 0.2386 / 0.4620</td><td class="ok">2.0e-08</td></tr><tr><td>周五004 弗洛西诺内–拉齐奥</td><td>不让球</td><td>0.3229 / 0.2176 / 0.4595</td><td>0.3229 / 0.2176 / 0.4595</td><td class="ok">3.9e-07</td></tr><tr><td>周五004 弗洛西诺内–拉齐奥</td><td>让球</td><td>0.5669 / 0.2021 / 0.2310</td><td>0.5669 / 0.2021 / 0.2310</td><td class="ok">3.9e-07</td></tr><tr><td>周五005 格拉夫夏普–赫拉克勒斯</td><td>不让球</td><td>0.1973 / 0.1962 / 0.6065</td><td>0.1973 / 0.1962 / 0.6065</td><td class="ok">4.6e-07</td></tr><tr><td>周五005 格拉夫夏普–赫拉克勒斯</td><td>让球</td><td>0.4117 / 0.2276 / 0.3607</td><td>0.4117 / 0.2276 / 0.3607</td><td class="ok">4.8e-07</td></tr><tr><td>周五006 拜仁慕尼黑–云达不来梅</td><td>不让球</td><td>0.7398 / 0.1463 / 0.1139</td><td>0.7398 / 0.1463 / 0.1139</td><td class="ok">2.9e-07</td></tr><tr><td>周五006 拜仁慕尼黑–云达不来梅</td><td>让球</td><td>0.5219 / 0.2022 / 0.2759</td><td>0.5219 / 0.2022 / 0.2759</td><td class="ok">4.4e-07</td></tr><tr><td>周五007 西布罗姆维奇–谢菲尔德联</td><td>不让球</td><td>0.5125 / 0.2682 / 0.2194</td><td>0.5125 / 0.2682 / 0.2194</td><td class="ok">4.2e-07</td></tr><tr><td>周五007 西布罗姆维奇–谢菲尔德联</td><td>让球</td><td>0.2467 / 0.2467 / 0.5067</td><td>0.2467 / 0.2467 / 0.5067</td><td class="ok">6.0e-08</td></tr><tr><td>周五008 温哥华白帽–新英格兰革命</td><td>不让球</td><td>0.6422 / 0.2233 / 0.1346</td><td>0.6422 / 0.2233 / 0.1346</td><td class="ok">3.7e-07</td></tr><tr><td>周五008 温哥华白帽–新英格兰革命</td><td>让球</td><td>0.3722 / 0.2539 / 0.3739</td><td>0.3722 / 0.2539 / 0.3739</td><td class="ok">4.3e-07</td></tr></table>
+<p style="font-size:12px;color:#e65100;margin-top:10px"><b>实时取数未覆盖：</b>football-data 的 search_team / get_daily_schedule 实时端点超时；<b>未取得 Elo/H2H/积分证据</b>，不引用记忆或估算数据（见 skill_evidence.json）。</p>
+</div>
+
+<div class="sec"><h2>⑤ 专家团复核摘要</h2><div class="mrow"><span class="mrole">欧亚指数</span><div class="mtext">【欧亚指数｜纪欧亚】09:42赛前单点截图，非时序流，仅述静态格局。8场市场指数经Shin去水归一化后，方向分布与引擎1X2逐场吻合，零背离：场1/2/3/6/7/8主让1，场4/5主受让1。场4/5让球行主胜1.61/2.17系受让方定价，属亚系楼层结构、非主队方向信号；让球行最低指数同为结构反映，不作方向解读。强度三档：场6主胜1.25（超短）＞场8主胜1.43（中短）＞场5客胜1.51（中）。随机基准33%，8场皆单点样本&lt;30，一律观察级。互校16组一致（e-7），football-data超时无独立Elo，不编造变化。仅述当前数据，不含投注建议。</div></div><div class="mrow"><span class="mrole">总进球/比分</span><div class="mtext">【总进球｜谭进球】按μ分三档。高μ组：场6拜仁μ3.78（3-4+球约73%、4+球过半、主λ2.75，提示高比分尾部），场4μ3.33/场5μ3.26（3球及以上约63-65%）。中μ组：场3μ2.77/场2μ2.76/场1μ2.58/场8μ2.51（2-3球区间约47%，分布均衡）。低μ组：场7μ2.28（1-2球合计约50%，最可能2球）。尾部：0球风险场7约10%为全场最高，其余7场均低于8%。各场TOP1比分仅10-16%、高度分散，1-1/1-0/2-1/1-2仅作比分参考。互校16组一致，football-data超时未取Elo/H2H，未引用估算数据。不构成任何投注或购买建议。</div></div><div class="mrow"><span class="mrole">冷门与分歧</span><div class="mtext">【冷门猎手｜冷晓锋】无基率不谈冷门：football-data超时无独立冷门基率，Shin去水16组一致仅证算法收敛、非冷门基率；8联赛均不在平台大样本优势层，命中率不可核验。只做风险分层，不给冷门概率。首要观察：场5格拉夫夏普客60%(lead39pp)、客胜1.51大热，但让球盘判主受让+1、三项40/23/37接近，客队大热未获盘口结构同步支持。次级观察：场2尼斯杯赛轮换、场4弗洛西诺内-拉齐奥均势偏客（客队排名1却让主+1）、场7西布罗姆均势。非冷门结构：场6拜仁主73%(1.25)、场8温哥华主64%(1.43)、场1悉尼主57%(1.58，18:30提前截止)方向清晰但低赔价值有限。高风险场次0，观察级4场（场5首要，场2/4/7次级）。置信度⚠️。</div></div><div class="mrow"><span class="mrole">模型仲裁</span><div class="mtext">【模型仲裁｜甄选明】09:46实时capability/kpi：规模101联赛/13040模型(活跃2324)/54679已结算/1213258同指数样本；盲选43.1%、全局主推53.9%(n7157)。优势层（按下界排序）：国际友谊赛62.7%(n834,Wilson59.4,+19.6pp)、西甲57.8%(n894,54.5,+14.7pp)、斯洛伐克丙组70.9%(n55,57.9,+27.8pp)——斯洛伐克点估计最高但n仅55、下界反低于友谊赛，点估计排序误导，故按下界判据。本批8场（澳超/法外围杯/德乙/意甲/荷甲/德甲/英冠/美职）皆不在优势层，无可升格项，历史命中率不可核验；短板侧意丙45.7%、德国地区42.4%、英足总杯48.4%低于盲选，参考宜保守。逐场：强信号✅场6拜仁73%(58pp)/场8温哥华64%(42pp)/场1悉尼57%(33pp)；谨慎⚠️场2尼斯(20pp)/场4拉齐奥(12pp)/场5赫拉克勒斯客60%但穿盘不稳；场3/7中等。互校16组一致(e-7)属算法互校只升工程正确性；football-data超时、Elo/H2H未覆盖；让球方向经±1试算判定，场4/5为主受让+1勿当主让。全部按数据分析定位，不构成赛果承诺。置信度⚠️。</div></div></div>
+
+<div class="sec"><h2>⑥ 证据链与口径声明</h2>
+<p style="font-size:12px">· 输入：09:42 竞彩混合投注截图，8 场双盘口，逐场人工核准赔率</p>
+<p style="font-size:12px">· 本地拟合：<code>predict_1218.py</code> → Shin 去水 + 双约束 NB2·Dixon-Coles，8 场 RMSE 0.0056~0.0096；让球方向试算 ±1 取优</p>
+<p style="font-size:12px">· 算法互校：<code>skill_crosscheck_1218.py</code>（16 组）；独立复现 <code>verify_1218.py</code>（200 项断言全通过）</p>
+<p style="font-size:12px;color:#e65100"><b>能力口径：</b>平台优势层/短板层见 ②；本批赛事无大样本分层，命中率不可核验。单点概率 ≠ 赛果，不承诺命中。</p>
+</div>
+
+<div class="sec"><h2>⑦ 质量审计裁决：<span style="color:#e65100">附条件采信</span></h2>
+<p style="font-size:12px;color:#555">本批研判经双盘口拟合与同源互校确认工程正确、让球方向无歧义（场4/5为主受让+1）；因8场赛事均无大样本优势层、第三方特征（Elo/H2H/积分）未覆盖、概率口径未校准，研判仅作结构参考，不构成赛果承诺或任何投注建议。合规扫描通过：无收益承诺、无绝对化、无行业敏感词、无品牌越界。</p>
+</div>
+
+<div class="foot">本报告为基于公开赔率与历史同指数样本的数据研判，仅供数据分析参考，不构成任何购买建议或收益承诺。<br>结论均可复现：本地脚本 predict_1218.py / verify_1218.py / skill_crosscheck_1218.py。</div>
+<div class="brand">— 数据与研判：凤凰涅槃AI ｜ 官网 soccerdreamai.com ｜ 小程序 / 公众号：足球梦AI</div>
+</div></body></html>
