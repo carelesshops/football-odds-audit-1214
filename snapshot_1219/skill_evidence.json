@@ -1,0 +1,38 @@
+{
+  "generated_at_note": "2026-12-19 16:02 平台能力快照实时调用；截图15:55",
+  "new_skills": {
+    "football-data": {
+      "version": "sports-skills 0.45.4",
+      "get_competitions": "OK（历史批次已验证）",
+      "search_team / get_daily_schedule": "历史批次实时端点多次超时（4分23秒 / 30秒均无响应）",
+      "coverage_this_batch": "未覆盖：Elo / H2H / 积分均未取得，如实标注，不编造",
+      "note": "本批沿用历史结论，实时端点在当前网络下不可用，不引用任何估算数据"
+    },
+    "betting": {
+      "version": "sports-skills 0.45.4",
+      "method": "devig(shin)",
+      "n_odds_sets": 30,
+      "role": "独立算法互校层：同源赔率复算，仅升格工程正确性，不构成独立数据源验证"
+    }
+  },
+  "platform_capability": {
+    "source": "fenghuang-api-access capability --min-n 30 --top 30 + kpi，16:02实时",
+    "blind": 43.1,
+    "global_primary": 53.9,
+    "primary_n": 7180,
+    "scale": {
+      "leagues": 102,
+      "models": 13173,
+      "active_models": 2347,
+      "settled_all": 54851,
+      "same_odds_samples": 1214138
+    },
+    "advantage_leagues_in_batch": [
+      {"league": "西班牙甲级联赛", "hit": 57.8, "n": 913, "wilson": 54.5, "edge_safe_pp": 11.4, "matches": ["周六008 塞维利亚-桑坦德", "周六018 奥萨苏纳-比利亚雷"]},
+      {"league": "英格兰超级联赛", "hit": 55.0, "n": 797, "wilson": 51.5, "edge_safe_pp": 8.4, "matches": ["周六006 布伦特-纽卡斯尔", "周六011 伯恩茅斯-考文垂", "周六012 利兹联-富勒姆", "周六013 曼城-赫尔城", "周六016 利物浦-热刺"]}
+    ],
+    "shortboard_leagues": ["意大利丙级联赛 45.7%(n186)", "德国地区联赛 42.4%(n100)", "英格兰足总杯赛 48.4%(n159)"],
+    "caveat": "平台优势层是平台模型自身主推命中率，不等于本地 goals_engine_v2 引擎在该联赛命中率；不得直接套用，只作分层参考。本批德甲/英冠/澳超/荷甲/意甲不在优势层。"
+  },
+  "honesty": "所有第三方特征缺失已如实标注；未取得的数据不编造；平台conf未校准（avg=0、high_conf_hit_rate=null）；本批图内无平台模型方向数据。"
+}
