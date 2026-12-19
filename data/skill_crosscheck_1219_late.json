@@ -1,0 +1,650 @@
+{
+ "generated_at": "2026-12-19T22:07:22",
+ "cli_version": "sports-skills 0.45.4",
+ "local_engine": "goals_engine_v2.shin_devig (Shin 1993)",
+ "github_skill": "machina-sports/sports-skills betting.devig method=shin",
+ "n_odds_sets": 22,
+ "max_abs_prob_diff": 4.9e-07,
+ "all_match": true,
+ "note": "11场×2盘口=22组赔率全部双盘口；同源赔率复算，属独立算法互校层，不构成独立数据源验证。",
+ "rows": [
+  {
+   "no": 9,
+   "code": "周六009",
+   "home": "美因茨",
+   "away": "科隆",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      2.03,
+      3.55,
+      2.74
+     ],
+     "github_fair": [
+      0.442434,
+      0.238625,
+      0.318941
+     ],
+     "local_fair": [
+      0.442434,
+      0.238625,
+      0.318941
+     ],
+     "max_abs_diff": 3.8e-07,
+     "github_shin_z": 0.06994339351695711,
+     "local_shin_z": 0.069943,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139264,
+     "local_overround": 1.139264,
+     "overround_diff": 4.8e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      3.95,
+      4.1,
+      1.56
+     ],
+     "github_fair": [
+      0.21119,
+      0.202294,
+      0.586516
+     ],
+     "local_fair": [
+      0.21119,
+      0.202294,
+      0.586516
+     ],
+     "max_abs_diff": 3.3e-07,
+     "github_shin_z": 0.07031916155133983,
+     "local_shin_z": 0.070319,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138093,
+     "local_overround": 1.138093,
+     "overround_diff": 3.6e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 10,
+   "code": "周六010",
+   "home": "埃沃斯堡",
+   "away": "汉堡",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.47,
+      4.25,
+      4.5
+     ],
+     "github_fair": [
+      0.624633,
+      0.193949,
+      0.181418
+     ],
+     "local_fair": [
+      0.624633,
+      0.193949,
+      0.181418
+     ],
+     "max_abs_diff": 4.1e-07,
+     "github_shin_z": 0.07063518767717256,
+     "local_shin_z": 0.070635,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.137788,
+     "local_overround": 1.137788,
+     "overround_diff": 4.5e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      2.34,
+      3.9,
+      2.2
+     ],
+     "github_fair": [
+      0.379555,
+      0.214565,
+      0.40588
+     ],
+     "local_fair": [
+      0.379555,
+      0.214565,
+      0.40588
+     ],
+     "max_abs_diff": 2e-07,
+     "github_shin_z": 0.06954218908871362,
+     "local_shin_z": 0.069542,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138306,
+     "local_overround": 1.138306,
+     "overround_diff": 1.4e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 11,
+   "code": "周六011",
+   "home": "伯恩茅斯",
+   "away": "考文垂",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.24,
+      4.95,
+      7.65
+     ],
+     "github_fair": [
+      0.74618,
+      0.160562,
+      0.093258
+     ],
+     "local_fair": [
+      0.74618,
+      0.160562,
+      0.093258
+     ],
+     "max_abs_diff": 4.8e-07,
+     "github_shin_z": 0.07453157982656836,
+     "local_shin_z": 0.074532,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139191,
+     "local_overround": 1.139191,
+     "overround_diff": 2.3e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      1.81,
+      3.85,
+      3.06
+     ],
+     "github_fair": [
+      0.500454,
+      0.217479,
+      0.282067
+     ],
+     "local_fair": [
+      0.500454,
+      0.217479,
+      0.282067
+     ],
+     "max_abs_diff": 4e-07,
+     "github_shin_z": 0.0701211677491424,
+     "local_shin_z": 0.070121,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139024,
+     "local_overround": 1.139024,
+     "overround_diff": 1.7e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 12,
+   "code": "周六012",
+   "home": "利兹联",
+   "away": "富勒姆",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.6,
+      3.42,
+      4.5
+     ],
+     "github_fair": [
+      0.570401,
+      0.248502,
+      0.181096
+     ],
+     "local_fair": [
+      0.570401,
+      0.248502,
+      0.181096
+     ],
+     "max_abs_diff": 4.5e-07,
+     "github_shin_z": 0.07104961460934417,
+     "local_shin_z": 0.07105,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.13962,
+     "local_overround": 1.13962,
+     "overround_diff": 1.2e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      3.42,
+      2.95,
+      1.97
+     ],
+     "github_fair": [
+      0.24901,
+      0.293933,
+      0.457057
+     ],
+     "local_fair": [
+      0.24901,
+      0.293933,
+      0.457057
+     ],
+     "max_abs_diff": 4.4e-07,
+     "github_shin_z": 0.06982113429020734,
+     "local_shin_z": 0.069821,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138995,
+     "local_overround": 1.138995,
+     "overround_diff": 8e-08,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 13,
+   "code": "周六013",
+   "home": "曼城",
+   "away": "赫尔城",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.12,
+      6.75,
+      10.2
+     ],
+     "github_fair": [
+      0.829911,
+      0.108038,
+      0.062051
+     ],
+     "local_fair": [
+      0.829911,
+      0.108038,
+      0.062051
+     ],
+     "max_abs_diff": 4.4e-07,
+     "github_shin_z": 0.0788301055649456,
+     "local_shin_z": 0.07883,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139045,
+     "local_overround": 1.139045,
+     "overround_diff": 4.9e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      2.5,
+      3.65,
+      2.15
+     ],
+     "github_fair": [
+      0.352867,
+      0.231257,
+      0.415875
+     ],
+     "local_fair": [
+      0.352867,
+      0.231257,
+      0.415875
+     ],
+     "max_abs_diff": 3.7e-07,
+     "github_shin_z": 0.06983853324637873,
+     "local_shin_z": 0.069839,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139089,
+     "local_overround": 1.139089,
+     "overround_diff": 1.2e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 14,
+   "code": "周六014",
+   "home": "SBV精英",
+   "away": "阿尔克马",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      4.45,
+      3.96,
+      1.51
+     ],
+     "github_fair": [
+      0.183405,
+      0.210072,
+      0.606523
+     ],
+     "local_fair": [
+      0.183405,
+      0.210072,
+      0.606523
+     ],
+     "max_abs_diff": 4.5e-07,
+     "github_shin_z": 0.07130443970624739,
+     "local_shin_z": 0.071304,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139496,
+     "local_overround": 1.139496,
+     "overround_diff": 1e-08,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      2.12,
+      3.15,
+      2.86
+     ],
+     "github_fair": [
+      0.42238,
+      0.273277,
+      0.304342
+     ],
+     "local_fair": [
+      0.42238,
+      0.273277,
+      0.304342
+     ],
+     "max_abs_diff": 4.7e-07,
+     "github_shin_z": 0.06957082462717504,
+     "local_shin_z": 0.069571,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138809,
+     "local_overround": 1.138809,
+     "overround_diff": 2.2e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 15,
+   "code": "周六015",
+   "home": "AC米兰",
+   "away": "科莫",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      2.35,
+      3.0,
+      2.63
+     ],
+     "github_fair": [
+      0.377634,
+      0.288539,
+      0.333827
+     ],
+     "local_fair": [
+      0.377634,
+      0.288539,
+      0.333827
+     ],
+     "max_abs_diff": 2e-07,
+     "github_shin_z": 0.06960463563202188,
+     "local_shin_z": 0.069605,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139093,
+     "local_overround": 1.139093,
+     "overround_diff": 3.9e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      1.33,
+      4.4,
+      6.25
+     ],
+     "github_fair": [
+      0.693384,
+      0.185329,
+      0.121287
+     ],
+     "local_fair": [
+      0.693384,
+      0.185329,
+      0.121287
+     ],
+     "max_abs_diff": 3.4e-07,
+     "github_shin_z": 0.07283341938558122,
+     "local_shin_z": 0.072833,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139152,
+     "local_overround": 1.139152,
+     "overround_diff": 4.3e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 16,
+   "code": "周六016",
+   "home": "利物浦",
+   "away": "热刺",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.73,
+      3.5,
+      3.63
+     ],
+     "github_fair": [
+      0.525119,
+      0.242365,
+      0.232517
+     ],
+     "local_fair": [
+      0.525119,
+      0.242365,
+      0.232517
+     ],
+     "max_abs_diff": 4.8e-07,
+     "github_shin_z": 0.07033529340883332,
+     "local_shin_z": 0.070335,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139231,
+     "local_overround": 1.139231,
+     "overround_diff": 6e-08,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      3.19,
+      3.7,
+      1.8
+     ],
+     "github_fair": [
+      0.269141,
+      0.227527,
+      0.503332
+     ],
+     "local_fair": [
+      0.269141,
+      0.227527,
+      0.503332
+     ],
+     "max_abs_diff": 4.7e-07,
+     "github_shin_z": 0.07024373723183547,
+     "local_shin_z": 0.070244,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139305,
+     "local_overround": 1.139305,
+     "overround_diff": 4.5e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 17,
+   "code": "周六017",
+   "home": "莱红牛",
+   "away": "多特蒙德",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.65,
+      4.25,
+      3.35
+     ],
+     "github_fair": [
+      0.551988,
+      0.193624,
+      0.254388
+     ],
+     "local_fair": [
+      0.551988,
+      0.193624,
+      0.254388
+     ],
+     "max_abs_diff": 2.7e-07,
+     "github_shin_z": 0.07096421388426091,
+     "local_shin_z": 0.070964,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139862,
+     "local_overround": 1.139862,
+     "overround_diff": 1.9e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      2.8,
+      3.9,
+      1.9
+     ],
+     "github_fair": [
+      0.311123,
+      0.214065,
+      0.474812
+     ],
+     "local_fair": [
+      0.311123,
+      0.214065,
+      0.474812
+     ],
+     "max_abs_diff": 1e-08,
+     "github_shin_z": 0.07046388586411387,
+     "local_shin_z": 0.070464,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139869,
+     "local_overround": 1.139869,
+     "overround_diff": 1e-07,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 18,
+   "code": "周六018",
+   "home": "奥萨苏纳",
+   "away": "比利亚雷",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      3.52,
+      3.1,
+      1.88
+     ],
+     "github_fair": [
+      0.241092,
+      0.278191,
+      0.480717
+     ],
+     "local_fair": [
+      0.241092,
+      0.278191,
+      0.480717
+     ],
+     "max_abs_diff": 4.7e-07,
+     "github_shin_z": 0.0697316611535446,
+     "local_shin_z": 0.069732,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.138586,
+     "local_overround": 1.138586,
+     "overround_diff": 4.5e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      1.7,
+      3.25,
+      4.1
+     ],
+     "github_fair": [
+      0.534752,
+      0.263303,
+      0.201945
+     ],
+     "local_fair": [
+      0.534752,
+      0.263303,
+      0.201945
+     ],
+     "max_abs_diff": 3.2e-07,
+     "github_shin_z": 0.07079127024383566,
+     "local_shin_z": 0.070791,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.13983,
+     "local_overround": 1.13983,
+     "overround_diff": 4e-08,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 19,
+   "code": "周六019",
+   "home": "罗马",
+   "away": "尤文图斯",
+   "pairs": {
+    "不让球": {
+     "odds": [
+      1.85,
+      3.2,
+      3.49
+     ],
+     "github_fair": [
+      0.488712,
+      0.268152,
+      0.243135
+     ],
+     "local_fair": [
+      0.488712,
+      0.268152,
+      0.243135
+     ],
+     "max_abs_diff": 3.7e-07,
+     "github_shin_z": 0.07026766596602943,
+     "local_shin_z": 0.070268,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139573,
+     "local_overround": 1.139573,
+     "overround_diff": 4.9e-07,
+     "match": true
+    },
+    "让球": {
+     "odds": [
+      3.95,
+      3.35,
+      1.7
+     ],
+     "github_fair": [
+      0.210826,
+      0.254442,
+      0.534732
+     ],
+     "local_fair": [
+      0.210826,
+      0.254442,
+      0.534732
+     ],
+     "max_abs_diff": 4.9e-07,
+     "github_shin_z": 0.07079292410331728,
+     "local_shin_z": 0.070793,
+     "shin_z_diff": 0.0,
+     "github_overround": 1.139907,
+     "local_overround": 1.139907,
+     "overround_diff": 3.1e-07,
+     "match": true
+    }
+   }
+  }
+ ]
+}
