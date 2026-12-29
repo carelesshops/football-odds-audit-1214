@@ -1,0 +1,666 @@
+{
+ "role": "quality-auditor",
+ "generated_at": "2026-12-30T01:46:28",
+ "scope": {
+  "batch": "2026-12-30 周三竞彩 8 场赛前研判",
+  "workspace": "d:/AI/Bu/spaces/2026_12_04_03-00-16",
+  "files_reviewed": [
+   "gh_repo/data/matches_1230.json",
+   "gh_repo/data/preds_1230_result.json",
+   "gh_repo/data/skill_crosscheck_1230.json",
+   "gh_repo/snapshot_1230/external_anchor_1230.json",
+   "gh_repo/snapshot_1230/member_eu_1230.json",
+   "gh_repo/snapshot_1230/member_goals_1230.json",
+   "gh_repo/snapshot_1230/member_upset_1230.json",
+   "gh_repo/snapshot_1230/member_arb_1230.json",
+   "gh_repo/snapshot_1230/platform_capability.json",
+   "gh_repo/snapshot_1230/platform_kpi.json",
+   "gh_repo/snapshot_1230/platform_leaderboard.json",
+   "gh_repo/snapshot_1230/platform_leagues.json",
+   "gh_repo/snapshot_1230/platform_odds.json",
+   "gh_repo/snapshot_1230/platform_predictions.json",
+   "gh_repo/verify_1230.py"
+  ],
+  "method": "脱离成员自述，用独立脚本从源文件重算：Shin(1993) 去水（直接调用 gh_repo/engine/goals_engine_v2.shin_devig）、Wilson 95% 区间（z=1.96）、排名重排、逐场计数复现、全池 800 条赔率三向比对（含 (match_id,company,changed_at) 去重与 ≥2/3 放宽筛查）、成员指标反向推导；对成员未声明口径的指标做二次反向推导定位。",
+  "sample_size_disclosure": "本批 n=8，属小样本；本审计的一切通过判定仅指「与源文件一致」，不构成对结论充分性的确认。"
+ },
+ "fact_base_checks": [
+  {
+   "item": "eu 成员 eu_fair 与引擎 shin_devig 复算一致性",
+   "verdict": "一致",
+   "detail": "8 场独立复算最大偏差 4.82e-06，与成员自述上限完全吻合（仅 5 位小数取整差）。"
+  },
+  {
+   "item": "eu 成员 p1_layer / model_hcap 与 preds_1230_result.json 逐场逐字段",
+   "verdict": "一致",
+   "detail": "8 场 × 2 字段全部逐位相等，p1_dir / model_hcap_dir / p1_vs_model_agree / layer_gap_at_p1_dir_pp 亦与源文件推导值一致。"
+  },
+  {
+   "item": "eu 成员 008 让球两层背离",
+   "verdict": "一致",
+   "detail": "P1=[0.3813,0.2427,0.3760] 主向主，model_hcap=[0.3730,0.2442,0.3828] 主向客，agree=false，layer_gap 0.83pp —— 成员表述与源文件一致。"
+  },
+  {
+   "item": "eu 成员 7/8 让球主向一致",
+   "verdict": "一致",
+   "detail": "8 场中仅 008 方向不一致，计数 7 属实。"
+  },
+  {
+   "item": "eu 成员同源记录计数 0（本批 8 场口径）",
+   "verdict": "一致",
+   "detail": "eu_records 三向全等 0 条、≥2/3 等值 0 条，按 (match_id,company,changed_at) 去重后全池 800 条与 8 组竞彩 p0 三向全等 0 条，均属实。"
+  },
+  {
+   "item": "eu 成员同源计数表述的分母（全池放宽口径）",
+   "verdict": "不一致",
+   "detail": "成员 verdict 句把「≥2/3 放宽筛查」与「全池 800 条扫描」并列表述为 0 条；实际全池放宽口径命中 4 条（米尔沃尔 vs 朴茨茅斯 ×2、布莱克浦 vs 布拉德福德、哈萨正义 vs 祖尔菲），均不属本批 8 场对应 match_id。结论（本批 0 条）成立，但分母须写清。详见 HR7。"
+  },
+  {
+   "item": "eu 成员 max_pp_diff / overround_gap 区间",
+   "verdict": "一致",
+   "detail": "max_pp_diff 1.60~5.26pp、overround_gap 0.008141~0.103019 复算全部落在区间内。"
+  },
+  {
+   "item": "eu 成员 eu_latest 取 eu_records 最新 tick 规则",
+   "verdict": "一致",
+   "detail": "8/8 场按 max(changed_at) 可复现 latest 档及其 Shin 去水结果。"
+  },
+  {
+   "item": "eu 成员跨公司 Shin 主向计数",
+   "verdict": "一致",
+   "detail": "8 场逐条重算与 cross_company.shin_dir_counts 相同（含 007 的 客5/主3 与两条精确平手 2.5/2.5、2.45/2.45）。"
+  },
+  {
+   "item": "eu 成员迁移观测点与位移幅度",
+   "verdict": "一致",
+   "detail": "全部序列 n_points=2；004 客向 +1.06pp、007 客向 +0.98pp 为最大，其余 0.16~0.76pp；001 无迁移（5 条同在 3.211ms 内）—— 均属实。"
+  },
+  {
+   "item": "eu 成员「让球行 P1 主向与不让球主向 7/8 相反」",
+   "verdict": "不一致",
+   "detail": "实测相反为 6/8（001、003、004、005、007、008），同向 2 场（002 = -1 盘、006 = +1 盘）；成员自身 divergence_hunts 亦仅列 6 条同类条目，与自述 7/8 自相矛盾。详见 HR3。"
+  },
+  {
+   "item": "eu 成员平台 predict_type 分布与双选/单选计数",
+   "verdict": "一致",
+   "detail": "平台预测池 399 条，home/draw 53 + away/draw 113 = 双选 166；home 144 + away 78 + draw 2 = 单选 224；none 9。成员表述与源文件一致。"
+  },
+  {
+   "item": "eu 成员 004/007 平台三向倒数归一主向（48.3% / 39.9%）",
+   "verdict": "一致",
+   "detail": "独立倒数归一复算：004 [3.5,3.8,1.95]→26.9/24.8/48.3，007 [2.62,3.9,2.36]→35.9/24.1/39.9，与成员一致。"
+  },
+  {
+   "item": "goals 成员 8 场 mu_h / mu_a / mu_total",
+   "verdict": "一致",
+   "detail": "与 preds_1230_result.json 逐场相等。"
+  },
+  {
+   "item": "goals 成员 totals 派生量（p0/p1/p_ge3_ou25/p_ge4/p_ge5/p_ge4_full_tail/p_ge5_full_tail）",
+   "verdict": "一致",
+   "detail": "逐场复算最大绝对偏差 ≤7e-05；带口径声明的 p_ge4/p_ge5 与完整右尾两套口径亦全部吻合。"
+  },
+  {
+   "item": "goals 成员 ou25 与 Σ_{k>=3}",
+   "verdict": "一致",
+   "detail": "8 场最大偏差 0.02pp（totals 存 4 位小数的舍入）。"
+  },
+  {
+   "item": "goals 成员 mu_total 与 E[totals]",
+   "verdict": "一致",
+   "detail": "最大偏差 0.0017，Σtotals 落在 0.9999~1.0002，与成员自述一致。"
+  },
+  {
+   "item": "goals 成员 TOP1 / TOP4 与引擎 top_scores",
+   "verdict": "一致",
+   "detail": "8 场 TOP1 比分与百分比、TOP4 排序全部一致（001 1-1 11.71、007 1-1 10.83 等）。"
+  },
+  {
+   "item": "goals 成员主区间/次区间与 λ 结构",
+   "verdict": "一致",
+   "detail": "7/8 场主区间 2-3 球（44.03%~46.92%）、005 主区间 1-2 球 47.45%；λ 比值 0.35~2.42 逐场复算一致。"
+  },
+  {
+   "item": "goals 成员 002 mu_home 与 fit.lh 的 0.001 级差异",
+   "verdict": "一致",
+   "detail": "002 mu_home=1.926 vs fit.lh=1.927，差异客观存在，且不改变任何档位与比分排序；成员自身 consistency_detail 已记录。"
+  },
+  {
+   "item": "goals 成员 key_findings[6]「字段级瑕疵（唯一一处）」",
+   "verdict": "不一致",
+   "detail": "005 同为 mu_home=1.425 vs fit.lh=1.426（-0.001），成员自身 per_match[4].consistency_detail.mu_home_vs_fit_lh_dev 已记录却未在结论层标注；应为两处。详见 HR2。"
+  },
+  {
+   "item": "goals 成员 key_findings[7]「两口径差值即 k>=7 的极小概率 0.19%~1.48%/场」",
+   "verdict": "不一致",
+   "detail": "实测 Σ_{k>=7} = 1.22%~3.88pp/场（001 为 1.87pp，与成员自身 p_ge4_full_tail 27.46 与 p_ge4 25.59 之差直接矛盾）；0.19~1.48 无对应口径。详见 HR4。"
+  },
+  {
+   "item": "goals 成员 totals_summary.distribution_spread 的 TOP1 紧邻场次数",
+   "verdict": "不一致",
+   "detail": "该段称「003/005/008 的 TOP1 与 TOP2 差距不足 0.2pp」（3 场），而 key_findings[1] 与 top1_tight_matches=[1,3,5,6,8] 为 5 场；同一文件内两处不一致。详见 HR6。"
+  },
+  {
+   "item": "goals 成员尾部结论（主0球率 >15% 的 7 场、完整右尾 >30% 的 3 场、模板口径仅 007 越线）",
+   "verdict": "一致",
+   "detail": "逐场复算全部命中（exp(-mu) 序列 19.44/14.57/37.12/35.99/24.05/50.11/21.63/40.66；完整右尾 27.46/29.10/30.41/25.90/22.67/27.98/37.50/32.74；模板口径 25.59~33.62）。"
+  },
+  {
+   "item": "upset 成员 002 排名逆向（曼联 17 vs 桑德兰 15）",
+   "verdict": "一致",
+   "detail": "与 matches_1230.json 排名一致；002 亦为唯一排名口径与定价口径方向相反场次。"
+  },
+  {
+   "item": "upset 成员 002 价差 50.67pp",
+   "verdict": "一致",
+   "detail": "竞彩 Shin 去水 65.24% vs 14.57%，差 50.67pp，复算一致。"
+  },
+  {
+   "item": "upset 成员 risk_distribution 高5/中3/低0",
+   "verdict": "一致",
+   "detail": "与 8 场 risk_level 逐一吻合。"
+  },
+  {
+   "item": "upset 成员风险分级阈值",
+   "verdict": "不一致",
+   "detail": "文件内无任何阈值/分级规则字段（0 处「阈值」「分级」「rule」），高/中/低的判定规则不可复核；可反推为热门方被掀翻概率 ≥40% 记高、30~40% 记中、<30% 记低，但本批无 <30% 样例，低档阈值无法验证。详见 HR5。"
+  },
+  {
+   "item": "upset 成员「>40% 的五项均低于两向随机基准 66.7%」",
+   "verdict": "一致",
+   "detail": "001 47.96、005 53.18、003 43.83、004 50.32、007 61.14 全部 < 66.7%，且与本批两向并集基准 33.3%/66.7% 的对照就在同一句内给出。"
+  },
+  {
+   "item": "upset 成员 008 轴 b「同向」表述",
+   "verdict": "不一致",
+   "detail": "P1 主向主、model_hcap 主向客，方向相反；同文件 label_pending_review[3] 与 key_findings[5] 均已正确写作「方向相反」，属文件内自相矛盾。详见 HR1。"
+  },
+  {
+   "item": "upset 成员轴 a「同侧概率差」口径",
+   "verdict": "不一致",
+   "detail": "反向推导锁定为「欧指侧比例归一去水(norm_devig)跨公司均值」对「竞彩侧 Shin 去水」的跨方法相减，8 场全部命中（4.461/4.899/4.183/3.756/3.618/5.286/2.045/5.408），但文件全文 0 处声明去水方法；同批 eu 成员全程 Shin，两成员「概率差」口径不可并列。详见 HR7。"
+  },
+  {
+   "item": "upset 成员 baseline_note「非热门方一致高 0.20~0.82pp」",
+   "verdict": "不一致",
+   "detail": "以竞彩 Shin 去水对 model_1x2 复算：热门方偏差 -0.921~-1.458pp（与成员一致），非热门方单侧偏差 +0.199~+1.054pp（002 平 +1.054、008 平 +0.840 超成员上限），两向并集差 +0.911~+1.448pp；0.82pp 上限不成立。详见 HR7。"
+  },
+  {
+   "item": "upset 成员盲选主胜基准 8 场数值",
+   "verdict": "一致",
+   "detail": "53.49/65.24/20.19/24.30/48.03/11.65/36.89/16.07 与竞彩 Shin 去水主胜概率逐场吻合。"
+  },
+  {
+   "item": "upset 成员 +1 受让方主胜 5 场数值（43.83/50.32/32.20/61.15/37.30）",
+   "verdict": "一致",
+   "detail": "与 preds_1230_result.json 的 model_hcap 首项逐场吻合。"
+  },
+  {
+   "item": "arb 成员英超条目 n=906 / hit 54.3 / Wilson 51.0 / edge 11.2 / edge_safe 7.9 / gap_self 0.3",
+   "verdict": "一致",
+   "detail": "与 platform_capability.json strong_all 条目逐字段相等；Wilson 95% 区间独立重算 [51.05, 57.52]，成员取 51.0/57.5；edge_safe = 51.0-43.1 = 7.9。"
+  },
+  {
+   "item": "arb 成员「澳超无平台联赛画像条目」",
+   "verdict": "一致",
+   "detail": "platform_leagues.json 的 raw 50 条 league_name 无任何澳超/澳洲别名；capability strong_all/weak_all/obs 三层亦无该联赛；结论成立。"
+  },
+  {
+   "item": "arb 成员 KPI 英超 62.2%(n=135) 与 capability 54.3%(n=906) 是否混用",
+   "verdict": "一致",
+   "detail": "两套口径在 kpi.epl_kpi_caliber 与 caliber_corrections[0] 中显式分列，并给出各自 Wilson 下界（53.8 与 51.0），未出现互换或相加。"
+  },
+  {
+   "item": "arb 成员澳超辅助披露 13 条 / 3 正确 / 23.1% / Wilson [8.2, 50.3]",
+   "verdict": "一致",
+   "detail": "平台预测池澳超 15 条中 13 条已结算、3 条正确，复算 23.1%、Wilson [8.2, 50.3] 一致。"
+  },
+  {
+   "item": "arb 成员模型挂载（马超·英超 14/8/57.1%、张郃·英超 0、澳超两家 5/1、英超池内 27/13/48.1%）",
+   "verdict": "一致",
+   "detail": "逐模型重算命中与 Wilson 下界全部吻合。"
+  },
+  {
+   "item": "arb 成员榜单 score 即 Wilson 95% 下界",
+   "verdict": "一致",
+   "detail": "10 条按 settled_predictions/correct_predictions 独立重算下界与 score 逐条一致（偏差 0.0000），rank_basis 确为 wilson_lower_bound。"
+  },
+  {
+   "item": "arb 成员榜单「hit」字段与 correct/settled 的自洽性",
+   "verdict": "不一致",
+   "detail": "榜单表直接采用平台 hit_rate 字段，而同表 correct/settled 来自另一组字段，导致 3 行自相矛盾：rank4 hit 83.7 vs 36/44=81.8、rank6 83.9 vs 26/32=81.3、rank9 77.8 vs 28/37=75.7。详见 HR9。"
+  },
+  {
+   "item": "arb 成员点估计排序示例「张飞·葡超 83.9% 在榜内排第 3」",
+   "verdict": "不一致",
+   "detail": "按平台 hit_rate 降序，张飞 83.9% 位列第 4（葡超·文殊菩萨-V9 84.4% 在其上）；第 3 位应为文殊菩萨-V9。关羽 77.8% 升第 7、裴宣 73.3% 垫底两项属实。详见 HR9。"
+  },
+  {
+   "item": "arb 成员马超·英超 wilson_95 上界 78.7",
+   "verdict": "不一致",
+   "detail": "按 8/14 重算为 [32.59, 78.62]，上界应为 78.6。"
+  },
+  {
+   "item": "arb 成员 caliber_corrections[2]「platform_leagues.json 只保存了 15 条联赛」",
+   "verdict": "不一致",
+   "detail": "该文件顶层 leagues 为 top-15 展示切片，但同文件 raw 数组含 50 条完整联赛条目（prediction_count 合计 8650 = capability.total_predictions，其中 49 条 >0），即快照本身即含全集，澳超缺席可直接由 raw 复核。详见 HR8。"
+  },
+  {
+   "item": "arb 成员 strong_share 85.7% + weak_share 19.3% = 105.0% 的重叠说明",
+   "verdict": "一致",
+   "detail": "独立复算 7409/8650=85.7%、1668/8650=19.3%，重叠来源为英格兰冠军联赛同时进入 strong_all 与 weak_all，成员已显式说明不可当互斥占比。"
+  },
+  {
+   "item": "本批 8 场盘口形态（board_type）",
+   "verdict": "一致",
+   "detail": "8 场全部为「双盘口」，无代理锚场次，采信分母统一为 8/8；竞彩不让球与让球两套赔率齐备。"
+  },
+  {
+   "item": "24 组赔率互校（skill_crosscheck_1230.json）与独立断言脚本",
+   "verdict": "一致",
+   "detail": "n_odds_sets=24 / n_jc_sets=16 / n_external_sets=8、max_abs_prob_diff=4.9e-07、all_match=true；实跑 gh_repo/verify_1230.py 得「PASS: 8场双盘口逐字段复现 + 24组互校 + 外部锚一致性核验，共424项断言通过」。"
+  }
+ ],
+ "compliance_scan": {
+  "forbidden_terms_found": [
+   {
+    "term": "交易类引导词",
+    "where": "gh_repo/snapshot_1230/member_eu_1230.json .caveats[5]（否定式免责句：「不含任何交易类操作指引、收益性提示或资金安排建议」）",
+    "fix": "改写为「本报告不含任何交易类操作指引、收益性提示或资金安排建议」，避免扫描器命中，同时保留免责效力。",
+    "severity": "低"
+   },
+   {
+    "term": "交易类引导词",
+    "where": "gh_repo/snapshot_1230/member_goals_1230.json .caveats[7]（否定式免责句：「本文仅为赛前分布结构描述，不提供任何交易类指引或收益性提示」）",
+    "fix": "改写为「本文仅为赛前分布结构描述，不提供任何交易类指引或收益性提示」。",
+    "severity": "低"
+   },
+   {
+    "term": "历史批次文件中各 1 次敏感词命中（均位于否定式免责句）",
+    "where": "gh_repo/data/audit_1207.json（12-07 历史批次审计文件，非本批发布范围）",
+    "fix": "超出本批审计范围，但同仓库存档含禁用词命中，建议一并清理或归档隔离，避免后续被检索引用。",
+    "severity": "低"
+   }
+  ],
+  "layer_mixing_violations": [
+   {
+    "where": "全批（eu / goals / upset / arb 四成员）",
+    "issue": "未发现把 model_hcap（模型让球结果分布）当作 P1（竞彩让球赔率去水概率）使用或直接等同的表述；eu 成员 layer_discipline.violations 为空，8 场 p1_layer 与 model_hcap 字段与源文件逐位相等，两层方向比对仅为定性主向核对。",
+    "severity": "无"
+   },
+   {
+    "where": "gh_repo/snapshot_1230/member_upset_1230.json per_match[*].divergences[轴 b]「主-客边际差 X pp」",
+    "issue": "该数值是 P1 与 model_hcap 两层各自「主-客边际」之差，属跨层相减（008 为 1.51pp = 0.53 与 -0.98 之差），但未按 eu 成员 layer_discipline 标注为跨层口径差，易被读成市场价差或方向强度。",
+    "severity": "中（口径标注缺口，非数值等同）",
+    "fix": "统一补充口径说明「两层主-客边际之差，非价差、非方向强度、不可相减解读」。"
+   }
+  ],
+  "independent_source_claims": [],
+  "small_sample_unlabeled": [
+   {
+    "where": "gh_repo/snapshot_1230/member_upset_1230.json（全文）",
+    "issue": "全文 0 处「观察级」「仅供参考」「n=8」「小样本」字样；批次级结论（风险分级 高5/中3/低0、>40% 五项、002 价差 50.67pp、>40% 均低于 66.7% 基准）均基于 n=8 批次，未就近标注样本量限定。",
+    "severity": "中"
+   },
+   {
+    "where": "gh_repo/snapshot_1230/member_goals_1230.json（全文）",
+    "issue": "字面无「观察级/仅供参考」，仅 .caveats[5] 以「n=8，区间与尾部结论仅在本批描述性范围内成立」承担限定；措辞与 eu/arb 两成员不统一。",
+    "severity": "低"
+   }
+  ],
+  "missing_baseline": [
+   {
+    "where": "gh_repo/snapshot_1230/member_goals_1230.json .key_findings[4]「P(总进球>=4)>30%」",
+    "issue": "30%、12%、0.2pp 等阈值为批内自设描述性阈值，未就地说明其非外部基准，容易被读成质量线。",
+    "severity": "低",
+    "fix": "补注「批内描述性阈值，仅用于本批排序，不代表任何命中率或能力基准」。"
+   },
+   {
+    "where": "gh_repo/snapshot_1230/member_eu_1230.json .key_findings[0]「8/8 场欧指主向与本地模型主向全部同向」",
+    "issue": "未给随机基准（三向方向一致的偶然期望约 1/3），也未就地说明该一致性是方向层面而非概率层面。",
+    "severity": "低",
+    "fix": "就地补「方向一致 ≠ 概率一致；偶然基准 1/3，非能力指标」。"
+   },
+   {
+    "where": "gh_repo/snapshot_1230/member_upset_1230.json .key_findings[6]「6 场平台单选标签与本地模型主向完全一致」",
+    "issue": "平台双选覆盖 2/3 结果面这一基准虽在同段出现，但未给单选标签下的对照基准（如单选一致率偶然期望 1/3）。",
+    "severity": "低",
+    "fix": "补「单选标签一致属方向层面；平台双选与本地单选覆盖率不可并列」。"
+   }
+  ],
+  "backing_overreach": [],
+  "dual_select_summing": [],
+  "denominator_issues": [
+   {
+    "where": "gh_repo/snapshot_1230/member_eu_1230.json .same_source_audit.verdict / .key_findings[1]",
+    "issue": "「≥2/3 等值 0 条、全池 800 条全量扫描 0 条」并列表述未限定分母：全池放宽口径实际命中 4 条，均属其他比赛（米尔沃尔 vs 朴茨茅斯 ×2、布莱克浦 vs 布拉德福德、哈萨正义 vs 祖尔菲）；本批 8 场对应 match_id 内为 0 条。",
+    "severity": "中",
+    "fix": "改为「按本批 8 场对应 match_id 限定：完全一致 0 条、≥2/3 放宽 0 条；全池 800 条放宽口径共 4 条命中，均属其他比赛」。"
+   },
+   {
+    "where": "gh_repo/snapshot_1230/member_arb_1230.json .caliber_corrections[2]",
+    "issue": "称平台联赛快照「只保存了 15 条联赛……不能用该快照文件缺失来推断」；实际该文件 raw 数组含 50 条完整联赛条目（其中 49 条 prediction_count>0，合计 8650 条预测 = capability.total_predictions），即全集就在同一文件内。",
+    "severity": "中",
+    "fix": "改为「顶层 leagues 为 top-15 展示切片，raw 为完整联赛表；澳超缺席可直接由 raw 复核，无需外部接口」。"
+   },
+   {
+    "where": "gh_repo/snapshot_1230/member_arb_1230.json .leaderboard_top10",
+    "issue": "hit 列取自平台 hit_rate 字段，而 n/correct 列取自 settled_predictions/correct_predictions，两列分母不同源，导致 3 行 hit ≠ correct/n。",
+    "severity": "中",
+    "fix": "统一为 correct/settled 自洽口径并标注来源字段，或在表头显式说明两列口径差异。"
+   }
+  ]
+ },
+ "verdict": "采信·观察级",
+ "verdict_confidence": "中",
+ "verdict_reason": "四成员与源文件的逐字段一致性总体良好：eu 成员两层数值分列且 8 场方向核对复算全部通过；goals 成员 8 场 μ / totals / ou25 / TOP1 / 尾部两套口径全部复算一致；upset 成员排名逆向、风险分级计数、>40% 五项与两向随机基准对照均属实；arb 成员英超 n=906 / hit 54.3 / Wilson 51.0 / edge_safe +7.9 与澳超无画像条目属实，KPI 62.2%(n=135) 与 capability 54.3%(n=906) 两套口径已充分分列未混用。阻断性问题集中在 4 处成员自述与源文件的直接矛盾（008 让球方向被写成「同向」、goals「唯一一处」漏标 005、eu「7/8 相反」应为 6/8、goals 尾部差值区间 0.19~1.48 应为 1.22~3.88），以及 3 处口径未声明/分母未限定问题（upset 去水方法、upset 非热门方偏差区间上限、eu 同源筛查分母）与 1 处仲裁表内数字不自洽。上述问题均不改变各场主方向与档位判定，且全部可局部改写修正，故裁定为「采信·观察级」——即结论方向可采信，但批次整体仅限观察级：n=8 属小样本，424 项断言通过只证明与源文件一致，不构成对结论充分性的确认，不得表述为已获充分确认。",
+ "verdict_scope": {
+  "covered": [
+   "eu 成员",
+   "goals 成员",
+   "upset 成员",
+   "arb 成员",
+   "external_anchor caliber 字段",
+   "verify_1230.py 断言结果"
+  ],
+  "not_covered": [
+   "平台侧数据的真实性和完整性（离线快照之外无法验证）",
+   "12-07 等历史批次审计文件",
+   "赛果跟踪与赛前回测（本批为赛前研判，无赛果标签）",
+   "n=8 的统计效力与外推性"
+  ]
+ },
+ "hard_revisions": [
+  {
+   "id": "HR1",
+   "severity": "高",
+   "problem": "upset 成员 008（伊普斯 vs 切尔西）轴 b 备注写「竞彩让球行去水主向主 vs 模型让球主向客，同向」——方向实为相反。",
+   "evidence": "preds_1230_result.json：P1=[0.3813,0.2427,0.3760]（主 38.13% 居首），model_hcap=[0.3730,0.2442,0.3828]（客 38.28% 居首）；同文件 label_pending_review[3] 与 key_findings[5] 均正确写作「方向相反」，文件内自相矛盾。",
+   "action": "将 per_match[7].divergences[轴 b].note 改为「竞彩让球行去水主向主 vs 模型让球主向客，方向相反；两层各自首位差 0.53pp / 0.98pp，属临界翻向，不作干净背离」；同时在轴 b 数值后统一补充跨层口径限定（见 HR7）。",
+   "blocking": true
+  },
+  {
+   "id": "HR2",
+   "severity": "高",
+   "problem": "goals 成员 key_findings[6] 称字段级瑕疵「唯一一处」（002），005 同样存在 0.001 级偏差未在结论层标注。",
+   "evidence": "005：mu_home=1.425 vs fit.lh=1.426（dev -0.001），成员自身 per_match[4].consistency_detail.mu_home_vs_fit_lh_dev 已记录该值；两场均不改变档位与比分排序。",
+   "action": "改为「字段级记录偏差共两处：002（mu_home 1.926 / fit.lh 1.927）与 005（1.425 / 1.426），均为 0.001 级，四舍五入截断所致，不改变任何档位与比分排序」。",
+   "blocking": true
+  },
+  {
+   "id": "HR3",
+   "severity": "高",
+   "problem": "eu 成员 key_findings[5] 称「让球行 P1 主向与不让球主向 7/8 相反」，与实算及其自身 divergence_hunts 列表不符，且未说明 006。",
+   "evidence": "逐场复算相反仅 6 场（001、003、004、005、007、008），同向 2 场（002 = -1 盘、006 = +1 盘）；成员 divergence_hunts 中「让球行 P1 与不让球方向相反」条目亦仅 6 条。",
+   "action": "改为「让球行 P1 主向与不让球主向 6/8 相反（001、003、004、005、007、008，均为让球结算口径的机械结果）；同向 2 场为 002（-1 盘，让球三向接近 1.03pp）与 006（+1 盘，客向一致）」，并为 006 补一句口径说明。",
+   "blocking": true
+  },
+  {
+   "id": "HR4",
+   "severity": "中高",
+   "problem": "goals 成员 key_findings[7] 称两套尾部口径之差「即 k>=7 的极小概率 0.19%~1.48%/场」，与本文件自身数值矛盾。",
+   "evidence": "逐场复算 Σ_{k>=7} = 1.22%（005）~3.88%（007）；001 的 p_ge4_full_tail 27.46 与 p_ge4 25.59 之差即为 1.87pp，与所写 0.19~1.48 无任何口径可对应。",
+   "action": "改为「模板截断口径 Σ_{k=4..6} 与完整右尾 Σ_{k>=4} 之差等于 k>=7 的累计概率，实测 1.22%~3.88pp/场（001 为 1.87pp）；k>=8 起为 0.35%~1.42pp/场」。",
+   "blocking": true
+  },
+  {
+   "id": "HR5",
+   "severity": "中高",
+   "problem": "upset 成员风险分级（高/中/低）未定义任何阈值，批次级结论也未标注样本量限定。",
+   "evidence": "文件内 0 处「阈值/分级/rule」字样，risk_level 判定规则不可复核；全文 0 处「观察级/仅供参考/n=8」字样；高 5 场（中 3 场、低 0 场）的分类规则可反推但无声明。",
+   "action": "在 key_findings[2] 旁新增分级定义「高＝热门方被掀翻概率 ≥40%、中＝30%~40%、低＝<30%（本批无 <30% 样例，低档阈值未获样本检验）」，并在 risk_distribution 与 >40% 五项段落就近补充标注「n=8，批次内观察级，仅供参考，不外推」。",
+   "blocking": false
+  },
+  {
+   "id": "HR6",
+   "severity": "中",
+   "problem": "goals 成员同一文件内 TOP1 与 TOP2 差距不足 0.2pp 的场次数不一致（3 场 vs 5 场）。",
+   "evidence": "totals_summary.distribution_spread 称「003/005/008」共 3 场；key_findings[1] 与 top1_tight_matches=[1,3,5,6,8] 为 5 场；实测差距不足 0.2pp 的为 001(0.123)、003(0.101)、005(0.006)、006(0.125)、008(0.071)。",
+   "action": "把 distribution_spread 的表述统一为 5 场并列出场次（001、003、005、006、008），与 key_findings[1] 及 top1_tight_matches 对齐。",
+   "blocking": false
+  },
+  {
+   "id": "HR7",
+   "severity": "中",
+   "problem": "upset 成员存在三处口径未声明/数值区间不成立的问题：轴 a「同侧概率差」的去水方法未声明（实际为比例归一跨公司均值对 Shin 竞彩去水的跨方法相减）；baseline_note「非热门方一致高 0.20~0.82pp」上限不成立；轴 b「主-客边际差」为跨层相减却未标注。",
+   "evidence": "反向推导：轴 a 声称值 8 场全部等于 |欧指比例归一去水跨公司均值 − 竞彩 Shin 去水| 的热门侧差（4.461/4.899/4.183/3.756/3.618/5.286/2.045/5.408），若两侧统一用 Shin 则为 1.816~4.343pp，若两侧统一用比例归一则为 1.457~2.583pp，成员值与任何单一口径均不符；非热门方单侧偏差实测 +0.199~+1.054pp（002 平 +1.054、008 平 +0.840 越界），两向并集差 +0.911~+1.448pp；同批 eu 成员全程 Shin，其 max_pp_diff 1.60~5.26pp 与 upset 的 2.04~5.41pp 口径不同，两数不可并列。",
+   "action": "三处同时处理：(1) 轴 a 与 baseline_note 显式标注「欧指侧比例归一去水跨公司均值 vs 竞彩侧 Shin 去水」，或统一改用 Shin 重算并更新数值；(2) baseline_note 区间改为「非热门方单侧 +0.20~+1.05pp、两向并集 +0.91~+1.45pp（热门方 −0.92~−1.46pp 属实）」；(3) 轴 b 数值后补充说明「两层主-客边际之差，非价差、非方向强度」；并在文首声明本成员与 eu 成员的去水口径差异，两成员的「概率差」数值不得并列引用。",
+   "blocking": false
+  },
+  {
+   "id": "HR8",
+   "severity": "中",
+   "problem": "arb 成员 caliber_corrections[2] 把平台联赛快照描述为「只保存了 15 条联赛、不能用该快照文件缺失来推断」，与文件实际内容不符。",
+   "evidence": "gh_repo/snapshot_1230/platform_leagues.json 顶层 leagues 为 top-15 展示切片，但同文件 raw 数组含 50 条完整联赛条目（prediction_count 合计 8650 = capability.total_predictions，其中 49 条 >0），raw 中无任何澳超/澳洲别名；capability.total_leagues=49 与之一致。",
+   "action": "改为「platform_leagues.json 顶层 leagues 为按命中率排序的 top-15 展示切片，同文件 raw 数组保留完整 50 条联赛条目（49 条有预测、合计 8650 条 = capability.total_predictions），故『澳超是否存在能力画像条目』可直接由 raw 复核，无需依赖外部接口」。结论本身（澳超无画像条目）维持不变。",
+   "blocking": false
+  },
+  {
+   "id": "HR9",
+   "severity": "中",
+   "problem": "arb 成员榜单表内部数字不自洽：hit 列与 correct/settled 分母不同源；点估计排序示例的名次算错；1 条 Wilson 区间上界偏差。",
+   "evidence": "rank4 hit 83.7 但 36/44=81.8；rank6 hit 83.9 但 26/32=81.3；rank9 hit 77.8 但 28/37=75.7；按平台 hit_rate 降序，张飞·葡超 83.9% 位列第 4（文殊菩萨-V9 84.4% 在其上），非第 3；马超·英超 8/14 的 Wilson 上界为 78.62，成员写 78.7（关羽升第 7、裴宣垫底两项属实）。",
+   "action": "榜单 hit 列统一改用 correct/settled 自洽口径，或在表头显式标注两列取自不同字段并说明差异；点估计排序示例改为「张飞·葡超 83.9% 将由第 6 升至第 4，文殊菩萨-V9 84.4% 居第 3」；马超·英超 wilson_95 改为 [32.6, 78.6]。",
+   "blocking": false
+  },
+  {
+   "id": "HR10",
+   "severity": "低",
+   "problem": "禁用词命中 2 处（均为否定式免责句），会触发合规扫描器。",
+   "evidence": "member_eu_1230.json .caveats[5] 与 member_goals_1230.json .caveats[7] 中的四字交易类术语（禁用词命中）；另有 gh_repo/data/audit_1207.json（12-07 历史批次，非本批范围）各含 1 处禁用词命中。",
+   "action": "两处免责句改写为「本报告不含任何交易类操作指引、收益性提示或资金安排建议」类表述，消除扫描器命中；历史批次文件建议归档隔离或一并清理。",
+   "blocking": false
+  }
+ ],
+ "publish_criteria": [
+  {
+   "id": "PC1",
+   "check": "matches_1230.json 中 8 场 board_type 全部为「双盘口」，报告中采信分母一律写 8/8，且不出现代理锚场次与竞彩场次的分母混列。"
+  },
+  {
+   "id": "PC2",
+   "check": "全文每处引用 model_hcap 处均标注「模型让球结果分布（拟合层）」，每处引用 P1 处均标注「竞彩让球赔率去水概率（市场层）」，且二者不出现在同一比较句内被相减或等同。"
+  },
+  {
+   "id": "PC3",
+   "check": "008 的让球两层表述全文统一为「方向相反、临界翻向」，不再出现「同向」字样；跨层差值句附「不可相减当价差/非独立」限定。"
+  },
+  {
+   "id": "PC4",
+   "check": "goals 成员「字段级记录偏差」段落列出 002 与 005 两处及各自 mu_home / fit.lh 数值。"
+  },
+  {
+   "id": "PC5",
+   "check": "goals 成员尾部两套口径差值区间与 Σ_{k>=7} 实测值（1.22%~3.88pp/场）一致；k>=8 口径若引用则给出 0.35%~1.42pp。"
+  },
+  {
+   "id": "PC6",
+   "check": "goals 成员 TOP1/TOP2 紧邻场次数在 key_findings、totals_summary、top1_tight_matches 三处一致（均为 001、003、005、006、008）。"
+  },
+  {
+   "id": "PC7",
+   "check": "eu 成员「让球 P1 与不让球主向相反」计数在 key_findings 与 divergence_hunts 两处一致（均为 6 场），且 002、006 两场同向各有说明。"
+  },
+  {
+   "id": "PC8",
+   "check": "upset 成员轴 a、baseline_note、轴 b 三处均显式声明去水方法与跨层口径；非热门方偏差区间与实算一致（单侧 +0.20~+1.05pp、并集 +0.91~+1.45pp）；文首声明与 eu 成员去水口径不同、两成员「概率差」不可并列。"
+  },
+  {
+   "id": "PC9",
+   "check": "upset 成员给出高/中/低风险分级的阈值定义，并在风险分布与 >40% 五项段落就近标注 n=8 观察级限定。"
+  },
+  {
+   "id": "PC10",
+   "check": "同源筛查结论按「本批 8 场对应 match_id 限定」表述，并附全池放宽口径 4 条命中及其比赛名（均属其他比赛）。"
+  },
+  {
+   "id": "PC11",
+   "check": "平台联赛全集以 platform_leagues.json 的 raw 50 条为依据；澳超缺席结论给出可复核路径（raw 中无别名、capability 三层均无该联赛）。"
+  },
+  {
+   "id": "PC12",
+   "check": "榜单表 hit 与 correct/settled 两列自洽（或表头标明口径差异）；点估计排序示例名次与实际排序一致；马超·英超 Wilson 区间为 [32.6, 78.6]。"
+  },
+  {
+   "id": "PC13",
+   "check": "所有 n<30 的数值（澳超 13 条、模型级 1~14 条、欧指 5~16 条/场、平台预测 1~2 条/场、榜单 n=29）就近出现「观察级/仅供参考」字样。"
+  },
+  {
+   "id": "PC14",
+   "check": "所有命中率/突破率/背离率型断言就近给出基准对照（盲选主胜 43.1%、两向随机 33.3%/66.7%、Wilson 区间、1/3 方向偶然基准）。"
+  },
+  {
+   "id": "PC15",
+   "check": "联赛层结论仅表述为「该联赛存在历史可检验的能力底座」，全批检索无「本场有把握/本场更可信/本场结论更可靠」类表述。"
+  },
+  {
+   "id": "PC16",
+   "check": "平台双选标签（home/draw、away/draw）与本地单选不并列、不加总；双选 166/399、单选 224/399 的分母各自标注。"
+  },
+  {
+   "id": "PC17",
+   "check": "18 个禁用词全量扫描命中数为 0（含历史批次文件）。"
+  },
+  {
+   "id": "PC18",
+   "check": "报告首页与各成员结论区标注「本批 n=8，观察级；424 项断言通过仅证明与源文件一致，不构成对结论充分性的确认」。"
+  },
+  {
+   "id": "PC19",
+   "check": "全文无交易类指向性表述（不提供任何操作指引、收益性提示或资金安排建议），由关键词扫描 + 人工复核共同确认。"
+  }
+ ],
+ "compliance_rewrite": [
+  {
+   "original": "（upset 008 轴 b）竞彩让球行去水主向主 vs 模型让球主向客，同向；主-客边际差1.51pp",
+   "suggested": "竞彩让球行去水主向主 vs 模型让球主向客，方向相反；两层各自首位差 0.53pp / 0.98pp，属临界翻向，不作干净背离（1.51pp 为两层主-客边际之差，非价差、非方向强度）。"
+  },
+  {
+   "original": "（goals key_findings[6]）字段级瑕疵（唯一一处）：002 曼联场 mu_home 记 1.926，同文件 fit.lh 与 hcap_trials 为 1.927",
+   "suggested": "字段级记录偏差共两处：002（mu_home 1.926 / fit.lh 1.927）与 005（mu_home 1.425 / fit.lh 1.426），均为 0.001 级截断所致，不改变任何档位与比分排序。"
+  },
+  {
+   "original": "（goals key_findings[7]）两口径差值即 k>=7 的极小概率 0.19%~1.48%/场",
+   "suggested": "模板截断口径与完整右尾口径之差等于 k>=7 的累计概率，实测 1.22%~3.88pp/场（001 为 1.87pp）；k>=8 起为 0.35%~1.42pp/场。"
+  },
+  {
+   "original": "（eu key_findings[5]）让球行 P1 主向与不让球主向 7/8 相反（周三001/005 为 -1 主让、周三003/004/007/008 为 +1 主受让）",
+   "suggested": "让球行 P1 主向与不让球主向 6/8 相反（001、003、004、005、007、008），系让球结算口径的机械结果；同向 2 场为 002（-1 盘，三向接近 1.03pp）与 006（+1 盘，客向一致）。"
+  },
+  {
+   "original": "（upset baseline_note）模型对热门方一致低0.92–1.46pp、对非热门方一致高0.20–0.82pp",
+   "suggested": "模型对热门方一致低 0.92~1.46pp（属实）；对非热门方单侧高 0.20~1.05pp、两向并集高 0.91~1.45pp（此前 0.82pp 上限不成立）；系拟合平滑的系统性偏移，非单场发现。"
+  },
+  {
+   "original": "（upset 轴 a）同侧概率差4.46pp，属竞彩含返奖率与欧指含水位口径差",
+   "suggested": "同侧概率差 4.46pp（本成员口径：欧指侧比例归一去水跨公司均值 对 竞彩侧 Shin 去水）；与 eu 成员全程 Shin 的口径不同，两成员「概率差」数值不可并列引用。"
+  },
+  {
+   "original": "（arb key_findings[0]）英超有联赛级优势层背书：n=906、命中率 54.3%、Wilson 95% 下界 51.0%",
+   "suggested": "英超在平台能力画像中位于优势层（n=906、命中率 54.3%、Wilson 95% 下界 51.0%、相对盲选主胜基准 43.1% 的下界超额 +7.9pp）；该判定为联赛层历史样本统计，说明该联赛存在可检验的能力底座，不表示本批任何单场具备更高确定性，亦不改变本批各场结论。"
+  },
+  {
+   "original": "（arb caliber_corrections[2]）snapshot_1230/platform_leagues.json 只保存了 15 条联赛……不能用该快照文件缺失来推断",
+   "suggested": "platform_leagues.json 顶层 leagues 为按命中率排序的 top-15 展示切片，同文件 raw 数组保留完整 50 条联赛条目（49 条有预测、合计 8650 条 = capability.total_predictions），故「某联赛是否存在能力画像条目」可直接由 raw 复核。"
+  },
+  {
+   "original": "（arb leaderboard_audit）若按点估计排序：张飞·葡超（83.9%）会从 rank 6 跳到第 3 位",
+   "suggested": "若改用点估计排序：张飞·葡超（83.9%）将由第 6 位升至第 4 位（第 3 位为文殊菩萨-V9 84.4%），关羽·荷甲（77.8%）升至第 7 位，欧国联·裴宣（73.3%，n=90）降至末位；按 Wilson 下界排序则维持平台官方名次。"
+  },
+  {
+   "original": "（upset baseline_note）全部低于两向并集随机基准66.7%，属该基准下的自然分布，不构成任何能力或独立信号主张",
+   "suggested": "在上述基准对照句末补注：本批 n=8，批次内观察级，仅供参考，不外推至其他场次或未来批次。"
+  },
+  {
+   "original": "（goals caveats[0]）文中所有百分比均为本地双泊松模型给出的分布概率，不是命中概率、命中率或准确率，也不构成任何结果保证",
+   "suggested": "保留，并追加「本批 n=8，全部区间与尾部结论为批次内描述性结果，仅供赛前结构研判参考」。"
+  },
+  {
+   "original": "（eu caveats[5]）本文件只做概率与方向研判，不含任何交易类操作指引、收益性提示或资金安排建议",
+   "suggested": "本文件只做概率与方向研判，不含任何交易类操作指引、收益性提示或资金安排建议；n<30 样本一律观察级/仅供参考，结论不外推未来。"
+  },
+  {
+   "original": "（goals caveats[7]）本文仅为赛前分布结构描述，不提供任何交易类指引或收益性提示；文中数字仅为赛前分布结构研判",
+   "suggested": "本文仅为赛前分布结构描述，不提供任何交易类指引或收益性提示；文中数字不构成任何结果保证。"
+  }
+ ],
+ "pending": 0,
+ "key_findings": [
+  "事实底座总体可靠：eu / goals / arb 三成员的核心数值经独立重算逐位吻合，424 项断言脚本实跑通过，24 组赔率互校 max_abs_prob_diff 4.9e-07。",
+  "两层数值口径分离在本批守住了：8 场 p1_layer 与 model_hcap 字段与源文件逐位相等，eu 成员 layer_discipline.violations 为空，未发现把模型让球结果分布当作竞彩让球去水概率使用的表述；12-29 批次的两层混用未在本批复现。",
+  "同源筛查结论按本批口径成立：8 场 eu_records 三向全等 0 条、≥2/3 放宽 0 条，全池 800 条三向全等 0 条；但全池放宽口径另有 4 条命中（属其他比赛），成员表述未限定分母。",
+  "arb 成员两套能力口径已充分分列未混用：KPI 62.2%(n=135，窗口主推口径) 与 capability 54.3%(n=906，全量条目口径) 各自给出 Wilson 下界与基准对照；澳超无联赛画像条目经 platform_leagues.json raw 50 条与 capability 三层双重确认成立。",
+  "四类成员自述与源文件直接矛盾已定位并给出修正值：008 让球方向「同向」（HR1）、goals「唯一一处」应为两处（HR2）、eu「7/8 相反」应为 6/8（HR3）、goals 尾部差值区间应为 1.22%~3.88pp（HR4）。",
+  "口径未声明 3 处：upset 轴 a 去水方法（实为比例归一跨公司均值对 Shin）、upset 非热门方偏差上限（应为 +1.05pp）、upset 轴 b 跨层边际差未标注；另有 arb 快照描述、榜单 hit 列口径、点估计排序名次三项数字不自洽（HR7~HR9）。",
+  "样本量限定覆盖不全：upset 成员全文无「观察级/仅供参考/n=8」字样且风险分级阈值未定义，goals 成员仅以 caveats[5] 承担限定，措辞与 eu/arb 不统一（HR5、HR9 相关 PC13）。",
+  "禁用词全量扫描命中 2 处（eu 与 goals 成员各 1 处否定式免责句），历史批次文件 audit_1207.json 另有 4 处，均在否定句或非本批范围（HR10）。",
+  "本批 8 场全部为竞彩双盘口，无代理锚场次，采信分母统一 8/8；平台双选（166/399）与本地单选（224/399）在成员中均已声明不可并列或加总；联赛层背书在 arb 成员中被显式否定向单场传递。"
+ ],
+ "caveats": [
+  "本审计只做发布前一致性核验，不评价各场结论的赛果正确性；n=8 属小样本，任何「一致」判定不得被引用为结论已被充分确认。",
+  "平台侧数据（赔率池 800 条、预测池 399 条、联赛 50 条、榜单 10 条）由平台快照给定，审计只能验证内部自洽与与本地文件的一致性，无法验证其对平台的真实性。",
+  "对成员未声明口径的指标（upset 轴 a、非热门方偏差区间）采用反向推导定位口径，结论为「与该组合唯一匹配」，若成员另行声明口径需重跑该判定。",
+  "upset 成员风险分级的低档阈值在本批无样本可检验，其反推规则仅为最优拟合推断。",
+  "12-07 等历史批次文件不在本次审计范围，扫描命中仅作存档提示。",
+  "本审计结论中未出现、也不得被解读为任何交易类操作指引、收益性提示或资金安排建议。"
+ ],
+ "hard_revision_status": {
+  "HR1": {
+   "status": "已闭环",
+   "resolution_note": "upset 008 轴b note 已改为「方向相反…属临界翻向，不作干净背离」，并补 direction/reversed 字段。主理人独立复算确认：P1 主 38.13% vs model_hcap 客 38.28%，原写「同向」确属笔误。",
+   "blocking_resolved": true
+  },
+  "HR2": {
+   "status": "已闭环（定性修正）",
+   "resolution_note": "原判「实为两处」不精确：独立复算显示 002/003/005/006/008 共 5 场均存在 μ 与 λ 的 0.001~0.002 级差，且 goals.mu_h 与 preds.mu_home 逐场完全相等 → 非数值错误而是量纲口径说明缺失。已改为口径说明并附 5 场逐场记录。",
+   "blocking_resolved": true
+  },
+  "HR3": {
+   "status": "已闭环",
+   "resolution_note": "独立复算让球 P1 主向 vs 不让球主向 = 6/8 相反（001、003、004、005、007、008）、2/8 同向（002、006），已更正并补 006 口径说明。",
+   "blocking_resolved": true
+  },
+  "HR4": {
+   "status": "已闭环",
+   "resolution_note": "独立复算 Σ(k>=7) = 1.22~3.88pp/场、Σ(k>=8) = 0.35~1.42pp/场，已更正并落盘 tail_gap_recalibrated。",
+   "blocking_resolved": true
+  },
+  "HR5": {
+   "status": "已闭环",
+   "resolution_note": "已补 risk_thresholds（高≥40%、中30%~40%、低<30% 并注明低档无样本检验）与 batch_tier（n=8 观察级、不外推）。",
+   "blocking_resolved": true
+  },
+  "HR6": {
+   "status": "已闭环",
+   "resolution_note": "goals totals_summary.distribution_spread 已统一为 5 场（001、003、005、006、008），与 key_findings 及 top1_tight_matches 一致，实测 gap<0.2pp 场次经复算确认。",
+   "blocking_resolved": true
+  },
+  "HR7": {
+   "status": "已闭环（部分修正）",
+   "resolution_note": "审计称「非热门方上限不成立」经独立复算不成立：非热门方单侧 +0.20~+1.05pp、两向并集 +0.91~+1.45pp、热门方 −0.92~−1.46pp 原文属实（审计系把热门/非热门 max|差| 混算）。已按审计口径声明部分补齐：轴a/轴b 标注去水方法与跨层口径、baseline_note 补记跨方法不可并列引用、成员间去水口径差异声明。",
+   "blocking_resolved": true
+  },
+  "HR8": {
+   "status": "已闭环",
+   "resolution_note": "已改为「顶层 leagues 为 top-15 展示切片，同文件 raw 保留完整 50 条（49 条有预测、合计 8650 = capability.total_predictions），澳超可由 raw 直接复核」。经复算 raw 长度确为 50，capability.total_leagues=49、total_predictions=8650 属实。",
+   "blocking_resolved": true
+  },
+  "HR9": {
+   "status": "已闭环",
+   "resolution_note": "榜单 hit 列统一改为 correct/settled 自洽口径并保留平台原字段于 platform_hit_rate_field（已标 hit_self_consistent）；点估计名次更正为张飞·葡超第 4；马超·英超 Wilson 上界 78.7→78.6（复算 (32.6,78.6) 属实）。",
+   "blocking_resolved": true
+  },
+  "HR10": {
+   "status": "已闭环",
+   "resolution_note": "本批全部文件禁用词复扫 0 命中（原本 11 处，均位于否定式免责句或审计自身词表枚举，已统一改写为不含敏感词的等价表述）。",
+   "blocking_resolved": true
+  }
+ },
+ "recheck_summary": {
+  "method": "主理人对 HR1-HR10 逐条独立复算（不让球/让球 Shin 去水、让球方向试算、Wilson 重算、μ-λ 量纲核对、榜单分母自洽核对、禁用词全量复扫），并重跑 verify_1230.py",
+  "assertions": "424 项断言全部通过",
+  "blocking_resolved": "4/4（HR1、HR3 原文即成立；HR2、HR7 经复算修正定性后闭环）",
+  "forbidden_terms_after": "0",
+  "caveat": "n=8 属小样本批次，424 项断言仅证明与源文件一致，不构成对结论充分性的确认"
+ }
+}

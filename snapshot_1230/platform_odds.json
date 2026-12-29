@@ -1,0 +1,8004 @@
+{
+ "odds": [
+  {
+   "match_id": 26148126,
+   "match": "中央海岸水手 vs 墨尔本城",
+   "company": "数据源I(英国)",
+   "home": 4.54,
+   "draw": 3.78,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:40:39.672636",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148126,
+   "match": "中央海岸水手 vs 墨尔本城",
+   "company": "数据源F",
+   "home": 4.2,
+   "draw": 3.93,
+   "away": 1.58,
+   "changed_at": "2026-12-30T00:40:39.671734",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148126,
+   "match": "中央海岸水手 vs 墨尔本城",
+   "company": "数据源K(菲律宾)",
+   "home": 4.85,
+   "draw": 3.85,
+   "away": 1.63,
+   "changed_at": "2026-12-30T00:40:39.670412",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148126,
+   "match": "中央海岸水手 vs 墨尔本城",
+   "company": "数据源G",
+   "home": 4.25,
+   "draw": 3.65,
+   "away": 1.6,
+   "changed_at": "2026-12-30T00:40:39.669306",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148126,
+   "match": "中央海岸水手 vs 墨尔本城",
+   "company": "数据源B",
+   "home": 4.7,
+   "draw": 4.25,
+   "away": 1.66,
+   "changed_at": "2026-12-30T00:40:39.657814",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148047,
+   "match": "埃斯托里尔 vs 艾华卡",
+   "company": "数据源I(英国)",
+   "home": 2.39,
+   "draw": 3.14,
+   "away": 2.59,
+   "changed_at": "2026-12-30T00:40:39.647416",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源I(英国)",
+   "home": 4.64,
+   "draw": 3.94,
+   "away": 1.58,
+   "changed_at": "2026-12-30T00:40:39.636068",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源F",
+   "home": 4.7,
+   "draw": 4.25,
+   "away": 1.51,
+   "changed_at": "2026-12-30T00:40:39.635396",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源K(菲律宾)",
+   "home": 4.45,
+   "draw": 3.95,
+   "away": 1.66,
+   "changed_at": "2026-12-30T00:40:39.634115",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148045,
+   "match": "阿斯顿维拉 vs 利物浦",
+   "company": "数据源I(英国)",
+   "home": 2.45,
+   "draw": 3.62,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:40:39.623050",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148045,
+   "match": "阿斯顿维拉 vs 利物浦",
+   "company": "数据源K(菲律宾)",
+   "home": 2.45,
+   "draw": 3.75,
+   "away": 2.45,
+   "changed_at": "2026-12-30T00:40:39.615151",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148045,
+   "match": "阿斯顿维拉 vs 利物浦",
+   "company": "数据源G",
+   "home": 2.4,
+   "draw": 3.5,
+   "away": 2.35,
+   "changed_at": "2026-12-30T00:40:39.614127",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "数据源K(菲律宾)",
+   "home": 2.6,
+   "draw": 3.45,
+   "away": 2.24,
+   "changed_at": "2026-12-30T00:40:39.602306",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "数据源B",
+   "home": 2.56,
+   "draw": 3.5,
+   "away": 2.12,
+   "changed_at": "2026-12-30T00:40:39.599123",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源I(英国)",
+   "home": 1.7,
+   "draw": 3.52,
+   "away": 4.03,
+   "changed_at": "2026-12-30T00:40:39.594055",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源F",
+   "home": 1.66,
+   "draw": 3.68,
+   "away": 3.97,
+   "changed_at": "2026-12-30T00:40:39.591673",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源K(菲律宾)",
+   "home": 1.72,
+   "draw": 3.8,
+   "away": 4.25,
+   "changed_at": "2026-12-30T00:40:39.590644",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148033,
+   "match": "阿伯丁 vs 马瑟韦尔",
+   "company": "数据源I(英国)",
+   "home": 2.12,
+   "draw": 3.28,
+   "away": 2.89,
+   "changed_at": "2026-12-30T00:40:39.585294",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148033,
+   "match": "阿伯丁 vs 马瑟韦尔",
+   "company": "数据源F",
+   "home": 2.12,
+   "draw": 3.58,
+   "away": 2.68,
+   "changed_at": "2026-12-30T00:40:39.584723",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148033,
+   "match": "阿伯丁 vs 马瑟韦尔",
+   "company": "数据源K(菲律宾)",
+   "home": 2.25,
+   "draw": 3.55,
+   "away": 2.83,
+   "changed_at": "2026-12-30T00:40:39.583783",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148034,
+   "match": "邓迪联 vs 凯尔特人",
+   "company": "数据源I(英国)",
+   "home": 5.2,
+   "draw": 4.5,
+   "away": 1.41,
+   "changed_at": "2026-12-30T00:40:39.575201",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源I(英国)",
+   "home": 2.2,
+   "draw": 3.14,
+   "away": 2.86,
+   "changed_at": "2026-12-30T00:40:39.536727",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源F",
+   "home": 2.1,
+   "draw": 3.53,
+   "away": 2.73,
+   "changed_at": "2026-12-30T00:40:39.536216",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源K(菲律宾)",
+   "home": 2.2,
+   "draw": 3.5,
+   "away": 2.95,
+   "changed_at": "2026-12-30T00:40:39.535361",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源G",
+   "home": 2.09,
+   "draw": 3.35,
+   "away": 2.8,
+   "changed_at": "2026-12-30T00:40:39.524568",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源B",
+   "home": 2.07,
+   "draw": 3.65,
+   "away": 2.91,
+   "changed_at": "2026-12-30T00:40:39.522823",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148029,
+   "match": "水晶宫 vs 伯恩茅斯",
+   "company": "数据源I(英国)",
+   "home": 3.21,
+   "draw": 3.37,
+   "away": 2.02,
+   "changed_at": "2026-12-30T00:40:39.480590",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "数据源I(英国)",
+   "home": 3.84,
+   "draw": 3.65,
+   "away": 1.76,
+   "changed_at": "2026-12-30T00:40:39.462578",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "数据源F",
+   "home": 3.67,
+   "draw": 3.78,
+   "away": 1.73,
+   "changed_at": "2026-12-30T00:40:39.457773",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148030,
+   "match": "富勒姆 vs 阿森纳",
+   "company": "数据源I(英国)",
+   "home": 6.1,
+   "draw": 4.08,
+   "away": 1.44,
+   "changed_at": "2026-12-30T00:40:39.447449",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148030,
+   "match": "富勒姆 vs 阿森纳",
+   "company": "数据源K(菲律宾)",
+   "home": 6.2,
+   "draw": 4.25,
+   "away": 1.48,
+   "changed_at": "2026-12-30T00:40:39.446119",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148031,
+   "match": "曼彻斯特联 vs 桑德兰",
+   "company": "数据源I(英国)",
+   "home": 1.54,
+   "draw": 3.93,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:40:39.417523",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148031,
+   "match": "曼彻斯特联 vs 桑德兰",
+   "company": "数据源F",
+   "home": 1.47,
+   "draw": 4.3,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:40:39.415026",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源I(英国)",
+   "home": 3.76,
+   "draw": 3.07,
+   "away": 1.82,
+   "changed_at": "2026-12-30T00:40:39.380793",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源K(菲律宾)",
+   "home": 3.8,
+   "draw": 3.2,
+   "away": 1.84,
+   "changed_at": "2026-12-30T00:40:39.372650",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源B",
+   "home": 3.95,
+   "draw": 3.35,
+   "away": 1.82,
+   "changed_at": "2026-12-30T00:40:39.359164",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148872,
+   "match": "海法夏普尔 vs 内坦亚马卡比",
+   "company": "数据源B",
+   "home": 2.78,
+   "draw": 3.4,
+   "away": 2.01,
+   "changed_at": "2026-12-30T00:40:38.627847",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "数据源I(英国)",
+   "home": 1.37,
+   "draw": 4.15,
+   "away": 5.7,
+   "changed_at": "2026-12-30T00:40:38.619700",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "数据源I(英国)",
+   "home": 1.49,
+   "draw": 3.81,
+   "away": 4.74,
+   "changed_at": "2026-12-30T00:40:38.604046",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源I(英国)",
+   "home": 5.1,
+   "draw": 4.21,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:40:38.572086",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源K(菲律宾)",
+   "home": 5.1,
+   "draw": 4.21,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:40:38.570866",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源I(英国)",
+   "home": 1.44,
+   "draw": 4.12,
+   "away": 5.3,
+   "changed_at": "2026-12-30T00:40:38.556391",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源F",
+   "home": 1.38,
+   "draw": 4.55,
+   "away": 5.5,
+   "changed_at": "2026-12-30T00:40:38.556067",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源K(菲律宾)",
+   "home": 1.44,
+   "draw": 4.12,
+   "away": 5.3,
+   "changed_at": "2026-12-30T00:40:38.554929",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源I(英国)",
+   "home": 3.23,
+   "draw": 3.38,
+   "away": 1.94,
+   "changed_at": "2026-12-30T00:40:38.522829",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源B",
+   "home": 3.25,
+   "draw": 3.65,
+   "away": 1.93,
+   "changed_at": "2026-12-30T00:40:38.516298",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147929,
+   "match": "北安普顿 vs 切尔滕汉姆",
+   "company": "数据源B",
+   "home": 2.08,
+   "draw": 3.25,
+   "away": 3.2,
+   "changed_at": "2026-12-30T00:40:38.513098",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147934,
+   "match": "约克城 vs 弗利特伍德",
+   "company": "数据源B",
+   "home": 2.13,
+   "draw": 3.65,
+   "away": 2.8,
+   "changed_at": "2026-12-30T00:40:38.499244",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源I(英国)",
+   "home": 1.83,
+   "draw": 3.15,
+   "away": 3.89,
+   "changed_at": "2026-12-30T00:40:37.824997",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源K(菲律宾)",
+   "home": 1.83,
+   "draw": 3.15,
+   "away": 3.89,
+   "changed_at": "2026-12-30T00:40:37.823693",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源B",
+   "home": 1.51,
+   "draw": 4.3,
+   "away": 5.4,
+   "changed_at": "2026-12-30T00:40:37.815850",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源I(英国)",
+   "home": 1.88,
+   "draw": 3.29,
+   "away": 4.08,
+   "changed_at": "2026-12-30T00:40:37.793791",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源K(菲律宾)",
+   "home": 1.88,
+   "draw": 3.3,
+   "away": 4.08,
+   "changed_at": "2026-12-30T00:40:37.790804",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源B",
+   "home": 3.1,
+   "draw": 3.25,
+   "away": 2.21,
+   "changed_at": "2026-12-30T00:40:37.786209",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源I(英国)",
+   "home": 4.52,
+   "draw": 3.78,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:40:37.721892",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源F",
+   "home": 4.15,
+   "draw": 3.7,
+   "away": 1.63,
+   "changed_at": "2026-12-30T00:40:37.719073",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源K(菲律宾)",
+   "home": 4.52,
+   "draw": 3.78,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:40:37.717519",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源F",
+   "home": 2.23,
+   "draw": 3.41,
+   "away": 2.61,
+   "changed_at": "2026-12-30T00:40:37.711260",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147945,
+   "match": "韦康比流浪者 vs 斯蒂夫尼奇",
+   "company": "数据源I(英国)",
+   "home": 1.85,
+   "draw": 3.2,
+   "away": 3.7,
+   "changed_at": "2026-12-30T00:40:37.683200",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147945,
+   "match": "韦康比流浪者 vs 斯蒂夫尼奇",
+   "company": "数据源F",
+   "home": 1.77,
+   "draw": 3.38,
+   "away": 3.78,
+   "changed_at": "2026-12-30T00:40:37.682557",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147945,
+   "match": "韦康比流浪者 vs 斯蒂夫尼奇",
+   "company": "数据源K(菲律宾)",
+   "home": 1.85,
+   "draw": 3.2,
+   "away": 3.7,
+   "changed_at": "2026-12-30T00:40:37.665963",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147945,
+   "match": "韦康比流浪者 vs 斯蒂夫尼奇",
+   "company": "数据源B",
+   "home": 1.81,
+   "draw": 3.5,
+   "away": 3.85,
+   "changed_at": "2026-12-30T00:40:37.664507",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源K(菲律宾)",
+   "home": 1.55,
+   "draw": 3.98,
+   "away": 4.42,
+   "changed_at": "2026-12-30T00:40:37.650301",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源B",
+   "home": 1.55,
+   "draw": 4.35,
+   "away": 4.5,
+   "changed_at": "2026-12-30T00:40:37.649310",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源F",
+   "home": 3.42,
+   "draw": 3.38,
+   "away": 1.87,
+   "changed_at": "2026-12-30T00:40:37.643407",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源B",
+   "home": 3.5,
+   "draw": 3.45,
+   "away": 1.9,
+   "changed_at": "2026-12-30T00:40:37.641334",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源F",
+   "home": 5.9,
+   "draw": 4.75,
+   "away": 1.35,
+   "changed_at": "2026-12-30T00:40:37.631055",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源G",
+   "home": 5.5,
+   "draw": 4.3,
+   "away": 1.39,
+   "changed_at": "2026-12-30T00:40:37.628784",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源B",
+   "home": 5.7,
+   "draw": 4.65,
+   "away": 1.41,
+   "changed_at": "2026-12-30T00:40:37.623977",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147941,
+   "match": "普利茅斯 vs 米尔顿凯恩斯",
+   "company": "数据源F",
+   "home": 2.29,
+   "draw": 3.62,
+   "away": 2.42,
+   "changed_at": "2026-12-30T00:40:37.581103",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源I(英国)",
+   "home": 4.21,
+   "draw": 3.54,
+   "away": 1.88,
+   "changed_at": "2026-12-30T00:40:37.564049",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源K(菲律宾)",
+   "home": 4.21,
+   "draw": 3.54,
+   "away": 1.88,
+   "changed_at": "2026-12-30T00:40:37.562813",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源I(英国)",
+   "home": 2.96,
+   "draw": 3.39,
+   "away": 2.38,
+   "changed_at": "2026-12-30T00:40:37.323398",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源F",
+   "home": 2.63,
+   "draw": 3.55,
+   "away": 2.22,
+   "changed_at": "2026-12-30T00:40:37.308328",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源K(菲律宾)",
+   "home": 2.98,
+   "draw": 3.37,
+   "away": 2.38,
+   "changed_at": "2026-12-30T00:40:37.299371",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源G",
+   "home": 3.0,
+   "draw": 3.2,
+   "away": 2.08,
+   "changed_at": "2026-12-30T00:40:37.276255",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源I(英国)",
+   "home": 1.83,
+   "draw": 3.28,
+   "away": 4.37,
+   "changed_at": "2026-12-30T00:40:37.222404",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源K(菲律宾)",
+   "home": 1.83,
+   "draw": 3.28,
+   "away": 4.37,
+   "changed_at": "2026-12-30T00:40:37.221636",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源B",
+   "home": 1.86,
+   "draw": 3.2,
+   "away": 4.3,
+   "changed_at": "2026-12-30T00:40:37.200622",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148946,
+   "match": "巴赫拉 vs 穆桑纳",
+   "company": "数据源I(英国)",
+   "home": 2.85,
+   "draw": 2.03,
+   "away": 3.59,
+   "changed_at": "2026-12-30T00:40:37.103131",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148946,
+   "match": "巴赫拉 vs 穆桑纳",
+   "company": "数据源K(菲律宾)",
+   "home": 2.85,
+   "draw": 2.04,
+   "away": 3.59,
+   "changed_at": "2026-12-30T00:40:37.083178",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源I(英国)",
+   "home": 3.22,
+   "draw": 1.49,
+   "away": 8.2,
+   "changed_at": "2026-12-30T00:40:36.939635",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源K(菲律宾)",
+   "home": 3.25,
+   "draw": 1.48,
+   "away": 8.4,
+   "changed_at": "2026-12-30T00:40:36.931972",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源G",
+   "home": 2.85,
+   "draw": 1.44,
+   "away": 9.25,
+   "changed_at": "2026-12-30T00:40:36.922991",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源B",
+   "home": 3.4,
+   "draw": 1.48,
+   "away": 9.3,
+   "changed_at": "2026-12-30T00:40:36.841779",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148949,
+   "match": "锡卜 vs 锡卜青年人",
+   "company": "数据源U",
+   "home": 2.07,
+   "draw": 3.14,
+   "away": 3.24,
+   "changed_at": "2026-12-30T00:25:47.677615",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148949,
+   "match": "锡卜 vs 锡卜青年人",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.05,
+   "draw": 3.14,
+   "away": 3.16,
+   "changed_at": "2026-12-30T00:25:47.677110",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148949,
+   "match": "锡卜 vs 锡卜青年人",
+   "company": "数据源A(英国)",
+   "home": 2.05,
+   "draw": 3.1,
+   "away": 3.2,
+   "changed_at": "2026-12-30T00:25:47.676474",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148948,
+   "match": "纳达 vs 费加亚",
+   "company": "数据源BN",
+   "home": 1.42,
+   "draw": 4.0,
+   "away": 7.6,
+   "changed_at": "2026-12-30T00:25:47.670565",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148948,
+   "match": "纳达 vs 费加亚",
+   "company": "数据源U",
+   "home": 1.4,
+   "draw": 3.82,
+   "away": 7.5,
+   "changed_at": "2026-12-30T00:25:47.669764",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148948,
+   "match": "纳达 vs 费加亚",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.39,
+   "draw": 3.82,
+   "away": 7.1,
+   "changed_at": "2026-12-30T00:25:47.668825",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148948,
+   "match": "纳达 vs 费加亚",
+   "company": "数据源A(英国)",
+   "home": 1.42,
+   "draw": 3.7,
+   "away": 7.0,
+   "changed_at": "2026-12-30T00:25:47.666822",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148043,
+   "match": "勒内森斯 vs 拉巴特联盟",
+   "company": "数据源U",
+   "home": 1.74,
+   "draw": 3.08,
+   "away": 4.84,
+   "changed_at": "2026-12-30T00:25:46.544304",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148043,
+   "match": "勒内森斯 vs 拉巴特联盟",
+   "company": "数据源J",
+   "home": 1.78,
+   "draw": 3.18,
+   "away": 4.79,
+   "changed_at": "2026-12-30T00:25:46.543872",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148043,
+   "match": "勒内森斯 vs 拉巴特联盟",
+   "company": "流动性(英国)",
+   "home": 1.8,
+   "draw": 3.1,
+   "away": 4.5,
+   "changed_at": "2026-12-30T00:25:46.543441",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148043,
+   "match": "勒内森斯 vs 拉巴特联盟",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.72,
+   "draw": 3.08,
+   "away": 4.7,
+   "changed_at": "2026-12-30T00:25:46.543046",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148043,
+   "match": "勒内森斯 vs 拉巴特联盟",
+   "company": "数据源A(英国)",
+   "home": 1.75,
+   "draw": 3.0,
+   "away": 4.75,
+   "changed_at": "2026-12-30T00:25:46.542594",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148043,
+   "match": "勒内森斯 vs 拉巴特联盟",
+   "company": "数据源D(英国)",
+   "home": 1.75,
+   "draw": 2.9,
+   "away": 4.5,
+   "changed_at": "2026-12-30T00:25:46.542051",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148026,
+   "match": "Wydad AC vs 拉巴特皇家武装力量",
+   "company": "数据源U",
+   "home": 2.67,
+   "draw": 2.77,
+   "away": 2.61,
+   "changed_at": "2026-12-30T00:25:46.532092",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148026,
+   "match": "Wydad AC vs 拉巴特皇家武装力量",
+   "company": "数据源J",
+   "home": 2.7,
+   "draw": 2.85,
+   "away": 2.76,
+   "changed_at": "2026-12-30T00:25:46.531595",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148026,
+   "match": "Wydad AC vs 拉巴特皇家武装力量",
+   "company": "流动性(英国)",
+   "home": 2.75,
+   "draw": 2.8,
+   "away": 2.63,
+   "changed_at": "2026-12-30T00:25:46.531118",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148026,
+   "match": "Wydad AC vs 拉巴特皇家武装力量",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.67,
+   "draw": 2.77,
+   "away": 2.61,
+   "changed_at": "2026-12-30T00:25:46.519491",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148026,
+   "match": "Wydad AC vs 拉巴特皇家武装力量",
+   "company": "数据源A(英国)",
+   "home": 2.9,
+   "draw": 2.9,
+   "away": 2.35,
+   "changed_at": "2026-12-30T00:25:46.519107",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148026,
+   "match": "Wydad AC vs 拉巴特皇家武装力量",
+   "company": "数据源D(英国)",
+   "home": 2.75,
+   "draw": 2.8,
+   "away": 2.45,
+   "changed_at": "2026-12-30T00:25:46.518377",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147985,
+   "match": "冠忠南区U22 vs 港会U22",
+   "company": "数据源U",
+   "home": 2.88,
+   "draw": 3.72,
+   "away": 2.03,
+   "changed_at": "2026-12-30T00:25:46.513240",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147985,
+   "match": "冠忠南区U22 vs 港会U22",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.88,
+   "draw": 3.5,
+   "away": 2.05,
+   "changed_at": "2026-12-30T00:25:46.512441",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147985,
+   "match": "冠忠南区U22 vs 港会U22",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.81,
+   "draw": 3.72,
+   "away": 2.01,
+   "changed_at": "2026-12-30T00:25:46.510874",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147985,
+   "match": "冠忠南区U22 vs 港会U22",
+   "company": "数据源A(英国)",
+   "home": 2.75,
+   "draw": 3.8,
+   "away": 2.05,
+   "changed_at": "2026-12-30T00:25:46.509243",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148020,
+   "match": "费萨里 vs 艾沙尔特",
+   "company": "数据源U",
+   "home": 1.64,
+   "draw": 3.35,
+   "away": 4.99,
+   "changed_at": "2026-12-30T00:25:46.498549",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148020,
+   "match": "费萨里 vs 艾沙尔特",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.62,
+   "draw": 3.35,
+   "away": 4.85,
+   "changed_at": "2026-12-30T00:25:46.498129",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148020,
+   "match": "费萨里 vs 艾沙尔特",
+   "company": "数据源A(英国)",
+   "home": 1.65,
+   "draw": 3.3,
+   "away": 4.75,
+   "changed_at": "2026-12-30T00:25:46.497538",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148012,
+   "match": "Al Buqa'a vs 阿洛顿",
+   "company": "数据源BN",
+   "home": 2.55,
+   "draw": 3.15,
+   "away": 2.7,
+   "changed_at": "2026-12-30T00:25:46.492040",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148012,
+   "match": "Al Buqa'a vs 阿洛顿",
+   "company": "数据源U",
+   "home": 2.45,
+   "draw": 3.02,
+   "away": 2.61,
+   "changed_at": "2026-12-30T00:25:46.491563",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148012,
+   "match": "Al Buqa'a vs 阿洛顿",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.55,
+   "draw": 3.1,
+   "away": 2.63,
+   "changed_at": "2026-12-30T00:25:46.491117",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148012,
+   "match": "Al Buqa'a vs 阿洛顿",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.45,
+   "draw": 3.02,
+   "away": 2.61,
+   "changed_at": "2026-12-30T00:25:46.490594",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148012,
+   "match": "Al Buqa'a vs 阿洛顿",
+   "company": "数据源A(英国)",
+   "home": 2.4,
+   "draw": 3.0,
+   "away": 2.75,
+   "changed_at": "2026-12-30T00:25:46.489763",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148647,
+   "match": "施塔德勒纳尔 vs 穆翁戈皇家雄鹰",
+   "company": "数据源U",
+   "home": 1.51,
+   "draw": 4.2,
+   "away": 5.31,
+   "changed_at": "2026-12-30T00:25:46.487698",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148647,
+   "match": "施塔德勒纳尔 vs 穆翁戈皇家雄鹰",
+   "company": "数据源A(英国)",
+   "home": 1.45,
+   "draw": 4.1,
+   "away": 5.5,
+   "changed_at": "2026-12-30T00:25:46.479989",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148281,
+   "match": "尤尼斯堡坊 vs 科隆杜",
+   "company": "数据源U",
+   "home": 2.73,
+   "draw": 3.02,
+   "away": 2.36,
+   "changed_at": "2026-12-30T00:25:45.350555",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148281,
+   "match": "尤尼斯堡坊 vs 科隆杜",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.73,
+   "draw": 3.02,
+   "away": 2.36,
+   "changed_at": "2026-12-30T00:25:45.349850",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148281,
+   "match": "尤尼斯堡坊 vs 科隆杜",
+   "company": "数据源A(英国)",
+   "home": 2.75,
+   "draw": 3.2,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:25:45.349288",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148281,
+   "match": "尤尼斯堡坊 vs 科隆杜",
+   "company": "数据源D(英国)",
+   "home": 2.9,
+   "draw": 2.8,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:25:45.345595",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148018,
+   "match": "阿布扎比半岛 vs 班尼亚斯",
+   "company": "数据源U",
+   "home": 1.35,
+   "draw": 4.5,
+   "away": 6.98,
+   "changed_at": "2026-12-30T00:25:45.342343",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148018,
+   "match": "阿布扎比半岛 vs 班尼亚斯",
+   "company": "数据源I(英国)",
+   "home": 1.36,
+   "draw": 3.89,
+   "away": 5.7,
+   "changed_at": "2026-12-30T00:25:45.341517",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148018,
+   "match": "阿布扎比半岛 vs 班尼亚斯",
+   "company": "数据源J",
+   "home": 1.4,
+   "draw": 4.85,
+   "away": 6.76,
+   "changed_at": "2026-12-30T00:25:45.341194",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148018,
+   "match": "阿布扎比半岛 vs 班尼亚斯",
+   "company": "流动性(英国)",
+   "home": 1.36,
+   "draw": 4.6,
+   "away": 6.0,
+   "changed_at": "2026-12-30T00:25:45.340703",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148018,
+   "match": "阿布扎比半岛 vs 班尼亚斯",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.34,
+   "draw": 4.5,
+   "away": 6.65,
+   "changed_at": "2026-12-30T00:25:45.340140",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148018,
+   "match": "阿布扎比半岛 vs 班尼亚斯",
+   "company": "数据源A(英国)",
+   "home": 1.38,
+   "draw": 4.0,
+   "away": 7.0,
+   "changed_at": "2026-12-30T00:25:45.339636",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148018,
+   "match": "阿布扎比半岛 vs 班尼亚斯",
+   "company": "数据源D(英国)",
+   "home": 1.4,
+   "draw": 4.33,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:25:45.338943",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "数据源BN",
+   "home": 1.39,
+   "draw": 4.8,
+   "away": 6.6,
+   "changed_at": "2026-12-30T00:25:45.334024",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "数据源U",
+   "home": 1.32,
+   "draw": 4.75,
+   "away": 7.24,
+   "changed_at": "2026-12-30T00:25:45.333710",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "数据源I(英国)",
+   "home": 1.36,
+   "draw": 4.02,
+   "away": 5.51,
+   "changed_at": "2026-12-30T00:25:45.333347",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "数据源J",
+   "home": 1.37,
+   "draw": 5.07,
+   "away": 7.01,
+   "changed_at": "2026-12-30T00:25:45.332962",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "流动性(英国)",
+   "home": 1.33,
+   "draw": 5.0,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:25:45.332681",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.31,
+   "draw": 4.75,
+   "away": 6.9,
+   "changed_at": "2026-12-30T00:25:45.332398",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "数据源A(英国)",
+   "home": 1.4,
+   "draw": 4.5,
+   "away": 6.0,
+   "changed_at": "2026-12-30T00:25:45.332034",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148003,
+   "match": "阿布扎比统一 vs 迪拜哈塔",
+   "company": "数据源D(英国)",
+   "home": 1.36,
+   "draw": 4.6,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:25:45.331238",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "数据源BN",
+   "home": 1.53,
+   "draw": 4.3,
+   "away": 5.2,
+   "changed_at": "2026-12-30T00:25:45.303486",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "数据源U",
+   "home": 1.45,
+   "draw": 4.2,
+   "away": 5.57,
+   "changed_at": "2026-12-30T00:25:45.302942",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "数据源I(英国)",
+   "home": 1.47,
+   "draw": 3.7,
+   "away": 4.59,
+   "changed_at": "2026-12-30T00:25:45.302468",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "数据源J",
+   "home": 1.52,
+   "draw": 4.52,
+   "away": 5.3,
+   "changed_at": "2026-12-30T00:25:45.302052",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "流动性(英国)",
+   "home": 1.5,
+   "draw": 4.33,
+   "away": 4.75,
+   "changed_at": "2026-12-30T00:25:45.301633",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.44,
+   "draw": 4.2,
+   "away": 5.35,
+   "changed_at": "2026-12-30T00:25:45.301198",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "数据源A(英国)",
+   "home": 1.5,
+   "draw": 4.33,
+   "away": 4.5,
+   "changed_at": "2026-12-30T00:25:45.300675",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148002,
+   "match": "迪拜青年国民 vs 卡尔巴联盟",
+   "company": "数据源D(英国)",
+   "home": 1.5,
+   "draw": 4.0,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:25:45.299945",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "数据源BN",
+   "home": 3.75,
+   "draw": 3.4,
+   "away": 1.93,
+   "changed_at": "2026-12-30T00:25:45.292122",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "数据源U",
+   "home": 3.7,
+   "draw": 3.42,
+   "away": 1.83,
+   "changed_at": "2026-12-30T00:25:45.291769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "数据源I(英国)",
+   "home": 3.33,
+   "draw": 3.04,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:25:45.291403",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "数据源J",
+   "home": 3.89,
+   "draw": 3.49,
+   "away": 1.97,
+   "changed_at": "2026-12-30T00:25:45.291154",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "数据源H(直布罗陀)",
+   "home": 3.7,
+   "draw": 3.4,
+   "away": 1.9,
+   "changed_at": "2026-12-30T00:25:45.290892",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "流动性(英国)",
+   "home": 3.7,
+   "draw": 3.3,
+   "away": 1.87,
+   "changed_at": "2026-12-30T00:25:45.290582",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 3.6,
+   "draw": 3.42,
+   "away": 1.81,
+   "changed_at": "2026-12-30T00:25:45.290333",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "数据源A(英国)",
+   "home": 3.75,
+   "draw": 3.5,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:25:45.290022",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147983,
+   "match": "布里斯班狮吼女足 vs 珀斯光荣女足",
+   "company": "数据源D(英国)",
+   "home": 3.6,
+   "draw": 3.1,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:25:45.289553",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148009,
+   "match": "穆福利拉流浪者 vs 红箭",
+   "company": "数据源U",
+   "home": 4.54,
+   "draw": 2.8,
+   "away": 1.88,
+   "changed_at": "2026-12-30T00:25:45.265244",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148871,
+   "match": "纽罗兹 vs 阿比尔",
+   "company": "数据源U",
+   "home": 2.29,
+   "draw": 2.99,
+   "away": 2.96,
+   "changed_at": "2026-12-30T00:25:45.261072",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148871,
+   "match": "纽罗兹 vs 阿比尔",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.3,
+   "draw": 3.1,
+   "away": 3.0,
+   "changed_at": "2026-12-30T00:25:45.260585",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148871,
+   "match": "纽罗兹 vs 阿比尔",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.27,
+   "draw": 2.99,
+   "away": 2.88,
+   "changed_at": "2026-12-30T00:25:45.260207",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148871,
+   "match": "纽罗兹 vs 阿比尔",
+   "company": "数据源A(英国)",
+   "home": 2.25,
+   "draw": 3.0,
+   "away": 3.0,
+   "changed_at": "2026-12-30T00:25:45.259567",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148870,
+   "match": "巴格达空军 vs 乔兰SC",
+   "company": "数据源U",
+   "home": 2.1,
+   "draw": 3.3,
+   "away": 3.03,
+   "changed_at": "2026-12-30T00:25:45.251665",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148870,
+   "match": "巴格达空军 vs 乔兰SC",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.38,
+   "draw": 3.1,
+   "away": 2.88,
+   "changed_at": "2026-12-30T00:25:45.251280",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148870,
+   "match": "巴格达空军 vs 乔兰SC",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.28,
+   "draw": 3.1,
+   "away": 2.77,
+   "changed_at": "2026-12-30T00:25:45.250685",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148870,
+   "match": "巴格达空军 vs 乔兰SC",
+   "company": "数据源A(英国)",
+   "home": 2.1,
+   "draw": 3.1,
+   "away": 3.1,
+   "changed_at": "2026-12-30T00:25:45.250069",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148869,
+   "match": "巴格达石油 vs 扎瓦拉",
+   "company": "数据源U",
+   "home": 2.99,
+   "draw": 2.88,
+   "away": 2.34,
+   "changed_at": "2026-12-30T00:25:45.246877",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148869,
+   "match": "巴格达石油 vs 扎瓦拉",
+   "company": "数据源H(直布罗陀)",
+   "home": 3.0,
+   "draw": 2.9,
+   "away": 2.38,
+   "changed_at": "2026-12-30T00:25:45.246385",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148869,
+   "match": "巴格达石油 vs 扎瓦拉",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.91,
+   "draw": 2.88,
+   "away": 2.32,
+   "changed_at": "2026-12-30T00:25:45.245903",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148869,
+   "match": "巴格达石油 vs 扎瓦拉",
+   "company": "数据源A(英国)",
+   "home": 2.9,
+   "draw": 2.88,
+   "away": 2.38,
+   "changed_at": "2026-12-30T00:25:45.244563",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148868,
+   "match": "阿尔米纳 vs 巴格达警察",
+   "company": "数据源BN",
+   "home": 2.9,
+   "draw": 2.95,
+   "away": 2.5,
+   "changed_at": "2026-12-30T00:25:44.092281",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148868,
+   "match": "阿尔米纳 vs 巴格达警察",
+   "company": "数据源U",
+   "home": 2.9,
+   "draw": 2.82,
+   "away": 2.44,
+   "changed_at": "2026-12-30T00:25:44.092009",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148868,
+   "match": "阿尔米纳 vs 巴格达警察",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.88,
+   "draw": 2.88,
+   "away": 2.5,
+   "changed_at": "2026-12-30T00:25:44.091677",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148868,
+   "match": "阿尔米纳 vs 巴格达警察",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.82,
+   "draw": 2.82,
+   "away": 2.42,
+   "changed_at": "2026-12-30T00:25:44.091213",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148868,
+   "match": "阿尔米纳 vs 巴格达警察",
+   "company": "数据源A(英国)",
+   "home": 2.88,
+   "draw": 2.8,
+   "away": 2.45,
+   "changed_at": "2026-12-30T00:25:44.090387",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148648,
+   "match": "比扎纳 vs 卡斯特洛",
+   "company": "数据源U",
+   "home": 1.45,
+   "draw": 3.92,
+   "away": 6.04,
+   "changed_at": "2026-12-30T00:25:44.079864",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148648,
+   "match": "比扎纳 vs 卡斯特洛",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.44,
+   "draw": 3.92,
+   "away": 5.75,
+   "changed_at": "2026-12-30T00:25:44.079313",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148648,
+   "match": "比扎纳 vs 卡斯特洛",
+   "company": "数据源A(英国)",
+   "home": 1.5,
+   "draw": 4.0,
+   "away": 5.5,
+   "changed_at": "2026-12-30T00:25:44.078691",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148648,
+   "match": "比扎纳 vs 卡斯特洛",
+   "company": "数据源D(英国)",
+   "home": 1.44,
+   "draw": 3.9,
+   "away": 5.8,
+   "changed_at": "2026-12-30T00:25:44.077142",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148027,
+   "match": "贝鲁扎达 vs 康士坦丁",
+   "company": "数据源U",
+   "home": 1.41,
+   "draw": 3.64,
+   "away": 8.15,
+   "changed_at": "2026-12-30T00:25:44.073269",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148027,
+   "match": "贝鲁扎达 vs 康士坦丁",
+   "company": "数据源J",
+   "home": 1.45,
+   "draw": 3.86,
+   "away": 8.11,
+   "changed_at": "2026-12-30T00:25:44.072865",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148027,
+   "match": "贝鲁扎达 vs 康士坦丁",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.4,
+   "draw": 3.64,
+   "away": 7.7,
+   "changed_at": "2026-12-30T00:25:44.072432",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148027,
+   "match": "贝鲁扎达 vs 康士坦丁",
+   "company": "数据源A(英国)",
+   "home": 1.48,
+   "draw": 3.4,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:25:44.071997",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148027,
+   "match": "贝鲁扎达 vs 康士坦丁",
+   "company": "数据源D(英国)",
+   "home": 1.44,
+   "draw": 3.5,
+   "away": 7.0,
+   "changed_at": "2026-12-30T00:25:44.071376",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147988,
+   "match": "柴桢 vs 金边数据源B",
+   "company": "数据源BN",
+   "home": 1.46,
+   "draw": 4.4,
+   "away": 5.4,
+   "changed_at": "2026-12-30T00:25:44.049718",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147988,
+   "match": "柴桢 vs 金边数据源B",
+   "company": "数据源U",
+   "home": 1.45,
+   "draw": 4.3,
+   "away": 5.32,
+   "changed_at": "2026-12-30T00:25:44.049276",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147988,
+   "match": "柴桢 vs 金边数据源B",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.44,
+   "draw": 4.3,
+   "away": 5.1,
+   "changed_at": "2026-12-30T00:25:44.048786",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147988,
+   "match": "柴桢 vs 金边数据源B",
+   "company": "数据源A(英国)",
+   "home": 1.48,
+   "draw": 4.33,
+   "away": 4.75,
+   "changed_at": "2026-12-30T00:25:44.048135",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148016,
+   "match": "哈萨正义 vs 祖尔菲",
+   "company": "数据源U",
+   "home": 3.88,
+   "draw": 3.45,
+   "away": 1.78,
+   "changed_at": "2026-12-30T00:25:44.039288",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148016,
+   "match": "哈萨正义 vs 祖尔菲",
+   "company": "数据源J",
+   "home": 4.07,
+   "draw": 3.53,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:25:44.019462",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148016,
+   "match": "哈萨正义 vs 祖尔菲",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 3.78,
+   "draw": 3.45,
+   "away": 1.76,
+   "changed_at": "2026-12-30T00:25:44.019048",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148016,
+   "match": "哈萨正义 vs 祖尔菲",
+   "company": "数据源A(英国)",
+   "home": 3.8,
+   "draw": 3.5,
+   "away": 1.75,
+   "changed_at": "2026-12-30T00:25:44.018556",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148016,
+   "match": "哈萨正义 vs 祖尔菲",
+   "company": "数据源D(英国)",
+   "home": 3.6,
+   "draw": 3.5,
+   "away": 1.75,
+   "changed_at": "2026-12-30T00:25:44.017970",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148001,
+   "match": "达马克 vs 查巴垒",
+   "company": "数据源BN",
+   "home": 3.4,
+   "draw": 3.0,
+   "away": 2.2,
+   "changed_at": "2026-12-30T00:25:44.012000",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148001,
+   "match": "达马克 vs 查巴垒",
+   "company": "数据源U",
+   "home": 3.24,
+   "draw": 3.02,
+   "away": 2.13,
+   "changed_at": "2026-12-30T00:25:44.011525",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148001,
+   "match": "达马克 vs 查巴垒",
+   "company": "数据源J",
+   "home": 3.46,
+   "draw": 2.97,
+   "away": 2.24,
+   "changed_at": "2026-12-30T00:25:44.011245",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148001,
+   "match": "达马克 vs 查巴垒",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 3.15,
+   "draw": 3.02,
+   "away": 2.11,
+   "changed_at": "2026-12-30T00:25:44.010941",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148001,
+   "match": "达马克 vs 查巴垒",
+   "company": "数据源A(英国)",
+   "home": 3.0,
+   "draw": 3.2,
+   "away": 2.1,
+   "changed_at": "2026-12-30T00:25:44.010476",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148001,
+   "match": "达马克 vs 查巴垒",
+   "company": "数据源D(英国)",
+   "home": 3.0,
+   "draw": 2.9,
+   "away": 2.15,
+   "changed_at": "2026-12-30T00:25:44.009988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147991,
+   "match": "阿尔萨克尔 vs 哈哲尔",
+   "company": "数据源BN",
+   "home": 2.01,
+   "draw": 3.35,
+   "away": 3.5,
+   "changed_at": "2026-12-30T00:25:44.001330",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147991,
+   "match": "阿尔萨克尔 vs 哈哲尔",
+   "company": "数据源U",
+   "home": 1.99,
+   "draw": 3.22,
+   "away": 3.38,
+   "changed_at": "2026-12-30T00:25:44.001072",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147991,
+   "match": "阿尔萨克尔 vs 哈哲尔",
+   "company": "数据源J",
+   "home": 2.08,
+   "draw": 3.41,
+   "away": 3.37,
+   "changed_at": "2026-12-30T00:25:44.000789",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147991,
+   "match": "阿尔萨克尔 vs 哈哲尔",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.97,
+   "draw": 3.22,
+   "away": 3.3,
+   "changed_at": "2026-12-30T00:25:44.000430",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147991,
+   "match": "阿尔萨克尔 vs 哈哲尔",
+   "company": "数据源A(英国)",
+   "home": 2.0,
+   "draw": 3.2,
+   "away": 3.3,
+   "changed_at": "2026-12-30T00:25:44.000030",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147991,
+   "match": "阿尔萨克尔 vs 哈哲尔",
+   "company": "数据源D(英国)",
+   "home": 2.0,
+   "draw": 3.1,
+   "away": 3.25,
+   "changed_at": "2026-12-30T00:25:43.999407",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147987,
+   "match": "武里南联 vs 巴吞联",
+   "company": "数据源BN",
+   "home": 1.39,
+   "draw": 4.8,
+   "away": 7.0,
+   "changed_at": "2026-12-30T00:25:43.998026",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147987,
+   "match": "武里南联 vs 巴吞联",
+   "company": "数据源U",
+   "home": 1.29,
+   "draw": 4.7,
+   "away": 8.25,
+   "changed_at": "2026-12-30T00:25:43.997625",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147987,
+   "match": "武里南联 vs 巴吞联",
+   "company": "数据源J",
+   "home": 1.35,
+   "draw": 5.15,
+   "away": 8.32,
+   "changed_at": "2026-12-30T00:25:43.997256",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147987,
+   "match": "武里南联 vs 巴吞联",
+   "company": "数据源H(直布罗陀)",
+   "home": 1.25,
+   "draw": 3.9,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:25:43.996860",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147987,
+   "match": "武里南联 vs 巴吞联",
+   "company": "流动性(英国)",
+   "home": 1.3,
+   "draw": 4.75,
+   "away": 7.0,
+   "changed_at": "2026-12-30T00:25:43.996401",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147987,
+   "match": "武里南联 vs 巴吞联",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.28,
+   "draw": 4.7,
+   "away": 7.8,
+   "changed_at": "2026-12-30T00:25:43.996032",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147987,
+   "match": "武里南联 vs 巴吞联",
+   "company": "数据源A(英国)",
+   "home": 1.38,
+   "draw": 4.33,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:25:43.995381",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147986,
+   "match": "清莱联 vs 泰港",
+   "company": "数据源BN",
+   "home": 3.15,
+   "draw": 3.45,
+   "away": 2.16,
+   "changed_at": "2026-12-30T00:25:43.992481",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147986,
+   "match": "清莱联 vs 泰港",
+   "company": "数据源U",
+   "home": 3.02,
+   "draw": 3.3,
+   "away": 2.1,
+   "changed_at": "2026-12-30T00:25:43.992111",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147986,
+   "match": "清莱联 vs 泰港",
+   "company": "数据源J",
+   "home": 3.1,
+   "draw": 3.41,
+   "away": 2.19,
+   "changed_at": "2026-12-30T00:25:43.991676",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147986,
+   "match": "清莱联 vs 泰港",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.75,
+   "draw": 3.0,
+   "away": 2.0,
+   "changed_at": "2026-12-30T00:25:43.991310",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147986,
+   "match": "清莱联 vs 泰港",
+   "company": "流动性(英国)",
+   "home": 3.0,
+   "draw": 3.3,
+   "away": 2.1,
+   "changed_at": "2026-12-30T00:25:43.990863",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147986,
+   "match": "清莱联 vs 泰港",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.95,
+   "draw": 3.3,
+   "away": 2.08,
+   "changed_at": "2026-12-30T00:25:43.990357",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147986,
+   "match": "清莱联 vs 泰港",
+   "company": "数据源A(英国)",
+   "home": 3.25,
+   "draw": 3.4,
+   "away": 1.95,
+   "changed_at": "2026-12-30T00:25:43.989749",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147986,
+   "match": "清莱联 vs 泰港",
+   "company": "数据源D(英国)",
+   "home": 2.9,
+   "draw": 3.1,
+   "away": 2.1,
+   "changed_at": "2026-12-30T00:25:43.988739",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147999,
+   "match": "特萨纳体育 vs 坦塔",
+   "company": "数据源BN",
+   "home": 2.15,
+   "draw": 2.75,
+   "away": 4.0,
+   "changed_at": "2026-12-30T00:25:42.901555",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147999,
+   "match": "特萨纳体育 vs 坦塔",
+   "company": "数据源U",
+   "home": 2.04,
+   "draw": 2.64,
+   "away": 4.18,
+   "changed_at": "2026-12-30T00:25:42.901283",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147999,
+   "match": "特萨纳体育 vs 坦塔",
+   "company": "数据源J",
+   "home": 2.17,
+   "draw": 2.71,
+   "away": 3.9,
+   "changed_at": "2026-12-30T00:25:42.900987",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147999,
+   "match": "特萨纳体育 vs 坦塔",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.02,
+   "draw": 2.64,
+   "away": 4.05,
+   "changed_at": "2026-12-30T00:25:42.900596",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147999,
+   "match": "特萨纳体育 vs 坦塔",
+   "company": "数据源A(英国)",
+   "home": 1.91,
+   "draw": 2.8,
+   "away": 4.2,
+   "changed_at": "2026-12-30T00:25:42.900157",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147999,
+   "match": "特萨纳体育 vs 坦塔",
+   "company": "数据源D(英国)",
+   "home": 2.1,
+   "draw": 2.5,
+   "away": 4.0,
+   "changed_at": "2026-12-30T00:25:42.899618",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147998,
+   "match": "开罗FC vs 达雅洛特",
+   "company": "数据源BN",
+   "home": 1.68,
+   "draw": 3.3,
+   "away": 5.4,
+   "changed_at": "2026-12-30T00:25:42.882157",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147998,
+   "match": "开罗FC vs 达雅洛特",
+   "company": "数据源U",
+   "home": 1.62,
+   "draw": 3.2,
+   "away": 5.57,
+   "changed_at": "2026-12-30T00:25:42.881796",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147998,
+   "match": "开罗FC vs 达雅洛特",
+   "company": "数据源J",
+   "home": 1.7,
+   "draw": 3.24,
+   "away": 5.34,
+   "changed_at": "2026-12-30T00:25:42.881361",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147998,
+   "match": "开罗FC vs 达雅洛特",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.6,
+   "draw": 3.2,
+   "away": 5.4,
+   "changed_at": "2026-12-30T00:25:42.880911",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147998,
+   "match": "开罗FC vs 达雅洛特",
+   "company": "数据源A(英国)",
+   "home": 1.62,
+   "draw": 3.3,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:25:42.880363",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147998,
+   "match": "开罗FC vs 达雅洛特",
+   "company": "数据源D(英国)",
+   "home": 1.7,
+   "draw": 3.0,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:25:42.879718",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147997,
+   "match": "佩哈亚克 vs 拉维耶纳",
+   "company": "数据源BN",
+   "home": 1.81,
+   "draw": 3.0,
+   "away": 5.2,
+   "changed_at": "2026-12-30T00:25:42.864769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147997,
+   "match": "佩哈亚克 vs 拉维耶纳",
+   "company": "数据源U",
+   "home": 1.75,
+   "draw": 2.93,
+   "away": 5.11,
+   "changed_at": "2026-12-30T00:25:42.861286",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147997,
+   "match": "佩哈亚克 vs 拉维耶纳",
+   "company": "数据源J",
+   "home": 1.8,
+   "draw": 2.98,
+   "away": 5.17,
+   "changed_at": "2026-12-30T00:25:42.860917",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147997,
+   "match": "佩哈亚克 vs 拉维耶纳",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.73,
+   "draw": 2.93,
+   "away": 4.95,
+   "changed_at": "2026-12-30T00:25:42.860451",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147997,
+   "match": "佩哈亚克 vs 拉维耶纳",
+   "company": "数据源A(英国)",
+   "home": 1.8,
+   "draw": 2.9,
+   "away": 4.75,
+   "changed_at": "2026-12-30T00:25:42.859957",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147997,
+   "match": "佩哈亚克 vs 拉维耶纳",
+   "company": "数据源D(英国)",
+   "home": 1.8,
+   "draw": 2.8,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:25:42.859260",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147996,
+   "match": "马萨尔FC vs 萨瓦赫尔",
+   "company": "数据源BN",
+   "home": 2.18,
+   "draw": 2.8,
+   "away": 3.8,
+   "changed_at": "2026-12-30T00:25:42.850444",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147996,
+   "match": "马萨尔FC vs 萨瓦赫尔",
+   "company": "数据源U",
+   "home": 2.09,
+   "draw": 2.71,
+   "away": 3.82,
+   "changed_at": "2026-12-30T00:25:42.849824",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147996,
+   "match": "马萨尔FC vs 萨瓦赫尔",
+   "company": "数据源J",
+   "home": 2.18,
+   "draw": 2.76,
+   "away": 3.81,
+   "changed_at": "2026-12-30T00:25:42.849360",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147996,
+   "match": "马萨尔FC vs 萨瓦赫尔",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.07,
+   "draw": 2.71,
+   "away": 3.7,
+   "changed_at": "2026-12-30T00:25:42.848806",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147996,
+   "match": "马萨尔FC vs 萨瓦赫尔",
+   "company": "数据源A(英国)",
+   "home": 1.91,
+   "draw": 2.9,
+   "away": 4.0,
+   "changed_at": "2026-12-30T00:25:42.848233",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147996,
+   "match": "马萨尔FC vs 萨瓦赫尔",
+   "company": "数据源D(英国)",
+   "home": 2.2,
+   "draw": 2.5,
+   "away": 3.8,
+   "changed_at": "2026-12-30T00:25:42.847897",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147995,
+   "match": "玛列亚特 vs 伊斯梅利",
+   "company": "数据源BN",
+   "home": 1.88,
+   "draw": 2.8,
+   "away": 5.2,
+   "changed_at": "2026-12-30T00:25:42.842624",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147995,
+   "match": "玛列亚特 vs 伊斯梅利",
+   "company": "数据源U",
+   "home": 1.8,
+   "draw": 2.75,
+   "away": 5.28,
+   "changed_at": "2026-12-30T00:25:42.842180",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147995,
+   "match": "玛列亚特 vs 伊斯梅利",
+   "company": "数据源J",
+   "home": 1.86,
+   "draw": 2.74,
+   "away": 5.47,
+   "changed_at": "2026-12-30T00:25:42.841893",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147995,
+   "match": "玛列亚特 vs 伊斯梅利",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.78,
+   "draw": 2.75,
+   "away": 5.1,
+   "changed_at": "2026-12-30T00:25:42.841515",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147995,
+   "match": "玛列亚特 vs 伊斯梅利",
+   "company": "数据源A(英国)",
+   "home": 1.75,
+   "draw": 3.0,
+   "away": 4.75,
+   "changed_at": "2026-12-30T00:25:42.841084",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147995,
+   "match": "玛列亚特 vs 伊斯梅利",
+   "company": "数据源D(英国)",
+   "home": 1.85,
+   "draw": 2.62,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:25:42.840485",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147994,
+   "match": "卡巴阿斯玛利 vs 斯卡哈迪德",
+   "company": "数据源BN",
+   "home": 1.57,
+   "draw": 3.55,
+   "away": 6.2,
+   "changed_at": "2026-12-30T00:25:42.828555",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147994,
+   "match": "卡巴阿斯玛利 vs 斯卡哈迪德",
+   "company": "数据源U",
+   "home": 1.54,
+   "draw": 3.4,
+   "away": 6.44,
+   "changed_at": "2026-12-30T00:25:42.828166",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147994,
+   "match": "卡巴阿斯玛利 vs 斯卡哈迪德",
+   "company": "数据源J",
+   "home": 1.56,
+   "draw": 3.54,
+   "away": 6.14,
+   "changed_at": "2026-12-30T00:25:42.826081",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147994,
+   "match": "卡巴阿斯玛利 vs 斯卡哈迪德",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.52,
+   "draw": 3.4,
+   "away": 6.35,
+   "changed_at": "2026-12-30T00:25:42.825771",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147994,
+   "match": "卡巴阿斯玛利 vs 斯卡哈迪德",
+   "company": "数据源A(英国)",
+   "home": 1.65,
+   "draw": 3.25,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:25:42.825372",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147994,
+   "match": "卡巴阿斯玛利 vs 斯卡哈迪德",
+   "company": "数据源D(英国)",
+   "home": 1.57,
+   "draw": 3.3,
+   "away": 6.0,
+   "changed_at": "2026-12-30T00:25:42.824931",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147993,
+   "match": "El达克尔野 vs 曼苏拉",
+   "company": "数据源BN",
+   "home": 3.1,
+   "draw": 2.6,
+   "away": 2.65,
+   "changed_at": "2026-12-30T00:25:42.810568",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147993,
+   "match": "El达克尔野 vs 曼苏拉",
+   "company": "数据源U",
+   "home": 3.1,
+   "draw": 2.54,
+   "away": 2.55,
+   "changed_at": "2026-12-30T00:25:42.809936",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147993,
+   "match": "El达克尔野 vs 曼苏拉",
+   "company": "数据源J",
+   "home": 3.13,
+   "draw": 2.53,
+   "away": 2.7,
+   "changed_at": "2026-12-30T00:25:42.809364",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147993,
+   "match": "El达克尔野 vs 曼苏拉",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 3.0,
+   "draw": 2.54,
+   "away": 2.53,
+   "changed_at": "2026-12-30T00:25:42.808832",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147993,
+   "match": "El达克尔野 vs 曼苏拉",
+   "company": "数据源A(英国)",
+   "home": 3.2,
+   "draw": 2.8,
+   "away": 2.25,
+   "changed_at": "2026-12-30T00:25:42.808162",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147993,
+   "match": "El达克尔野 vs 曼苏拉",
+   "company": "数据源D(英国)",
+   "home": 3.0,
+   "draw": 2.5,
+   "away": 2.6,
+   "changed_at": "2026-12-30T00:25:42.807739",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147992,
+   "match": "巴拉蒂耶 vs 普斯SC",
+   "company": "数据源BN",
+   "home": 2.04,
+   "draw": 2.9,
+   "away": 4.1,
+   "changed_at": "2026-12-30T00:25:42.803190",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147992,
+   "match": "巴拉蒂耶 vs 普斯SC",
+   "company": "数据源U",
+   "home": 1.94,
+   "draw": 2.83,
+   "away": 4.18,
+   "changed_at": "2026-12-30T00:25:42.802890",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147992,
+   "match": "巴拉蒂耶 vs 普斯SC",
+   "company": "数据源J",
+   "home": 2.05,
+   "draw": 2.84,
+   "away": 4.06,
+   "changed_at": "2026-12-30T00:25:42.802438",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147992,
+   "match": "巴拉蒂耶 vs 普斯SC",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.92,
+   "draw": 2.83,
+   "away": 4.05,
+   "changed_at": "2026-12-30T00:25:42.802097",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147992,
+   "match": "巴拉蒂耶 vs 普斯SC",
+   "company": "数据源A(英国)",
+   "home": 1.8,
+   "draw": 3.0,
+   "away": 4.33,
+   "changed_at": "2026-12-30T00:25:42.801374",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147992,
+   "match": "巴拉蒂耶 vs 普斯SC",
+   "company": "数据源D(英国)",
+   "home": 2.05,
+   "draw": 2.7,
+   "away": 3.8,
+   "changed_at": "2026-12-30T00:25:42.800415",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147984,
+   "match": "布里斯班狮吼 vs 珀斯光荣",
+   "company": "数据源BN",
+   "home": 1.96,
+   "draw": 3.8,
+   "away": 3.8,
+   "changed_at": "2026-12-30T00:25:42.783034",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147984,
+   "match": "布里斯班狮吼 vs 珀斯光荣",
+   "company": "数据源U",
+   "home": 1.94,
+   "draw": 3.82,
+   "away": 3.86,
+   "changed_at": "2026-12-30T00:25:42.782441",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147984,
+   "match": "布里斯班狮吼 vs 珀斯光荣",
+   "company": "数据源I(英国)",
+   "home": 1.91,
+   "draw": 3.26,
+   "away": 3.35,
+   "changed_at": "2026-12-30T00:25:42.781937",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147984,
+   "match": "布里斯班狮吼 vs 珀斯光荣",
+   "company": "数据源H(直布罗陀)",
+   "home": 1.87,
+   "draw": 3.7,
+   "away": 3.8,
+   "changed_at": "2026-12-30T00:25:42.780850",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147984,
+   "match": "布里斯班狮吼 vs 珀斯光荣",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.87,
+   "draw": 3.68,
+   "away": 3.72,
+   "changed_at": "2026-12-30T00:25:42.779823",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148048,
+   "match": "鲁席塔尼亚FC vs 莱里亚",
+   "company": "数据源U",
+   "home": 2.28,
+   "draw": 3.24,
+   "away": 3.02,
+   "changed_at": "2026-12-30T00:25:42.772666",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148048,
+   "match": "鲁席塔尼亚FC vs 莱里亚",
+   "company": "数据源I(英国)",
+   "home": 2.16,
+   "draw": 3.09,
+   "away": 2.59,
+   "changed_at": "2026-12-30T00:25:42.772358",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148048,
+   "match": "鲁席塔尼亚FC vs 莱里亚",
+   "company": "数据源J",
+   "home": 2.27,
+   "draw": 3.34,
+   "away": 3.14,
+   "changed_at": "2026-12-30T00:25:42.772070",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148048,
+   "match": "鲁席塔尼亚FC vs 莱里亚",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.25,
+   "draw": 3.5,
+   "away": 2.8,
+   "changed_at": "2026-12-30T00:25:42.771730",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148048,
+   "match": "鲁席塔尼亚FC vs 莱里亚",
+   "company": "流动性(英国)",
+   "home": 2.2,
+   "draw": 3.25,
+   "away": 3.0,
+   "changed_at": "2026-12-30T00:25:42.771328",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148048,
+   "match": "鲁席塔尼亚FC vs 莱里亚",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.26,
+   "draw": 3.24,
+   "away": 2.99,
+   "changed_at": "2026-12-30T00:25:42.770934",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148048,
+   "match": "鲁席塔尼亚FC vs 莱里亚",
+   "company": "数据源A(英国)",
+   "home": 2.25,
+   "draw": 3.2,
+   "away": 2.75,
+   "changed_at": "2026-12-30T00:25:42.770416",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148048,
+   "match": "鲁席塔尼亚FC vs 莱里亚",
+   "company": "数据源D(英国)",
+   "home": 2.25,
+   "draw": 3.3,
+   "away": 2.75,
+   "changed_at": "2026-12-30T00:25:42.768931",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源U",
+   "home": 4.21,
+   "draw": 3.42,
+   "away": 1.82,
+   "changed_at": "2026-12-30T00:25:41.641454",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源I(英国)",
+   "home": 3.65,
+   "draw": 2.99,
+   "away": 1.79,
+   "changed_at": "2026-12-30T00:25:41.641132",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源J",
+   "home": 4.5,
+   "draw": 3.39,
+   "away": 1.83,
+   "changed_at": "2026-12-30T00:25:41.640781",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源H(直布罗陀)",
+   "home": 4.2,
+   "draw": 3.3,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:25:41.640400",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "流动性(英国)",
+   "home": 4.1,
+   "draw": 3.3,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:25:41.640048",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 4.2,
+   "draw": 3.42,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:25:41.639652",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源A(英国)",
+   "home": 4.33,
+   "draw": 3.2,
+   "away": 1.75,
+   "changed_at": "2026-12-30T00:25:41.639239",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148025,
+   "match": "费伦斯 vs 通德拉",
+   "company": "数据源D(英国)",
+   "home": 4.2,
+   "draw": 3.2,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:25:41.638683",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148024,
+   "match": "本菲卡B队 vs 葡萄牙体育B队",
+   "company": "数据源U",
+   "home": 2.32,
+   "draw": 3.44,
+   "away": 2.79,
+   "changed_at": "2026-12-30T00:25:41.620444",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148024,
+   "match": "本菲卡B队 vs 葡萄牙体育B队",
+   "company": "数据源I(英国)",
+   "home": 2.16,
+   "draw": 3.07,
+   "away": 2.61,
+   "changed_at": "2026-12-30T00:25:41.620060",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148024,
+   "match": "本菲卡B队 vs 葡萄牙体育B队",
+   "company": "数据源J",
+   "home": 2.34,
+   "draw": 3.61,
+   "away": 2.81,
+   "changed_at": "2026-12-30T00:25:41.619550",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148024,
+   "match": "本菲卡B队 vs 葡萄牙体育B队",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.3,
+   "draw": 3.4,
+   "away": 2.75,
+   "changed_at": "2026-12-30T00:25:41.619085",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148024,
+   "match": "本菲卡B队 vs 葡萄牙体育B队",
+   "company": "流动性(英国)",
+   "home": 2.25,
+   "draw": 3.4,
+   "away": 2.75,
+   "changed_at": "2026-12-30T00:25:41.618233",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148024,
+   "match": "本菲卡B队 vs 葡萄牙体育B队",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.3,
+   "draw": 3.44,
+   "away": 2.77,
+   "changed_at": "2026-12-30T00:25:41.617173",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148024,
+   "match": "本菲卡B队 vs 葡萄牙体育B队",
+   "company": "数据源A(英国)",
+   "home": 2.35,
+   "draw": 3.25,
+   "away": 2.62,
+   "changed_at": "2026-12-30T00:25:41.616579",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148024,
+   "match": "本菲卡B队 vs 葡萄牙体育B队",
+   "company": "数据源D(英国)",
+   "home": 2.25,
+   "draw": 3.3,
+   "away": 2.7,
+   "changed_at": "2026-12-30T00:25:41.615507",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148047,
+   "match": "埃斯托里尔 vs 艾华卡",
+   "company": "数据源U",
+   "home": 2.64,
+   "draw": 3.44,
+   "away": 2.76,
+   "changed_at": "2026-12-30T00:25:41.610504",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148047,
+   "match": "埃斯托里尔 vs 艾华卡",
+   "company": "数据源I(英国)",
+   "home": 2.33,
+   "draw": 3.05,
+   "away": 2.53,
+   "changed_at": "2026-12-30T00:25:41.610085",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148047,
+   "match": "埃斯托里尔 vs 艾华卡",
+   "company": "流动性(英国)",
+   "home": 2.5,
+   "draw": 3.3,
+   "away": 2.7,
+   "changed_at": "2026-12-30T00:25:41.608571",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "数据源U",
+   "home": 2.61,
+   "draw": 3.48,
+   "away": 2.23,
+   "changed_at": "2026-12-30T00:25:41.587773",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "数据源J",
+   "home": 2.67,
+   "draw": 3.67,
+   "away": 2.42,
+   "changed_at": "2026-12-30T00:25:41.587435",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.4,
+   "draw": 3.13,
+   "away": 2.15,
+   "changed_at": "2026-12-30T00:25:41.587032",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "流动性(英国)",
+   "home": 2.63,
+   "draw": 3.5,
+   "away": 2.25,
+   "changed_at": "2026-12-30T00:25:41.586516",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.61,
+   "draw": 3.48,
+   "away": 2.23,
+   "changed_at": "2026-12-30T00:25:41.586066",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "数据源A(英国)",
+   "home": 2.62,
+   "draw": 3.5,
+   "away": 2.25,
+   "changed_at": "2026-12-30T00:25:41.585547",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148039,
+   "match": "卡域克流浪 vs 格伦托兰",
+   "company": "数据源D(英国)",
+   "home": 2.62,
+   "draw": 3.4,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:25:41.585044",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148032,
+   "match": "纽卡斯尔联 vs 诺丁汉森林",
+   "company": "数据源I(英国)",
+   "home": 2.06,
+   "draw": 3.12,
+   "away": 3.07,
+   "changed_at": "2026-12-30T00:25:41.581750",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148032,
+   "match": "纽卡斯尔联 vs 诺丁汉森林",
+   "company": "数据源J",
+   "home": 2.16,
+   "draw": 3.6,
+   "away": 3.44,
+   "changed_at": "2026-12-30T00:25:41.581172",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148032,
+   "match": "纽卡斯尔联 vs 诺丁汉森林",
+   "company": "流动性(英国)",
+   "home": 2.15,
+   "draw": 3.5,
+   "away": 3.4,
+   "changed_at": "2026-12-30T00:25:41.580284",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148032,
+   "match": "纽卡斯尔联 vs 诺丁汉森林",
+   "company": "数据源A(英国)",
+   "home": 2.1,
+   "draw": 3.5,
+   "away": 3.4,
+   "changed_at": "2026-12-30T00:25:41.579516",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148031,
+   "match": "曼彻斯特联 vs 桑德兰",
+   "company": "数据源U",
+   "home": 1.6,
+   "draw": 4.57,
+   "away": 5.89,
+   "changed_at": "2026-12-30T00:25:41.560290",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148031,
+   "match": "曼彻斯特联 vs 桑德兰",
+   "company": "数据源I(英国)",
+   "home": 1.51,
+   "draw": 3.85,
+   "away": 4.94,
+   "changed_at": "2026-12-30T00:25:41.559686",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148031,
+   "match": "曼彻斯特联 vs 桑德兰",
+   "company": "数据源J",
+   "home": 1.6,
+   "draw": 4.5,
+   "away": 5.41,
+   "changed_at": "2026-12-30T00:25:41.559027",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148031,
+   "match": "曼彻斯特联 vs 桑德兰",
+   "company": "流动性(英国)",
+   "home": 1.57,
+   "draw": 4.4,
+   "away": 5.5,
+   "changed_at": "2026-12-30T00:25:41.556638",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源U",
+   "home": 5.39,
+   "draw": 4.51,
+   "away": 1.64,
+   "changed_at": "2026-12-30T00:25:41.552491",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源I(英国)",
+   "home": 4.64,
+   "draw": 3.87,
+   "away": 1.54,
+   "changed_at": "2026-12-30T00:25:41.552134",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源J",
+   "home": 4.91,
+   "draw": 4.41,
+   "away": 1.66,
+   "changed_at": "2026-12-30T00:25:41.551692",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "流动性(英国)",
+   "home": 5.0,
+   "draw": 4.33,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:25:41.551122",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 5.25,
+   "draw": 4.4,
+   "away": 1.6,
+   "changed_at": "2026-12-30T00:25:41.550193",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源D(英国)",
+   "home": 5.0,
+   "draw": 4.2,
+   "away": 1.6,
+   "changed_at": "2026-12-30T00:25:41.548066",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148030,
+   "match": "富勒姆 vs 阿森纳",
+   "company": "数据源I(英国)",
+   "home": 5.8,
+   "draw": 3.98,
+   "away": 1.42,
+   "changed_at": "2026-12-30T00:25:41.529982",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148030,
+   "match": "富勒姆 vs 阿森纳",
+   "company": "数据源J",
+   "home": 6.74,
+   "draw": 4.47,
+   "away": 1.51,
+   "changed_at": "2026-12-30T00:25:41.529418",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148030,
+   "match": "富勒姆 vs 阿森纳",
+   "company": "流动性(英国)",
+   "home": 7.0,
+   "draw": 4.5,
+   "away": 1.47,
+   "changed_at": "2026-12-30T00:25:41.527711",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148029,
+   "match": "水晶宫 vs 伯恩茅斯",
+   "company": "数据源U",
+   "home": 3.58,
+   "draw": 3.86,
+   "away": 2.1,
+   "changed_at": "2026-12-30T00:25:41.510777",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148029,
+   "match": "水晶宫 vs 伯恩茅斯",
+   "company": "数据源I(英国)",
+   "home": 3.13,
+   "draw": 3.28,
+   "away": 1.98,
+   "changed_at": "2026-12-30T00:25:41.510241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148029,
+   "match": "水晶宫 vs 伯恩茅斯",
+   "company": "数据源J",
+   "home": 3.69,
+   "draw": 3.82,
+   "away": 2.0,
+   "changed_at": "2026-12-30T00:25:41.509895",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148029,
+   "match": "水晶宫 vs 伯恩茅斯",
+   "company": "流动性(英国)",
+   "home": 3.7,
+   "draw": 3.75,
+   "away": 1.95,
+   "changed_at": "2026-12-30T00:25:41.509076",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "数据源I(英国)",
+   "home": 3.68,
+   "draw": 3.48,
+   "away": 1.76,
+   "changed_at": "2026-12-30T00:25:41.505274",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "数据源J",
+   "home": 4.25,
+   "draw": 4.21,
+   "away": 1.79,
+   "changed_at": "2026-12-30T00:25:41.504628",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "流动性(英国)",
+   "home": 4.5,
+   "draw": 4.0,
+   "away": 1.75,
+   "changed_at": "2026-12-30T00:25:41.501947",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148045,
+   "match": "阿斯顿维拉 vs 利物浦",
+   "company": "数据源I(英国)",
+   "home": 2.35,
+   "draw": 3.5,
+   "away": 2.38,
+   "changed_at": "2026-12-30T00:25:40.359745",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148045,
+   "match": "阿斯顿维拉 vs 利物浦",
+   "company": "数据源J",
+   "home": 2.61,
+   "draw": 3.91,
+   "away": 2.56,
+   "changed_at": "2026-12-30T00:25:40.358283",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148045,
+   "match": "阿斯顿维拉 vs 利物浦",
+   "company": "流动性(英国)",
+   "home": 2.63,
+   "draw": 3.8,
+   "away": 2.5,
+   "changed_at": "2026-12-30T00:25:40.355596",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148038,
+   "match": "圣约翰斯通 vs 哈茨",
+   "company": "数据源U",
+   "home": 4.88,
+   "draw": 4.3,
+   "away": 1.58,
+   "changed_at": "2026-12-30T00:25:40.351510",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148038,
+   "match": "圣约翰斯通 vs 哈茨",
+   "company": "数据源I(英国)",
+   "home": 4.44,
+   "draw": 3.84,
+   "away": 1.51,
+   "changed_at": "2026-12-30T00:25:40.351161",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148038,
+   "match": "圣约翰斯通 vs 哈茨",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 4.95,
+   "draw": 4.3,
+   "away": 1.56,
+   "changed_at": "2026-12-30T00:25:40.350094",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148038,
+   "match": "圣约翰斯通 vs 哈茨",
+   "company": "数据源D(英国)",
+   "home": 4.8,
+   "draw": 4.0,
+   "away": 1.6,
+   "changed_at": "2026-12-30T00:25:40.348507",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148037,
+   "match": "格拉斯哥流浪者 vs 邓迪FC",
+   "company": "数据源U",
+   "home": 1.1,
+   "draw": 8.6,
+   "away": 19.0,
+   "changed_at": "2026-12-30T00:25:40.336355",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148037,
+   "match": "格拉斯哥流浪者 vs 邓迪FC",
+   "company": "数据源I(英国)",
+   "home": 1.12,
+   "draw": 6.86,
+   "away": 10.6,
+   "changed_at": "2026-12-30T00:25:40.335927",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148037,
+   "match": "格拉斯哥流浪者 vs 邓迪FC",
+   "company": "流动性(英国)",
+   "home": 1.11,
+   "draw": 9.5,
+   "away": 17.0,
+   "changed_at": "2026-12-30T00:25:40.335366",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148037,
+   "match": "格拉斯哥流浪者 vs 邓迪FC",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.1,
+   "draw": 8.6,
+   "away": 19.0,
+   "changed_at": "2026-12-30T00:25:40.335016",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148037,
+   "match": "格拉斯哥流浪者 vs 邓迪FC",
+   "company": "数据源A(英国)",
+   "home": 1.14,
+   "draw": 8.0,
+   "away": 17.0,
+   "changed_at": "2026-12-30T00:25:40.334531",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源U",
+   "home": 2.05,
+   "draw": 3.64,
+   "away": 3.26,
+   "changed_at": "2026-12-30T00:25:40.320145",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源I(英国)",
+   "home": 2.16,
+   "draw": 3.06,
+   "away": 2.76,
+   "changed_at": "2026-12-30T00:25:40.319425",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源J",
+   "home": 2.13,
+   "draw": 3.74,
+   "away": 3.22,
+   "changed_at": "2026-12-30T00:25:40.318869",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.05,
+   "draw": 3.6,
+   "away": 3.1,
+   "changed_at": "2026-12-30T00:25:40.318178",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "流动性(英国)",
+   "home": 2.1,
+   "draw": 3.6,
+   "away": 3.2,
+   "changed_at": "2026-12-30T00:25:40.299849",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.03,
+   "draw": 3.64,
+   "away": 3.25,
+   "changed_at": "2026-12-30T00:25:40.299440",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源A(英国)",
+   "home": 2.1,
+   "draw": 3.75,
+   "away": 3.1,
+   "changed_at": "2026-12-30T00:25:40.299042",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148036,
+   "match": "基尔马诺克 vs 福尔柯克",
+   "company": "数据源D(英国)",
+   "home": 2.1,
+   "draw": 3.4,
+   "away": 3.1,
+   "changed_at": "2026-12-30T00:25:40.298460",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源U",
+   "home": 1.67,
+   "draw": 3.94,
+   "away": 4.61,
+   "changed_at": "2026-12-30T00:25:40.279815",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源I(英国)",
+   "home": 1.68,
+   "draw": 3.4,
+   "away": 3.88,
+   "changed_at": "2026-12-30T00:25:40.279453",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源J",
+   "home": 1.69,
+   "draw": 4.12,
+   "away": 4.58,
+   "changed_at": "2026-12-30T00:25:40.279105",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.65,
+   "draw": 3.94,
+   "away": 4.65,
+   "changed_at": "2026-12-30T00:25:40.278473",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源A(英国)",
+   "home": 1.7,
+   "draw": 4.0,
+   "away": 4.5,
+   "changed_at": "2026-12-30T00:25:40.278052",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148035,
+   "match": "希伯尼安 vs 圣米伦",
+   "company": "数据源D(英国)",
+   "home": 1.67,
+   "draw": 3.8,
+   "away": 4.4,
+   "changed_at": "2026-12-30T00:25:40.277180",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148034,
+   "match": "邓迪联 vs 凯尔特人",
+   "company": "数据源U",
+   "home": 5.61,
+   "draw": 4.85,
+   "away": 1.46,
+   "changed_at": "2026-12-30T00:25:40.275988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148034,
+   "match": "邓迪联 vs 凯尔特人",
+   "company": "数据源I(英国)",
+   "home": 4.77,
+   "draw": 4.27,
+   "away": 1.42,
+   "changed_at": "2026-12-30T00:25:40.275424",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148034,
+   "match": "邓迪联 vs 凯尔特人",
+   "company": "数据源J",
+   "home": 5.63,
+   "draw": 4.81,
+   "away": 1.5,
+   "changed_at": "2026-12-30T00:25:40.268764",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148034,
+   "match": "邓迪联 vs 凯尔特人",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 5.6,
+   "draw": 4.85,
+   "away": 1.45,
+   "changed_at": "2026-12-30T00:25:40.267706",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148034,
+   "match": "邓迪联 vs 凯尔特人",
+   "company": "数据源A(英国)",
+   "home": 5.25,
+   "draw": 4.75,
+   "away": 1.5,
+   "changed_at": "2026-12-30T00:25:40.265310",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148034,
+   "match": "邓迪联 vs 凯尔特人",
+   "company": "数据源D(英国)",
+   "home": 5.0,
+   "draw": 4.4,
+   "away": 1.5,
+   "changed_at": "2026-12-30T00:25:40.259586",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148033,
+   "match": "阿伯丁 vs 马瑟韦尔",
+   "company": "数据源U",
+   "home": 2.18,
+   "draw": 3.55,
+   "away": 3.03,
+   "changed_at": "2026-12-30T00:25:40.228262",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148033,
+   "match": "阿伯丁 vs 马瑟韦尔",
+   "company": "数据源I(英国)",
+   "home": 2.06,
+   "draw": 3.19,
+   "away": 2.83,
+   "changed_at": "2026-12-30T00:25:40.226244",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148033,
+   "match": "阿伯丁 vs 马瑟韦尔",
+   "company": "数据源H(直布罗陀)",
+   "home": 2.1,
+   "draw": 3.5,
+   "away": 3.0,
+   "changed_at": "2026-12-30T00:25:40.224855",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148033,
+   "match": "阿伯丁 vs 马瑟韦尔",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.16,
+   "draw": 3.55,
+   "away": 3.02,
+   "changed_at": "2026-12-30T00:25:40.218895",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148874,
+   "match": "特拉维夫马卡比 vs 贝尔谢巴夏普尔",
+   "company": "数据源U",
+   "home": 1.82,
+   "draw": 3.92,
+   "away": 3.63,
+   "changed_at": "2026-12-30T00:25:40.215611",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148874,
+   "match": "特拉维夫马卡比 vs 贝尔谢巴夏普尔",
+   "company": "数据源J",
+   "home": 1.88,
+   "draw": 3.98,
+   "away": 3.55,
+   "changed_at": "2026-12-30T00:25:40.215243",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148874,
+   "match": "特拉维夫马卡比 vs 贝尔谢巴夏普尔",
+   "company": "数据源H(直布罗陀)",
+   "home": 1.8,
+   "draw": 3.8,
+   "away": 3.6,
+   "changed_at": "2026-12-30T00:25:40.207416",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148874,
+   "match": "特拉维夫马卡比 vs 贝尔谢巴夏普尔",
+   "company": "流动性(英国)",
+   "home": 1.8,
+   "draw": 3.9,
+   "away": 3.6,
+   "changed_at": "2026-12-30T00:25:40.206943",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148874,
+   "match": "特拉维夫马卡比 vs 贝尔谢巴夏普尔",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.8,
+   "draw": 3.92,
+   "away": 3.62,
+   "changed_at": "2026-12-30T00:25:40.206394",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148874,
+   "match": "特拉维夫马卡比 vs 贝尔谢巴夏普尔",
+   "company": "数据源A(英国)",
+   "home": 1.73,
+   "draw": 3.7,
+   "away": 3.7,
+   "changed_at": "2026-12-30T00:25:40.205899",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148874,
+   "match": "特拉维夫马卡比 vs 贝尔谢巴夏普尔",
+   "company": "数据源D(英国)",
+   "home": 1.75,
+   "draw": 3.8,
+   "away": 3.4,
+   "changed_at": "2026-12-30T00:25:40.205353",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148873,
+   "match": "拉马甘夏普尔 vs 特拉维夫夏普尔",
+   "company": "数据源U",
+   "home": 6.68,
+   "draw": 4.25,
+   "away": 1.44,
+   "changed_at": "2026-12-30T00:25:40.199769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148873,
+   "match": "拉马甘夏普尔 vs 特拉维夫夏普尔",
+   "company": "数据源J",
+   "home": 6.53,
+   "draw": 4.4,
+   "away": 1.45,
+   "changed_at": "2026-12-30T00:25:40.199342",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148873,
+   "match": "拉马甘夏普尔 vs 特拉维夫夏普尔",
+   "company": "数据源H(直布罗陀)",
+   "home": 6.5,
+   "draw": 4.0,
+   "away": 1.44,
+   "changed_at": "2026-12-30T00:25:40.198959",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148873,
+   "match": "拉马甘夏普尔 vs 特拉维夫夏普尔",
+   "company": "流动性(英国)",
+   "home": 6.0,
+   "draw": 4.33,
+   "away": 1.4,
+   "changed_at": "2026-12-30T00:25:40.198462",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148873,
+   "match": "拉马甘夏普尔 vs 特拉维夫夏普尔",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 6.6,
+   "draw": 4.25,
+   "away": 1.43,
+   "changed_at": "2026-12-30T00:25:40.197512",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148873,
+   "match": "拉马甘夏普尔 vs 特拉维夫夏普尔",
+   "company": "数据源A(英国)",
+   "home": 5.25,
+   "draw": 4.33,
+   "away": 1.44,
+   "changed_at": "2026-12-30T00:25:40.189165",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148873,
+   "match": "拉马甘夏普尔 vs 特拉维夫夏普尔",
+   "company": "数据源D(英国)",
+   "home": 6.5,
+   "draw": 4.2,
+   "away": 1.36,
+   "changed_at": "2026-12-30T00:25:40.188350",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148872,
+   "match": "海法夏普尔 vs 内坦亚马卡比",
+   "company": "数据源U",
+   "home": 3.6,
+   "draw": 3.64,
+   "away": 1.9,
+   "changed_at": "2026-12-30T00:25:40.147148",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148872,
+   "match": "海法夏普尔 vs 内坦亚马卡比",
+   "company": "数据源J",
+   "home": 3.76,
+   "draw": 3.69,
+   "away": 1.9,
+   "changed_at": "2026-12-30T00:25:40.138147",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148872,
+   "match": "海法夏普尔 vs 内坦亚马卡比",
+   "company": "数据源H(直布罗陀)",
+   "home": 3.4,
+   "draw": 3.5,
+   "away": 1.95,
+   "changed_at": "2026-12-30T00:25:40.136013",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148872,
+   "match": "海法夏普尔 vs 内坦亚马卡比",
+   "company": "流动性(英国)",
+   "home": 3.6,
+   "draw": 3.6,
+   "away": 1.87,
+   "changed_at": "2026-12-30T00:25:40.128793",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148872,
+   "match": "海法夏普尔 vs 内坦亚马卡比",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 3.58,
+   "draw": 3.64,
+   "away": 1.88,
+   "changed_at": "2026-12-30T00:25:40.124704",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148872,
+   "match": "海法夏普尔 vs 内坦亚马卡比",
+   "company": "数据源A(英国)",
+   "home": 3.0,
+   "draw": 3.5,
+   "away": 2.0,
+   "changed_at": "2026-12-30T00:25:40.118424",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148872,
+   "match": "海法夏普尔 vs 内坦亚马卡比",
+   "company": "数据源D(英国)",
+   "home": 3.3,
+   "draw": 3.6,
+   "away": 1.83,
+   "changed_at": "2026-12-30T00:25:39.980175",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源I(英国)",
+   "home": 5.1,
+   "draw": 4.22,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:20:37.107412",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源F",
+   "home": 4.7,
+   "draw": 4.3,
+   "away": 1.5,
+   "changed_at": "2026-12-30T00:20:37.106183",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源K(菲律宾)",
+   "home": 5.1,
+   "draw": 4.22,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:20:37.104950",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源G",
+   "home": 5.1,
+   "draw": 4.1,
+   "away": 1.45,
+   "changed_at": "2026-12-30T00:20:37.103438",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147948,
+   "match": "威尔德斯通 vs 伊斯特雷格",
+   "company": "数据源B",
+   "home": 1.67,
+   "draw": 3.65,
+   "away": 3.6,
+   "changed_at": "2026-12-30T00:20:37.083505",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147912,
+   "match": "林菲尔德 vs 科尔雷恩",
+   "company": "数据源B",
+   "home": 2.08,
+   "draw": 3.1,
+   "away": 2.87,
+   "changed_at": "2026-12-30T00:20:37.079320",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源K(菲律宾)",
+   "home": 3.23,
+   "draw": 3.38,
+   "away": 1.94,
+   "changed_at": "2026-12-30T00:20:37.073252",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147934,
+   "match": "约克城 vs 弗利特伍德",
+   "company": "数据源F",
+   "home": 2.05,
+   "draw": 3.62,
+   "away": 2.78,
+   "changed_at": "2026-12-30T00:20:37.048883",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源I(英国)",
+   "home": 1.86,
+   "draw": 3.32,
+   "away": 4.13,
+   "changed_at": "2026-12-30T00:20:36.358263",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源K(菲律宾)",
+   "home": 1.86,
+   "draw": 3.32,
+   "away": 4.13,
+   "changed_at": "2026-12-30T00:20:36.356591",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源I(英国)",
+   "home": 3.11,
+   "draw": 3.14,
+   "away": 2.26,
+   "changed_at": "2026-12-30T00:20:36.351658",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源K(菲律宾)",
+   "home": 3.11,
+   "draw": 3.14,
+   "away": 2.26,
+   "changed_at": "2026-12-30T00:20:36.349313",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147917,
+   "match": "米德尔斯堡 vs 博尔顿",
+   "company": "数据源I(英国)",
+   "home": 1.38,
+   "draw": 4.82,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:20:36.338697",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147917,
+   "match": "米德尔斯堡 vs 博尔顿",
+   "company": "数据源K(菲律宾)",
+   "home": 1.38,
+   "draw": 4.82,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:20:36.337048",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源I(英国)",
+   "home": 4.5,
+   "draw": 3.8,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:20:36.329187",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源K(菲律宾)",
+   "home": 4.5,
+   "draw": 3.8,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:20:36.327064",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源I(英国)",
+   "home": 2.38,
+   "draw": 3.2,
+   "away": 2.86,
+   "changed_at": "2026-12-30T00:20:36.318933",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源I(英国)",
+   "home": 2.78,
+   "draw": 3.05,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:20:36.303247",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源F",
+   "home": 2.63,
+   "draw": 3.22,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:20:36.301659",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源K(菲律宾)",
+   "home": 2.78,
+   "draw": 3.05,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:20:36.299983",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源G",
+   "home": 2.73,
+   "draw": 2.96,
+   "away": 2.33,
+   "changed_at": "2026-12-30T00:20:36.298420",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源I(英国)",
+   "home": 1.55,
+   "draw": 3.98,
+   "away": 4.42,
+   "changed_at": "2026-12-30T00:20:36.285950",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源K(菲律宾)",
+   "home": 1.55,
+   "draw": 3.98,
+   "away": 4.4,
+   "changed_at": "2026-12-30T00:20:36.283524",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源I(英国)",
+   "home": 4.34,
+   "draw": 3.56,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:20:36.255268",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源F",
+   "home": 3.82,
+   "draw": 3.41,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:20:36.254352",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源K(菲律宾)",
+   "home": 4.34,
+   "draw": 3.56,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:20:36.253889",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源B",
+   "home": 4.55,
+   "draw": 3.55,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:20:36.251560",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源I(英国)",
+   "home": 3.02,
+   "draw": 3.39,
+   "away": 2.35,
+   "changed_at": "2026-12-30T00:20:36.237348",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源F",
+   "home": 2.63,
+   "draw": 3.58,
+   "away": 2.21,
+   "changed_at": "2026-12-30T00:20:36.236524",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源K(菲律宾)",
+   "home": 3.02,
+   "draw": 3.4,
+   "away": 2.35,
+   "changed_at": "2026-12-30T00:20:36.233711",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源I(英国)",
+   "home": 1.86,
+   "draw": 3.25,
+   "away": 4.26,
+   "changed_at": "2026-12-30T00:20:36.221934",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源F",
+   "home": 1.81,
+   "draw": 3.15,
+   "away": 3.93,
+   "changed_at": "2026-12-30T00:20:36.219737",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源K(菲律宾)",
+   "home": 1.86,
+   "draw": 3.24,
+   "away": 4.26,
+   "changed_at": "2026-12-30T00:20:36.218205",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148946,
+   "match": "巴赫拉 vs 穆桑纳",
+   "company": "数据源I(英国)",
+   "home": 2.83,
+   "draw": 2.15,
+   "away": 3.3,
+   "changed_at": "2026-12-30T00:20:36.209518",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148946,
+   "match": "巴赫拉 vs 穆桑纳",
+   "company": "数据源K(菲律宾)",
+   "home": 2.83,
+   "draw": 2.16,
+   "away": 3.3,
+   "changed_at": "2026-12-30T00:20:36.206115",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源I(英国)",
+   "home": 2.31,
+   "draw": 1.92,
+   "away": 6.7,
+   "changed_at": "2026-12-30T00:20:36.151257",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源K(菲律宾)",
+   "home": 2.31,
+   "draw": 1.92,
+   "away": 6.7,
+   "changed_at": "2026-12-30T00:20:36.148500",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源G",
+   "home": 2.23,
+   "draw": 1.8,
+   "away": 6.7,
+   "changed_at": "2026-12-30T00:20:36.145488",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源B",
+   "home": 2.33,
+   "draw": 1.95,
+   "away": 7.2,
+   "changed_at": "2026-12-30T00:20:36.127389",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148047,
+   "match": "埃斯托里尔 vs 艾华卡",
+   "company": "流动性(英国)",
+   "home": 2.68,
+   "draw": 3.5,
+   "away": 2.9,
+   "changed_at": "2026-12-30T00:00:50.059415",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147904,
+   "match": "卡萨比亚 vs 法马利康",
+   "company": "流动性(英国)",
+   "home": 3.15,
+   "draw": 3.3,
+   "away": 2.62,
+   "changed_at": "2026-12-30T00:00:49.998158",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147904,
+   "match": "卡萨比亚 vs 法马利康",
+   "company": "数据源AZ",
+   "home": 2.9,
+   "draw": 3.1,
+   "away": 2.45,
+   "changed_at": "2026-12-30T00:00:49.998158",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147904,
+   "match": "卡萨比亚 vs 法马利康",
+   "company": "数据源AI",
+   "home": 2.88,
+   "draw": 3.25,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:00:49.998158",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147904,
+   "match": "卡萨比亚 vs 法马利康",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.9,
+   "draw": 3.1,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:00:49.998158",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147904,
+   "match": "卡萨比亚 vs 法马利康",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.91,
+   "draw": 3.14,
+   "away": 2.42,
+   "changed_at": "2026-12-30T00:00:49.998158",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147904,
+   "match": "卡萨比亚 vs 法马利康",
+   "company": "数据源D(英国)",
+   "home": 2.9,
+   "draw": 3.0,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:00:49.998158",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147904,
+   "match": "卡萨比亚 vs 法马利康",
+   "company": "数据源J",
+   "home": 3.06,
+   "draw": 3.22,
+   "away": 2.55,
+   "changed_at": "2026-12-30T00:00:49.998158",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148618,
+   "match": "第戎 vs 南特",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.62,
+   "draw": 3.5,
+   "away": 2.38,
+   "changed_at": "2026-12-30T00:00:48.499484",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148855,
+   "match": "朗斯 vs 巴黎圣日耳曼",
+   "company": "数据源AF",
+   "home": 4.8,
+   "draw": 4.4,
+   "away": 1.61,
+   "changed_at": "2026-12-30T00:00:47.717910",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148741,
+   "match": "乌迪内斯 vs 亚特兰大",
+   "company": "数据源C(英国)",
+   "home": 3.25,
+   "draw": 3.6,
+   "away": 2.05,
+   "changed_at": "2026-12-30T00:00:43.077006",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148698,
+   "match": "国际米兰 vs 萨索洛",
+   "company": "流动性(英国)",
+   "home": 1.25,
+   "draw": 8.0,
+   "away": 12.0,
+   "changed_at": "2026-12-30T00:00:43.023058",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148397,
+   "match": "佛罗伦萨 vs 拉齐奥",
+   "company": "数据源C(英国)",
+   "home": 3.4,
+   "draw": 3.8,
+   "away": 2.0,
+   "changed_at": "2026-12-30T00:00:42.895747",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148806,
+   "match": "皇家奥维耶多 vs 卡斯迪隆",
+   "company": "流动性(英国)",
+   "home": 4.1,
+   "draw": 3.6,
+   "away": 1.93,
+   "changed_at": "2026-12-30T00:00:41.515998",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148954,
+   "match": "科尔多瓦 vs 安道尔FC",
+   "company": "流动性(英国)",
+   "home": 1.9,
+   "draw": 4.0,
+   "away": 3.65,
+   "changed_at": "2026-12-30T00:00:41.460125",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148849,
+   "match": "马拉加 vs 埃尔切",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.4,
+   "draw": 3.6,
+   "away": 2.5,
+   "changed_at": "2026-12-30T00:00:40.735028",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148849,
+   "match": "马拉加 vs 埃尔切",
+   "company": "流动性(英国)",
+   "home": 2.62,
+   "draw": 3.65,
+   "away": 2.76,
+   "changed_at": "2026-12-30T00:00:40.735028",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148782,
+   "match": "皇家马德里 vs 赫塔菲",
+   "company": "流动性(英国)",
+   "home": 1.11,
+   "draw": 13.5,
+   "away": 26.0,
+   "changed_at": "2026-12-30T00:00:40.686004",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148782,
+   "match": "皇家马德里 vs 赫塔菲",
+   "company": "数据源AZ",
+   "home": 1.07,
+   "draw": 12.0,
+   "away": 19.0,
+   "changed_at": "2026-12-30T00:00:40.686004",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148614,
+   "match": "皇家社会 vs 奥萨苏纳",
+   "company": "数据源C(英国)",
+   "home": 1.65,
+   "draw": 4.0,
+   "away": 4.6,
+   "changed_at": "2026-12-30T00:00:40.590127",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148614,
+   "match": "皇家社会 vs 奥萨苏纳",
+   "company": "数据源AF",
+   "home": 1.67,
+   "draw": 4.2,
+   "away": 4.8,
+   "changed_at": "2026-12-30T00:00:40.590127",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147954,
+   "match": "南安普顿 vs 西汉姆联",
+   "company": "数据源I(英国)",
+   "home": 2.53,
+   "draw": 3.42,
+   "away": 2.53,
+   "changed_at": "2026-12-30T00:00:39.224053",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148237,
+   "match": "约克城 vs 索尔福德市",
+   "company": "数据源AI",
+   "home": 2.15,
+   "draw": 3.6,
+   "away": 2.88,
+   "changed_at": "2026-12-30T00:00:39.191048",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148231,
+   "match": "格林斯比 vs 特兰米尔流浪",
+   "company": "数据源AI",
+   "home": 1.8,
+   "draw": 3.6,
+   "away": 3.9,
+   "changed_at": "2026-12-30T00:00:39.166957",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148231,
+   "match": "格林斯比 vs 特兰米尔流浪",
+   "company": "数据源AZ",
+   "home": 1.8,
+   "draw": 3.75,
+   "away": 4.0,
+   "changed_at": "2026-12-30T00:00:39.166957",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148233,
+   "match": "维尔港 vs 弗利特伍德",
+   "company": "数据源AI",
+   "home": 2.0,
+   "draw": 3.3,
+   "away": 3.5,
+   "changed_at": "2026-12-30T00:00:39.128514",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148230,
+   "match": "克鲁 vs 奥尔德姆",
+   "company": "数据源AI",
+   "home": 2.38,
+   "draw": 3.3,
+   "away": 2.7,
+   "changed_at": "2026-12-30T00:00:39.122618",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148235,
+   "match": "斯文登 vs 克劳利",
+   "company": "流动性(英国)",
+   "home": 1.57,
+   "draw": 1.47,
+   "away": 1.49,
+   "changed_at": "2026-12-30T00:00:39.114872",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148235,
+   "match": "斯文登 vs 克劳利",
+   "company": "数据源AI",
+   "home": 1.95,
+   "draw": 3.6,
+   "away": 3.4,
+   "changed_at": "2026-12-30T00:00:39.114872",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148229,
+   "match": "科尔切斯特联 vs 罗瑟汉姆",
+   "company": "数据源AI",
+   "home": 2.05,
+   "draw": 3.4,
+   "away": 3.25,
+   "changed_at": "2026-12-30T00:00:39.106438",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148234,
+   "match": "罗奇代尔 vs 切斯特菲尔德",
+   "company": "数据源AI",
+   "home": 4.5,
+   "draw": 3.9,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:00:39.093729",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148236,
+   "match": "沃尔索尔 vs 切尔滕汉姆",
+   "company": "数据源AI",
+   "home": 1.57,
+   "draw": 4.0,
+   "away": 4.6,
+   "changed_at": "2026-12-30T00:00:39.082846",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源I(英国)",
+   "home": 5.0,
+   "draw": 4.15,
+   "away": 1.64,
+   "changed_at": "2026-12-30T00:00:39.069625",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148232,
+   "match": "纽波特郡 vs 巴尼特",
+   "company": "流动性(英国)",
+   "home": 1.13,
+   "draw": 1.38,
+   "away": 1.2,
+   "changed_at": "2026-12-30T00:00:39.067630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148232,
+   "match": "纽波特郡 vs 巴尼特",
+   "company": "数据源AI",
+   "home": 2.88,
+   "draw": 3.4,
+   "away": 2.2,
+   "changed_at": "2026-12-30T00:00:39.067630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源K(菲律宾)",
+   "home": 5.0,
+   "draw": 4.15,
+   "away": 1.64,
+   "changed_at": "2026-12-30T00:00:39.067130",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148228,
+   "match": "阿克灵顿 vs 什鲁斯伯里",
+   "company": "流动性(英国)",
+   "home": 1.12,
+   "draw": 1.27,
+   "away": 1.12,
+   "changed_at": "2026-12-30T00:00:39.053322",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148228,
+   "match": "阿克灵顿 vs 什鲁斯伯里",
+   "company": "数据源AI",
+   "home": 1.95,
+   "draw": 3.4,
+   "away": 3.5,
+   "changed_at": "2026-12-30T00:00:39.053322",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源I(英国)",
+   "home": 1.43,
+   "draw": 4.16,
+   "away": 5.5,
+   "changed_at": "2026-12-30T00:00:39.030438",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147949,
+   "match": "南希尔兹 vs 达宁顿",
+   "company": "数据源I(英国)",
+   "home": 1.33,
+   "draw": 4.91,
+   "away": 6.0,
+   "changed_at": "2026-12-30T00:00:39.023919",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源N(直布罗陀)",
+   "home": 3.4,
+   "draw": 4.0,
+   "away": 1.88,
+   "changed_at": "2026-12-30T00:00:39.015592",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源J",
+   "home": 3.48,
+   "draw": 4.17,
+   "away": 1.93,
+   "changed_at": "2026-12-30T00:00:39.015592",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "流动性(英国)",
+   "home": 3.75,
+   "draw": 4.2,
+   "away": 1.95,
+   "changed_at": "2026-12-30T00:00:39.015592",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147913,
+   "match": "波塔当 vs 拉恩",
+   "company": "数据源K(菲律宾)",
+   "home": 7.0,
+   "draw": 4.85,
+   "away": 1.29,
+   "changed_at": "2026-12-30T00:00:39.015157",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147913,
+   "match": "波塔当 vs 拉恩",
+   "company": "数据源B",
+   "home": 7.0,
+   "draw": 4.6,
+   "away": 1.26,
+   "changed_at": "2026-12-30T00:00:39.009546",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147948,
+   "match": "威尔德斯通 vs 伊斯特雷格",
+   "company": "数据源I(英国)",
+   "home": 1.76,
+   "draw": 3.49,
+   "away": 3.76,
+   "changed_at": "2026-12-30T00:00:38.994825",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147928,
+   "match": "纽波特郡 vs 什鲁斯伯里",
+   "company": "数据源AF",
+   "home": 1.95,
+   "draw": 3.5,
+   "away": 3.9,
+   "changed_at": "2026-12-30T00:00:38.946913",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147928,
+   "match": "纽波特郡 vs 什鲁斯伯里",
+   "company": "数据源C(英国)",
+   "home": 1.91,
+   "draw": 3.5,
+   "away": 3.9,
+   "changed_at": "2026-12-30T00:00:38.946913",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147928,
+   "match": "纽波特郡 vs 什鲁斯伯里",
+   "company": "数据源J",
+   "home": 1.9,
+   "draw": 3.62,
+   "away": 4.09,
+   "changed_at": "2026-12-30T00:00:38.946913",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147928,
+   "match": "纽波特郡 vs 什鲁斯伯里",
+   "company": "流动性(英国)",
+   "home": 2.0,
+   "draw": 3.65,
+   "away": 4.3,
+   "changed_at": "2026-12-30T00:00:38.946913",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147912,
+   "match": "林菲尔德 vs 科尔雷恩",
+   "company": "数据源K(菲律宾)",
+   "home": 2.09,
+   "draw": 3.15,
+   "away": 3.1,
+   "changed_at": "2026-12-30T00:00:38.934449",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源I(英国)",
+   "home": 3.27,
+   "draw": 3.34,
+   "away": 1.94,
+   "changed_at": "2026-12-30T00:00:38.925744",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源K(菲律宾)",
+   "home": 3.27,
+   "draw": 3.34,
+   "away": 1.94,
+   "changed_at": "2026-12-30T00:00:38.924967",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147927,
+   "match": "格林斯比 vs 奥尔德姆",
+   "company": "数据源AF",
+   "home": 1.73,
+   "draw": 4.2,
+   "away": 4.2,
+   "changed_at": "2026-12-30T00:00:38.885879",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147927,
+   "match": "格林斯比 vs 奥尔德姆",
+   "company": "数据源J",
+   "home": 1.71,
+   "draw": 4.26,
+   "away": 4.37,
+   "changed_at": "2026-12-30T00:00:38.885879",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147927,
+   "match": "格林斯比 vs 奥尔德姆",
+   "company": "数据源D(英国)",
+   "home": 1.7,
+   "draw": 3.9,
+   "away": 4.0,
+   "changed_at": "2026-12-30T00:00:38.885879",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147927,
+   "match": "格林斯比 vs 奥尔德姆",
+   "company": "流动性(英国)",
+   "home": 1.79,
+   "draw": 4.2,
+   "away": 4.5,
+   "changed_at": "2026-12-30T00:00:38.885879",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147927,
+   "match": "格林斯比 vs 奥尔德姆",
+   "company": "数据源N(直布罗陀)",
+   "home": 1.7,
+   "draw": 4.2,
+   "away": 4.0,
+   "changed_at": "2026-12-30T00:00:38.885879",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147929,
+   "match": "北安普顿 vs 切尔滕汉姆",
+   "company": "数据源I(英国)",
+   "home": 2.04,
+   "draw": 3.06,
+   "away": 3.28,
+   "changed_at": "2026-12-30T00:00:38.885424",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147934,
+   "match": "约克城 vs 弗利特伍德",
+   "company": "数据源I(英国)",
+   "home": 2.09,
+   "draw": 3.29,
+   "away": 2.94,
+   "changed_at": "2026-12-30T00:00:38.801018",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147934,
+   "match": "约克城 vs 弗利特伍德",
+   "company": "数据源J",
+   "home": 2.07,
+   "draw": 3.77,
+   "away": 3.35,
+   "changed_at": "2026-12-30T00:00:38.790359",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147934,
+   "match": "约克城 vs 弗利特伍德",
+   "company": "流动性(英国)",
+   "home": 2.16,
+   "draw": 3.85,
+   "away": 3.45,
+   "changed_at": "2026-12-30T00:00:38.790359",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147934,
+   "match": "约克城 vs 弗利特伍德",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.05,
+   "draw": 3.8,
+   "away": 3.2,
+   "changed_at": "2026-12-30T00:00:38.790359",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147928,
+   "match": "纽波特郡 vs 什鲁斯伯里",
+   "company": "数据源I(英国)",
+   "home": 1.97,
+   "draw": 3.09,
+   "away": 3.45,
+   "changed_at": "2026-12-30T00:00:38.780397",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147933,
+   "match": "沃尔索尔 vs 切斯特菲尔德",
+   "company": "数据源I(英国)",
+   "home": 2.42,
+   "draw": 3.39,
+   "away": 2.42,
+   "changed_at": "2026-12-30T00:00:38.776411",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147926,
+   "match": "吉林汉姆 vs 巴尼特",
+   "company": "数据源I(英国)",
+   "home": 3.25,
+   "draw": 3.19,
+   "away": 2.0,
+   "changed_at": "2026-12-30T00:00:38.768321",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147932,
+   "match": "斯文登 vs 埃克塞特城",
+   "company": "数据源AF",
+   "home": 2.62,
+   "draw": 3.25,
+   "away": 2.7,
+   "changed_at": "2026-12-30T00:00:38.743348",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147932,
+   "match": "斯文登 vs 埃克塞特城",
+   "company": "数据源C(英国)",
+   "home": 2.6,
+   "draw": 3.2,
+   "away": 2.7,
+   "changed_at": "2026-12-30T00:00:38.743348",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147932,
+   "match": "斯文登 vs 埃克塞特城",
+   "company": "数据源D(英国)",
+   "home": 2.5,
+   "draw": 3.1,
+   "away": 2.75,
+   "changed_at": "2026-12-30T00:00:38.743348",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147932,
+   "match": "斯文登 vs 埃克塞特城",
+   "company": "数据源J",
+   "home": 2.64,
+   "draw": 3.16,
+   "away": 2.85,
+   "changed_at": "2026-12-30T00:00:38.743348",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147932,
+   "match": "斯文登 vs 埃克塞特城",
+   "company": "流动性(英国)",
+   "home": 2.74,
+   "draw": 3.25,
+   "away": 2.96,
+   "changed_at": "2026-12-30T00:00:38.743348",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147932,
+   "match": "斯文登 vs 埃克塞特城",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.62,
+   "draw": 3.1,
+   "away": 2.75,
+   "changed_at": "2026-12-30T00:00:38.743348",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147925,
+   "match": "克鲁 vs 特兰米尔流浪",
+   "company": "流动性(英国)",
+   "home": 2.88,
+   "draw": 3.75,
+   "away": 2.52,
+   "changed_at": "2026-12-30T00:00:38.710785",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147924,
+   "match": "科尔切斯特联 vs 克劳利",
+   "company": "数据源J",
+   "home": 1.99,
+   "draw": 3.52,
+   "away": 3.85,
+   "changed_at": "2026-12-30T00:00:38.668241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147924,
+   "match": "科尔切斯特联 vs 克劳利",
+   "company": "流动性(英国)",
+   "home": 2.1,
+   "draw": 3.6,
+   "away": 3.9,
+   "changed_at": "2026-12-30T00:00:38.668241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147924,
+   "match": "科尔切斯特联 vs 克劳利",
+   "company": "数据源U",
+   "home": 1.91,
+   "draw": 3.5,
+   "away": 3.69,
+   "changed_at": "2026-12-30T00:00:38.668241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147933,
+   "match": "沃尔索尔 vs 切斯特菲尔德",
+   "company": "数据源J",
+   "home": 2.61,
+   "draw": 3.87,
+   "away": 2.48,
+   "changed_at": "2026-12-30T00:00:38.651664",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147933,
+   "match": "沃尔索尔 vs 切斯特菲尔德",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.49,
+   "draw": 3.64,
+   "away": 2.44,
+   "changed_at": "2026-12-30T00:00:38.651664",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147933,
+   "match": "沃尔索尔 vs 切斯特菲尔德",
+   "company": "流动性(英国)",
+   "home": 2.7,
+   "draw": 3.95,
+   "away": 2.58,
+   "changed_at": "2026-12-30T00:00:38.651664",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147933,
+   "match": "沃尔索尔 vs 切斯特菲尔德",
+   "company": "数据源U",
+   "home": 2.49,
+   "draw": 3.64,
+   "away": 2.44,
+   "changed_at": "2026-12-30T00:00:38.651664",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147929,
+   "match": "北安普顿 vs 切尔滕汉姆",
+   "company": "数据源J",
+   "home": 2.0,
+   "draw": 3.57,
+   "away": 3.75,
+   "changed_at": "2026-12-30T00:00:38.602642",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147929,
+   "match": "北安普顿 vs 切尔滕汉姆",
+   "company": "流动性(英国)",
+   "home": 2.04,
+   "draw": 3.8,
+   "away": 3.95,
+   "changed_at": "2026-12-30T00:00:38.602642",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源J",
+   "home": 1.83,
+   "draw": 3.58,
+   "away": 4.49,
+   "changed_at": "2026-12-30T00:00:38.512686",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源D(英国)",
+   "home": 1.8,
+   "draw": 3.3,
+   "away": 4.33,
+   "changed_at": "2026-12-30T00:00:38.512686",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源AI",
+   "home": 1.75,
+   "draw": 3.6,
+   "away": 4.2,
+   "changed_at": "2026-12-30T00:00:38.512686",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "流动性(英国)",
+   "home": 1.9,
+   "draw": 3.65,
+   "away": 4.9,
+   "changed_at": "2026-12-30T00:00:38.512686",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源N(直布罗陀)",
+   "home": 1.8,
+   "draw": 3.6,
+   "away": 4.33,
+   "changed_at": "2026-12-30T00:00:38.512686",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147926,
+   "match": "吉林汉姆 vs 巴尼特",
+   "company": "流动性(英国)",
+   "home": 3.8,
+   "draw": 3.85,
+   "away": 2.06,
+   "changed_at": "2026-12-30T00:00:38.465997",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147926,
+   "match": "吉林汉姆 vs 巴尼特",
+   "company": "数据源AZ",
+   "home": 3.6,
+   "draw": 3.6,
+   "away": 1.95,
+   "changed_at": "2026-12-30T00:00:38.465997",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147923,
+   "match": "阿克灵顿 vs 罗瑟汉姆",
+   "company": "数据源AF",
+   "home": 2.0,
+   "draw": 3.5,
+   "away": 3.75,
+   "changed_at": "2026-12-30T00:00:38.354630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147923,
+   "match": "阿克灵顿 vs 罗瑟汉姆",
+   "company": "数据源C(英国)",
+   "home": 1.95,
+   "draw": 3.5,
+   "away": 3.75,
+   "changed_at": "2026-12-30T00:00:38.354630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147923,
+   "match": "阿克灵顿 vs 罗瑟汉姆",
+   "company": "数据源D(英国)",
+   "home": 1.95,
+   "draw": 3.4,
+   "away": 3.5,
+   "changed_at": "2026-12-30T00:00:38.354630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147923,
+   "match": "阿克灵顿 vs 罗瑟汉姆",
+   "company": "数据源J",
+   "home": 1.93,
+   "draw": 3.64,
+   "away": 3.94,
+   "changed_at": "2026-12-30T00:00:38.354630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147923,
+   "match": "阿克灵顿 vs 罗瑟汉姆",
+   "company": "数据源AI",
+   "home": 1.91,
+   "draw": 3.75,
+   "away": 3.6,
+   "changed_at": "2026-12-30T00:00:38.354630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147923,
+   "match": "阿克灵顿 vs 罗瑟汉姆",
+   "company": "流动性(英国)",
+   "home": 2.0,
+   "draw": 3.7,
+   "away": 4.1,
+   "changed_at": "2026-12-30T00:00:38.354630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147923,
+   "match": "阿克灵顿 vs 罗瑟汉姆",
+   "company": "数据源AZ",
+   "home": 1.91,
+   "draw": 3.6,
+   "away": 3.8,
+   "changed_at": "2026-12-30T00:00:38.354630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147923,
+   "match": "阿克灵顿 vs 罗瑟汉姆",
+   "company": "数据源N(直布罗陀)",
+   "home": 1.91,
+   "draw": 3.6,
+   "away": 3.6,
+   "changed_at": "2026-12-30T00:00:38.354630",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源I(英国)",
+   "home": 1.83,
+   "draw": 3.16,
+   "away": 3.87,
+   "changed_at": "2026-12-30T00:00:38.050157",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源B",
+   "home": 1.85,
+   "draw": 3.4,
+   "away": 3.75,
+   "changed_at": "2026-12-30T00:00:38.046058",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147925,
+   "match": "克鲁 vs 特兰米尔流浪",
+   "company": "数据源I(英国)",
+   "home": 2.63,
+   "draw": 3.27,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:00:38.033213",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源I(英国)",
+   "home": 1.54,
+   "draw": 4.05,
+   "away": 5.4,
+   "changed_at": "2026-12-30T00:00:37.985002",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源K(菲律宾)",
+   "home": 1.54,
+   "draw": 4.05,
+   "away": 5.4,
+   "changed_at": "2026-12-30T00:00:37.977577",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源I(英国)",
+   "home": 1.88,
+   "draw": 3.29,
+   "away": 4.08,
+   "changed_at": "2026-12-30T00:00:37.971880",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源K(菲律宾)",
+   "home": 1.88,
+   "draw": 3.3,
+   "away": 4.08,
+   "changed_at": "2026-12-30T00:00:37.971021",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源I(英国)",
+   "home": 3.1,
+   "draw": 3.15,
+   "away": 2.26,
+   "changed_at": "2026-12-30T00:00:37.921072",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源B",
+   "home": 3.05,
+   "draw": 3.25,
+   "away": 2.25,
+   "changed_at": "2026-12-30T00:00:37.894668",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147917,
+   "match": "米德尔斯堡 vs 博尔顿",
+   "company": "数据源I(英国)",
+   "home": 1.38,
+   "draw": 4.81,
+   "away": 6.5,
+   "changed_at": "2026-12-30T00:00:37.840157",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源I(英国)",
+   "home": 4.52,
+   "draw": 3.79,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:00:37.783855",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源K(菲律宾)",
+   "home": 4.52,
+   "draw": 3.79,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:00:37.777635",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源G",
+   "home": 4.65,
+   "draw": 3.9,
+   "away": 1.51,
+   "changed_at": "2026-12-30T00:00:37.770573",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源I(英国)",
+   "home": 2.38,
+   "draw": 3.19,
+   "away": 2.87,
+   "changed_at": "2026-12-30T00:00:37.667640",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源F",
+   "home": 2.22,
+   "draw": 3.43,
+   "away": 2.62,
+   "changed_at": "2026-12-30T00:00:37.657878",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源K(菲律宾)",
+   "home": 2.38,
+   "draw": 3.2,
+   "away": 2.87,
+   "changed_at": "2026-12-30T00:00:37.647760",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147945,
+   "match": "韦康比流浪者 vs 斯蒂夫尼奇",
+   "company": "数据源I(英国)",
+   "home": 1.85,
+   "draw": 3.22,
+   "away": 3.68,
+   "changed_at": "2026-12-30T00:00:37.608577",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源I(英国)",
+   "home": 2.79,
+   "draw": 3.03,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:00:37.531032",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源F",
+   "home": 2.65,
+   "draw": 3.22,
+   "away": 2.28,
+   "changed_at": "2026-12-30T00:00:37.527999",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源K(菲律宾)",
+   "home": 2.79,
+   "draw": 3.03,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:00:37.521101",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源I(英国)",
+   "home": 1.56,
+   "draw": 3.96,
+   "away": 4.35,
+   "changed_at": "2026-12-30T00:00:37.480818",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源K(菲律宾)",
+   "home": 1.56,
+   "draw": 3.96,
+   "away": 4.35,
+   "changed_at": "2026-12-30T00:00:37.474075",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源I(英国)",
+   "home": 3.49,
+   "draw": 3.19,
+   "away": 1.92,
+   "changed_at": "2026-12-30T00:00:37.413208",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源G",
+   "home": 3.45,
+   "draw": 3.25,
+   "away": 1.87,
+   "changed_at": "2026-12-30T00:00:37.401713",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源I(英国)",
+   "home": 5.8,
+   "draw": 4.32,
+   "away": 1.39,
+   "changed_at": "2026-12-30T00:00:37.341467",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147941,
+   "match": "普利茅斯 vs 米尔顿凯恩斯",
+   "company": "数据源I(英国)",
+   "home": 2.38,
+   "draw": 3.26,
+   "away": 2.53,
+   "changed_at": "2026-12-30T00:00:37.253149",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源I(英国)",
+   "home": 4.16,
+   "draw": 3.51,
+   "away": 1.9,
+   "changed_at": "2026-12-30T00:00:37.243822",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源F",
+   "home": 3.83,
+   "draw": 3.35,
+   "away": 1.81,
+   "changed_at": "2026-12-30T00:00:37.243166",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源K(菲律宾)",
+   "home": 4.27,
+   "draw": 3.53,
+   "away": 1.87,
+   "changed_at": "2026-12-30T00:00:37.242160",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源G",
+   "home": 3.95,
+   "draw": 3.25,
+   "away": 1.76,
+   "changed_at": "2026-12-30T00:00:37.212935",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148462,
+   "match": "普利茅斯 vs 卢顿",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.9,
+   "draw": 3.6,
+   "away": 2.1,
+   "changed_at": "2026-12-30T00:00:37.173532",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148462,
+   "match": "普利茅斯 vs 卢顿",
+   "company": "流动性(英国)",
+   "home": 2.04,
+   "draw": 1.99,
+   "away": 2.04,
+   "changed_at": "2026-12-30T00:00:37.173532",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148462,
+   "match": "普利茅斯 vs 卢顿",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 3.12,
+   "draw": 3.58,
+   "away": 2.1,
+   "changed_at": "2026-12-30T00:00:37.173532",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148462,
+   "match": "普利茅斯 vs 卢顿",
+   "company": "数据源U",
+   "home": 3.13,
+   "draw": 3.58,
+   "away": 2.12,
+   "changed_at": "2026-12-30T00:00:37.173532",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源I(英国)",
+   "home": 3.04,
+   "draw": 3.37,
+   "away": 2.35,
+   "changed_at": "2026-12-30T00:00:37.088748",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源F",
+   "home": 2.63,
+   "draw": 3.58,
+   "away": 2.2,
+   "changed_at": "2026-12-30T00:00:37.084902",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源K(菲律宾)",
+   "home": 3.04,
+   "draw": 3.37,
+   "away": 2.35,
+   "changed_at": "2026-12-30T00:00:37.080511",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147906,
+   "match": "MC阿尔及尔 vs 圣罗拉",
+   "company": "数据源I(英国)",
+   "home": 1.48,
+   "draw": 3.42,
+   "away": 6.4,
+   "changed_at": "2026-12-30T00:00:37.068690",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148238,
+   "match": "AFC温布尔登 vs 彼得堡联",
+   "company": "流动性(英国)",
+   "home": 1.25,
+   "draw": 2.78,
+   "away": 1.94,
+   "changed_at": "2026-12-30T00:00:37.055405",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148238,
+   "match": "AFC温布尔登 vs 彼得堡联",
+   "company": "数据源AI",
+   "home": 2.8,
+   "draw": 3.4,
+   "away": 2.25,
+   "changed_at": "2026-12-30T00:00:37.055405",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148243,
+   "match": "雷丁 vs 米尔顿凯恩斯",
+   "company": "数据源AI",
+   "home": 1.85,
+   "draw": 3.6,
+   "away": 3.6,
+   "changed_at": "2026-12-30T00:00:37.031740",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源I(英国)",
+   "home": 1.88,
+   "draw": 3.22,
+   "away": 4.21,
+   "changed_at": "2026-12-30T00:00:37.014472",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源F",
+   "home": 1.82,
+   "draw": 3.15,
+   "away": 3.88,
+   "changed_at": "2026-12-30T00:00:37.011185",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源K(菲律宾)",
+   "home": 1.88,
+   "draw": 3.22,
+   "away": 4.21,
+   "changed_at": "2026-12-30T00:00:37.009136",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148242,
+   "match": "莱顿东方 vs 牛津联",
+   "company": "流动性(英国)",
+   "home": 2.22,
+   "draw": 2.3,
+   "away": 1.38,
+   "changed_at": "2026-12-30T00:00:37.007655",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148242,
+   "match": "莱顿东方 vs 牛津联",
+   "company": "数据源AI",
+   "home": 2.63,
+   "draw": 3.4,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:00:37.007655",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源G",
+   "home": 1.66,
+   "draw": 3.25,
+   "away": 4.45,
+   "changed_at": "2026-12-30T00:00:37.006399",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148946,
+   "match": "巴赫拉 vs 穆桑纳",
+   "company": "数据源I(英国)",
+   "home": 2.7,
+   "draw": 2.4,
+   "away": 2.99,
+   "changed_at": "2026-12-30T00:00:36.996075",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148246,
+   "match": "韦康比流浪者 vs 莱斯特城",
+   "company": "流动性(英国)",
+   "home": 1.22,
+   "draw": 1.52,
+   "away": 1.22,
+   "changed_at": "2026-12-30T00:00:36.994988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148246,
+   "match": "韦康比流浪者 vs 莱斯特城",
+   "company": "数据源AI",
+   "home": 3.1,
+   "draw": 3.5,
+   "away": 2.1,
+   "changed_at": "2026-12-30T00:00:36.994988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148946,
+   "match": "巴赫拉 vs 穆桑纳",
+   "company": "数据源K(菲律宾)",
+   "home": 2.7,
+   "draw": 2.4,
+   "away": 2.99,
+   "changed_at": "2026-12-30T00:00:36.992250",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148244,
+   "match": "谢周三 vs 哈德斯菲尔德",
+   "company": "数据源AI",
+   "home": 3.2,
+   "draw": 3.6,
+   "away": 2.0,
+   "changed_at": "2026-12-30T00:00:36.953664",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148241,
+   "match": "布罗姆利 vs 斯蒂夫尼奇",
+   "company": "流动性(英国)",
+   "home": 2.38,
+   "draw": 2.34,
+   "away": 1.53,
+   "changed_at": "2026-12-30T00:00:36.934283",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148241,
+   "match": "布罗姆利 vs 斯蒂夫尼奇",
+   "company": "数据源AI",
+   "home": 3.4,
+   "draw": 3.25,
+   "away": 2.05,
+   "changed_at": "2026-12-30T00:00:36.934283",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148245,
+   "match": "维冈竞技 vs 布拉德福德",
+   "company": "流动性(英国)",
+   "home": 1.13,
+   "draw": 2.26,
+   "away": 1.13,
+   "changed_at": "2026-12-30T00:00:36.889637",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148245,
+   "match": "维冈竞技 vs 布拉德福德",
+   "company": "数据源AI",
+   "home": 3.0,
+   "draw": 3.3,
+   "away": 2.2,
+   "changed_at": "2026-12-30T00:00:36.889637",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源I(英国)",
+   "home": 2.11,
+   "draw": 2.22,
+   "away": 5.6,
+   "changed_at": "2026-12-30T00:00:36.886082",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源K(菲律宾)",
+   "home": 2.1,
+   "draw": 2.21,
+   "away": 5.6,
+   "changed_at": "2026-12-30T00:00:36.884311",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源G",
+   "home": 2.07,
+   "draw": 2.06,
+   "away": 5.8,
+   "changed_at": "2026-12-30T00:00:36.878652",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148240,
+   "match": "布莱克浦 vs 唐卡斯特",
+   "company": "数据源AI",
+   "home": 2.5,
+   "draw": 3.4,
+   "away": 2.5,
+   "changed_at": "2026-12-30T00:00:36.877138",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源B",
+   "home": 2.07,
+   "draw": 2.26,
+   "away": 6.4,
+   "changed_at": "2026-12-30T00:00:36.866876",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148239,
+   "match": "巴恩斯利 vs 诺茨郡",
+   "company": "流动性(英国)",
+   "home": 1.9,
+   "draw": 2.4,
+   "away": 1.26,
+   "changed_at": "2026-12-30T00:00:36.785719",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148239,
+   "match": "巴恩斯利 vs 诺茨郡",
+   "company": "数据源AI",
+   "home": 2.7,
+   "draw": 3.4,
+   "away": 2.38,
+   "changed_at": "2026-12-30T00:00:36.785719",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源D(英国)",
+   "home": 1.5,
+   "draw": 4.2,
+   "away": 5.5,
+   "changed_at": "2026-12-30T00:00:36.672356",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源J",
+   "home": 1.52,
+   "draw": 4.63,
+   "away": 6.01,
+   "changed_at": "2026-12-30T00:00:36.672356",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "流动性(英国)",
+   "home": 1.55,
+   "draw": 4.8,
+   "away": 6.2,
+   "changed_at": "2026-12-30T00:00:36.672356",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源N(直布罗陀)",
+   "home": 1.48,
+   "draw": 4.5,
+   "away": 5.75,
+   "changed_at": "2026-12-30T00:00:36.672356",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147945,
+   "match": "韦康比流浪者 vs 斯蒂夫尼奇",
+   "company": "流动性(英国)",
+   "home": 1.9,
+   "draw": 3.75,
+   "away": 4.6,
+   "changed_at": "2026-12-30T00:00:36.628651",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源D(英国)",
+   "home": 2.9,
+   "draw": 3.1,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:00:36.532241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源J",
+   "home": 3.06,
+   "draw": 3.22,
+   "away": 2.51,
+   "changed_at": "2026-12-30T00:00:36.532241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源AI",
+   "home": 2.9,
+   "draw": 3.25,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:00:36.532241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "流动性(英国)",
+   "home": 3.2,
+   "draw": 3.3,
+   "away": 2.52,
+   "changed_at": "2026-12-30T00:00:36.532241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.95,
+   "draw": 3.16,
+   "away": 2.38,
+   "changed_at": "2026-12-30T00:00:36.532241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.9,
+   "draw": 3.1,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:00:36.532241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源U",
+   "home": 2.97,
+   "draw": 3.16,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:00:36.532241",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147941,
+   "match": "普利茅斯 vs 米尔顿凯恩斯",
+   "company": "数据源J",
+   "home": 2.5,
+   "draw": 3.69,
+   "away": 2.74,
+   "changed_at": "2026-12-30T00:00:36.462030",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147941,
+   "match": "普利茅斯 vs 米尔顿凯恩斯",
+   "company": "流动性(英国)",
+   "home": 2.54,
+   "draw": 3.7,
+   "away": 2.86,
+   "changed_at": "2026-12-30T00:00:36.462030",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147941,
+   "match": "普利茅斯 vs 米尔顿凯恩斯",
+   "company": "数据源AZ",
+   "home": 2.45,
+   "draw": 3.5,
+   "away": 2.7,
+   "changed_at": "2026-12-30T00:00:36.462030",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147942,
+   "match": "谢周三 vs 曼斯菲尔德",
+   "company": "数据源J",
+   "home": 2.37,
+   "draw": 3.71,
+   "away": 2.9,
+   "changed_at": "2026-12-30T00:00:36.407424",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147942,
+   "match": "谢周三 vs 曼斯菲尔德",
+   "company": "流动性(英国)",
+   "home": 2.38,
+   "draw": 3.8,
+   "away": 3.05,
+   "changed_at": "2026-12-30T00:00:36.407424",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147942,
+   "match": "谢周三 vs 曼斯菲尔德",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.3,
+   "draw": 3.6,
+   "away": 2.8,
+   "changed_at": "2026-12-30T00:00:36.407424",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源D(英国)",
+   "home": 5.8,
+   "draw": 4.6,
+   "away": 1.44,
+   "changed_at": "2026-12-30T00:00:36.327769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源J",
+   "home": 6.29,
+   "draw": 5.22,
+   "away": 1.45,
+   "changed_at": "2026-12-30T00:00:36.327769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "流动性(英国)",
+   "home": 7.2,
+   "draw": 5.2,
+   "away": 1.49,
+   "changed_at": "2026-12-30T00:00:36.327769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 6.35,
+   "draw": 4.8,
+   "away": 1.41,
+   "changed_at": "2026-12-30T00:00:36.327769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源N(直布罗陀)",
+   "home": 5.75,
+   "draw": 5.0,
+   "away": 1.43,
+   "changed_at": "2026-12-30T00:00:36.327769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源U",
+   "home": 6.36,
+   "draw": 4.8,
+   "away": 1.42,
+   "changed_at": "2026-12-30T00:00:36.327769",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147940,
+   "match": "莱顿东方 vs 莱斯特城",
+   "company": "流动性(英国)",
+   "home": 4.2,
+   "draw": 4.1,
+   "away": 1.9,
+   "changed_at": "2026-12-30T00:00:36.217619",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147940,
+   "match": "莱顿东方 vs 莱斯特城",
+   "company": "数据源C(英国)",
+   "home": 4.0,
+   "draw": 3.9,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:00:36.217619",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147940,
+   "match": "莱顿东方 vs 莱斯特城",
+   "company": "数据源AF",
+   "home": 4.0,
+   "draw": 3.9,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:00:36.217619",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147940,
+   "match": "莱顿东方 vs 莱斯特城",
+   "company": "数据源D(英国)",
+   "home": 3.8,
+   "draw": 3.8,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:00:36.217619",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147940,
+   "match": "莱顿东方 vs 莱斯特城",
+   "company": "数据源J",
+   "home": 3.99,
+   "draw": 4.09,
+   "away": 1.84,
+   "changed_at": "2026-12-30T00:00:36.217619",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147940,
+   "match": "莱顿东方 vs 莱斯特城",
+   "company": "数据源AZ",
+   "home": 3.8,
+   "draw": 3.8,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:00:36.217619",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147943,
+   "match": "斯托克港 vs 哈德斯菲尔德",
+   "company": "数据源D(英国)",
+   "home": 2.05,
+   "draw": 3.4,
+   "away": 3.25,
+   "changed_at": "2026-12-30T00:00:36.101515",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147943,
+   "match": "斯托克港 vs 哈德斯菲尔德",
+   "company": "数据源J",
+   "home": 2.08,
+   "draw": 3.66,
+   "away": 3.53,
+   "changed_at": "2026-12-30T00:00:36.101515",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147943,
+   "match": "斯托克港 vs 哈德斯菲尔德",
+   "company": "流动性(英国)",
+   "home": 2.16,
+   "draw": 3.7,
+   "away": 3.65,
+   "changed_at": "2026-12-30T00:00:36.101515",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147939,
+   "match": "剑桥联 vs 唐卡斯特",
+   "company": "数据源J",
+   "home": 2.15,
+   "draw": 3.37,
+   "away": 3.64,
+   "changed_at": "2026-12-30T00:00:36.072208",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147939,
+   "match": "剑桥联 vs 唐卡斯特",
+   "company": "流动性(英国)",
+   "home": 2.2,
+   "draw": 3.5,
+   "away": 3.65,
+   "changed_at": "2026-12-30T00:00:36.072208",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147938,
+   "match": "布罗姆利 vs 牛津联",
+   "company": "流动性(英国)",
+   "home": 5.1,
+   "draw": 4.2,
+   "away": 1.73,
+   "changed_at": "2026-12-30T00:00:36.023282",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147938,
+   "match": "布罗姆利 vs 牛津联",
+   "company": "数据源AF",
+   "home": 4.8,
+   "draw": 4.0,
+   "away": 1.67,
+   "changed_at": "2026-12-30T00:00:36.023282",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147938,
+   "match": "布罗姆利 vs 牛津联",
+   "company": "数据源J",
+   "home": 4.77,
+   "draw": 4.15,
+   "away": 1.7,
+   "changed_at": "2026-12-30T00:00:36.023282",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147938,
+   "match": "布罗姆利 vs 牛津联",
+   "company": "数据源C(英国)",
+   "home": 4.6,
+   "draw": 4.0,
+   "away": 1.67,
+   "changed_at": "2026-12-30T00:00:36.023282",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源D(英国)",
+   "home": 3.8,
+   "draw": 3.4,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:00:35.923988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源J",
+   "home": 4.15,
+   "draw": 3.7,
+   "away": 1.9,
+   "changed_at": "2026-12-30T00:00:35.923988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "流动性(英国)",
+   "home": 4.2,
+   "draw": 3.7,
+   "away": 2.0,
+   "changed_at": "2026-12-30T00:00:35.923988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 3.82,
+   "draw": 3.56,
+   "away": 1.88,
+   "changed_at": "2026-12-30T00:00:35.923988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源U",
+   "home": 3.81,
+   "draw": 3.56,
+   "away": 1.9,
+   "changed_at": "2026-12-30T00:00:35.923988",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源AF",
+   "home": 1.61,
+   "draw": 4.33,
+   "away": 4.6,
+   "changed_at": "2026-12-30T00:00:35.829155",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源D(英国)",
+   "home": 1.62,
+   "draw": 4.33,
+   "away": 4.4,
+   "changed_at": "2026-12-30T00:00:35.829155",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源J",
+   "home": 1.63,
+   "draw": 4.65,
+   "away": 4.71,
+   "changed_at": "2026-12-30T00:00:35.829155",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源AI",
+   "home": 1.6,
+   "draw": 4.5,
+   "away": 4.5,
+   "changed_at": "2026-12-30T00:00:35.829155",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "流动性(英国)",
+   "home": 1.68,
+   "draw": 4.6,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:00:35.829155",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.6,
+   "draw": 4.3,
+   "away": 4.6,
+   "changed_at": "2026-12-30T00:00:35.829155",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源C(英国)",
+   "home": 1.61,
+   "draw": 4.33,
+   "away": 4.6,
+   "changed_at": "2026-12-30T00:00:35.829155",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源U",
+   "home": 1.62,
+   "draw": 4.3,
+   "away": 4.54,
+   "changed_at": "2026-12-30T00:00:35.829155",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148226,
+   "match": "西布罗姆维奇 vs 斯托克城",
+   "company": "数据源AI",
+   "home": 1.83,
+   "draw": 3.4,
+   "away": 4.5,
+   "changed_at": "2026-12-30T00:00:34.870702",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148226,
+   "match": "西布罗姆维奇 vs 斯托克城",
+   "company": "流动性(英国)",
+   "home": 1.68,
+   "draw": 3.0,
+   "away": 3.55,
+   "changed_at": "2026-12-30T00:00:34.870702",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148225,
+   "match": "沃特福德 vs 女王公园巡游者",
+   "company": "流动性(英国)",
+   "home": 1.04,
+   "draw": 2.44,
+   "away": 1.88,
+   "changed_at": "2026-12-30T00:00:34.852505",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148221,
+   "match": "米德尔斯堡 vs 普雷斯顿",
+   "company": "流动性(英国)",
+   "home": 1.17,
+   "draw": 1.04,
+   "away": 1.12,
+   "changed_at": "2026-12-30T00:00:34.836991",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148222,
+   "match": "诺维奇 vs 林肯城",
+   "company": "流动性(英国)",
+   "home": 1.36,
+   "draw": 1.11,
+   "away": 1.19,
+   "changed_at": "2026-12-30T00:00:34.825975",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148224,
+   "match": "斯旺西 vs 查尔顿",
+   "company": "流动性(英国)",
+   "home": 1.14,
+   "draw": 2.44,
+   "away": 1.12,
+   "changed_at": "2026-12-30T00:00:34.799177",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148223,
+   "match": "南安普顿 vs 卡迪夫城",
+   "company": "数据源AI",
+   "home": 1.8,
+   "draw": 4.0,
+   "away": 3.6,
+   "changed_at": "2026-12-30T00:00:34.769488",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148219,
+   "match": "布里斯托尔城 vs 西汉姆联",
+   "company": "流动性(英国)",
+   "home": 1.12,
+   "draw": 1.13,
+   "away": 1.44,
+   "changed_at": "2026-12-30T00:00:34.723392",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148227,
+   "match": "雷克瑟姆 vs 博尔顿",
+   "company": "流动性(英国)",
+   "home": 1.27,
+   "draw": 2.46,
+   "away": 1.8,
+   "changed_at": "2026-12-30T00:00:34.688165",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148220,
+   "match": "德比郡 vs 布莱克本",
+   "company": "流动性(英国)",
+   "home": 1.88,
+   "draw": 2.32,
+   "away": 1.04,
+   "changed_at": "2026-12-30T00:00:34.653292",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148218,
+   "match": "伯明翰 vs 朴茨茅斯",
+   "company": "流动性(英国)",
+   "home": 1.69,
+   "draw": 2.36,
+   "away": 1.04,
+   "changed_at": "2026-12-30T00:00:34.621852",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148189,
+   "match": "米尔沃尔 vs 狼队",
+   "company": "流动性(英国)",
+   "home": 1.46,
+   "draw": 1.5,
+   "away": 1.67,
+   "changed_at": "2026-12-30T00:00:34.563320",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147954,
+   "match": "南安普顿 vs 西汉姆联",
+   "company": "数据源J",
+   "home": 2.55,
+   "draw": 3.72,
+   "away": 2.71,
+   "changed_at": "2026-12-30T00:00:34.501182",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147954,
+   "match": "南安普顿 vs 西汉姆联",
+   "company": "流动性(英国)",
+   "home": 2.68,
+   "draw": 3.7,
+   "away": 2.74,
+   "changed_at": "2026-12-30T00:00:34.501182",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147954,
+   "match": "南安普顿 vs 西汉姆联",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.48,
+   "draw": 3.6,
+   "away": 2.54,
+   "changed_at": "2026-12-30T00:00:34.501182",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147954,
+   "match": "南安普顿 vs 西汉姆联",
+   "company": "数据源U",
+   "home": 2.48,
+   "draw": 3.6,
+   "away": 2.54,
+   "changed_at": "2026-12-30T00:00:34.501182",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147951,
+   "match": "伯明翰 vs 卡迪夫城",
+   "company": "数据源C(英国)",
+   "home": 1.95,
+   "draw": 4.0,
+   "away": 3.3,
+   "changed_at": "2026-12-30T00:00:34.424752",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147951,
+   "match": "伯明翰 vs 卡迪夫城",
+   "company": "数据源AF",
+   "home": 1.95,
+   "draw": 4.0,
+   "away": 3.3,
+   "changed_at": "2026-12-30T00:00:34.424752",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147951,
+   "match": "伯明翰 vs 卡迪夫城",
+   "company": "数据源D(英国)",
+   "home": 1.95,
+   "draw": 3.9,
+   "away": 3.3,
+   "changed_at": "2026-12-30T00:00:34.424752",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147951,
+   "match": "伯明翰 vs 卡迪夫城",
+   "company": "数据源J",
+   "home": 1.99,
+   "draw": 4.19,
+   "away": 3.43,
+   "changed_at": "2026-12-30T00:00:34.424752",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147951,
+   "match": "伯明翰 vs 卡迪夫城",
+   "company": "数据源AI",
+   "home": 1.95,
+   "draw": 4.0,
+   "away": 3.4,
+   "changed_at": "2026-12-30T00:00:34.424752",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147951,
+   "match": "伯明翰 vs 卡迪夫城",
+   "company": "流动性(英国)",
+   "home": 2.02,
+   "draw": 4.2,
+   "away": 3.6,
+   "changed_at": "2026-12-30T00:00:34.424752",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147951,
+   "match": "伯明翰 vs 卡迪夫城",
+   "company": "数据源N(直布罗陀)",
+   "home": 1.91,
+   "draw": 4.0,
+   "away": 3.3,
+   "changed_at": "2026-12-30T00:00:34.424752",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147951,
+   "match": "伯明翰 vs 卡迪夫城",
+   "company": "数据源AZ",
+   "home": 1.95,
+   "draw": 3.8,
+   "away": 3.4,
+   "changed_at": "2026-12-30T00:00:34.424752",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源AF",
+   "home": 4.8,
+   "draw": 4.0,
+   "away": 1.67,
+   "changed_at": "2026-12-30T00:00:34.367407",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源J",
+   "home": 5.03,
+   "draw": 4.14,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:00:34.367407",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源AI",
+   "home": 5.0,
+   "draw": 4.0,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:00:34.367407",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "流动性(英国)",
+   "home": 5.4,
+   "draw": 4.2,
+   "away": 1.71,
+   "changed_at": "2026-12-30T00:00:34.367407",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源AZ",
+   "home": 5.0,
+   "draw": 3.8,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:00:34.367407",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147920,
+   "match": "斯旺西 vs 女王公园巡游者",
+   "company": "数据源D(英国)",
+   "home": 2.0,
+   "draw": 3.5,
+   "away": 3.4,
+   "changed_at": "2026-12-30T00:00:34.324349",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147920,
+   "match": "斯旺西 vs 女王公园巡游者",
+   "company": "数据源J",
+   "home": 2.03,
+   "draw": 3.8,
+   "away": 3.64,
+   "changed_at": "2026-12-30T00:00:34.324349",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147920,
+   "match": "斯旺西 vs 女王公园巡游者",
+   "company": "数据源N(直布罗陀)",
+   "home": 1.95,
+   "draw": 3.75,
+   "away": 3.4,
+   "changed_at": "2026-12-30T00:00:34.324349",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147920,
+   "match": "斯旺西 vs 女王公园巡游者",
+   "company": "流动性(英国)",
+   "home": 2.1,
+   "draw": 3.85,
+   "away": 3.75,
+   "changed_at": "2026-12-30T00:00:34.324349",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147922,
+   "match": "西布罗姆维奇 vs 普雷斯顿",
+   "company": "数据源J",
+   "home": 1.42,
+   "draw": 4.96,
+   "away": 7.81,
+   "changed_at": "2026-12-30T00:00:34.296820",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147922,
+   "match": "西布罗姆维奇 vs 普雷斯顿",
+   "company": "流动性(英国)",
+   "home": 1.44,
+   "draw": 5.0,
+   "away": 9.0,
+   "changed_at": "2026-12-30T00:00:34.296820",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147922,
+   "match": "西布罗姆维奇 vs 普雷斯顿",
+   "company": "数据源AZ",
+   "home": 1.36,
+   "draw": 4.5,
+   "away": 8.0,
+   "changed_at": "2026-12-30T00:00:34.296820",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源D(英国)",
+   "home": 1.85,
+   "draw": 3.3,
+   "away": 4.33,
+   "changed_at": "2026-12-30T00:00:34.269525",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源J",
+   "home": 1.85,
+   "draw": 3.61,
+   "away": 4.65,
+   "changed_at": "2026-12-30T00:00:34.269525",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "流动性(英国)",
+   "home": 1.92,
+   "draw": 3.6,
+   "away": 4.8,
+   "changed_at": "2026-12-30T00:00:34.269525",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.83,
+   "draw": 3.44,
+   "away": 4.2,
+   "changed_at": "2026-12-30T00:00:34.269525",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源U",
+   "home": 1.85,
+   "draw": 3.44,
+   "away": 4.18,
+   "changed_at": "2026-12-30T00:00:34.269525",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源C(英国)",
+   "home": 3.3,
+   "draw": 3.25,
+   "away": 2.2,
+   "changed_at": "2026-12-30T00:00:34.126587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源D(英国)",
+   "home": 3.3,
+   "draw": 3.1,
+   "away": 2.15,
+   "changed_at": "2026-12-30T00:00:34.126587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源J",
+   "home": 3.53,
+   "draw": 3.31,
+   "away": 2.25,
+   "changed_at": "2026-12-30T00:00:34.126587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源AI",
+   "home": 3.4,
+   "draw": 3.3,
+   "away": 2.15,
+   "changed_at": "2026-12-30T00:00:34.126587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "流动性(英国)",
+   "home": 3.6,
+   "draw": 3.45,
+   "away": 2.28,
+   "changed_at": "2026-12-30T00:00:34.126587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源N(直布罗陀)",
+   "home": 3.3,
+   "draw": 3.25,
+   "away": 2.15,
+   "changed_at": "2026-12-30T00:00:34.126587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 3.32,
+   "draw": 3.26,
+   "away": 2.14,
+   "changed_at": "2026-12-30T00:00:34.126587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源U",
+   "home": 3.33,
+   "draw": 3.26,
+   "away": 2.16,
+   "changed_at": "2026-12-30T00:00:34.126587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源D(英国)",
+   "home": 1.53,
+   "draw": 4.2,
+   "away": 5.5,
+   "changed_at": "2026-12-30T00:00:34.013356",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源J",
+   "home": 1.55,
+   "draw": 4.52,
+   "away": 5.89,
+   "changed_at": "2026-12-30T00:00:34.013356",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "流动性(英国)",
+   "home": 1.58,
+   "draw": 4.6,
+   "away": 6.4,
+   "changed_at": "2026-12-30T00:00:34.013356",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源AZ",
+   "home": 1.5,
+   "draw": 4.33,
+   "away": 6.0,
+   "changed_at": "2026-12-30T00:00:34.013356",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源C(英国)",
+   "home": 2.37,
+   "draw": 3.3,
+   "away": 3.0,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源D(英国)",
+   "home": 2.38,
+   "draw": 3.2,
+   "away": 2.9,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源J",
+   "home": 2.44,
+   "draw": 3.32,
+   "away": 3.13,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源AI",
+   "home": 2.3,
+   "draw": 3.3,
+   "away": 3.0,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "流动性(英国)",
+   "home": 2.48,
+   "draw": 3.4,
+   "away": 3.2,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.38,
+   "draw": 3.25,
+   "away": 2.9,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 2.31,
+   "draw": 3.24,
+   "away": 3.0,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源AF",
+   "home": 2.37,
+   "draw": 3.3,
+   "away": 3.0,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源U",
+   "home": 2.33,
+   "draw": 3.24,
+   "away": 3.01,
+   "changed_at": "2026-12-30T00:00:33.963062",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147914,
+   "match": "布里斯托尔城 vs 斯托克城",
+   "company": "数据源D(英国)",
+   "home": 3.0,
+   "draw": 3.1,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:00:33.947900",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147914,
+   "match": "布里斯托尔城 vs 斯托克城",
+   "company": "数据源J",
+   "home": 3.13,
+   "draw": 3.34,
+   "away": 2.43,
+   "changed_at": "2026-12-30T00:00:33.947900",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147914,
+   "match": "布里斯托尔城 vs 斯托克城",
+   "company": "流动性(英国)",
+   "home": 3.25,
+   "draw": 3.4,
+   "away": 2.48,
+   "changed_at": "2026-12-30T00:00:33.947900",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147914,
+   "match": "布里斯托尔城 vs 斯托克城",
+   "company": "数据源N(直布罗陀)",
+   "home": 3.0,
+   "draw": 3.25,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:00:33.947900",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147917,
+   "match": "米德尔斯堡 vs 博尔顿",
+   "company": "数据源J",
+   "home": 1.43,
+   "draw": 5.34,
+   "away": 6.63,
+   "changed_at": "2026-12-30T00:00:33.916338",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147917,
+   "match": "米德尔斯堡 vs 博尔顿",
+   "company": "流动性(英国)",
+   "home": 1.46,
+   "draw": 5.4,
+   "away": 7.2,
+   "changed_at": "2026-12-30T00:00:33.916338",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源D(英国)",
+   "home": 1.85,
+   "draw": 3.2,
+   "away": 4.4,
+   "changed_at": "2026-12-30T00:00:33.843390",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源J",
+   "home": 1.88,
+   "draw": 3.48,
+   "away": 4.72,
+   "changed_at": "2026-12-30T00:00:33.843390",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "流动性(英国)",
+   "home": 1.87,
+   "draw": 3.55,
+   "away": 5.3,
+   "changed_at": "2026-12-30T00:00:33.843390",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源N(直布罗陀)",
+   "home": 1.83,
+   "draw": 3.4,
+   "away": 4.33,
+   "changed_at": "2026-12-30T00:00:33.843390",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源AZ",
+   "home": 1.8,
+   "draw": 3.3,
+   "away": 4.75,
+   "changed_at": "2026-12-30T00:00:33.843390",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 1.81,
+   "draw": 3.36,
+   "away": 4.45,
+   "changed_at": "2026-12-30T00:00:33.843390",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源U",
+   "home": 1.83,
+   "draw": 3.36,
+   "away": 4.43,
+   "changed_at": "2026-12-30T00:00:33.843390",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148833,
+   "match": "曼彻斯特城 vs 托特纳姆热刺",
+   "company": "数据源J",
+   "home": 1.62,
+   "draw": 4.49,
+   "away": 4.67,
+   "changed_at": "2026-12-30T00:00:32.526342",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148448,
+   "match": "桑德兰 vs 赫尔城",
+   "company": "流动性(英国)",
+   "home": 2.14,
+   "draw": 3.45,
+   "away": 3.95,
+   "changed_at": "2026-12-30T00:00:32.460848",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148447,
+   "match": "诺丁汉森林 vs 富勒姆",
+   "company": "流动性(英国)",
+   "home": 1.97,
+   "draw": 3.6,
+   "away": 4.3,
+   "changed_at": "2026-12-30T00:00:32.439101",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148444,
+   "match": "阿森纳 vs 伊普斯维奇",
+   "company": "流动性(英国)",
+   "home": 1.21,
+   "draw": 8.2,
+   "away": 16.5,
+   "changed_at": "2026-12-30T00:00:32.339332",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源D(英国)",
+   "home": 4.75,
+   "draw": 4.0,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:00:32.269676",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "流动性(英国)",
+   "home": 5.4,
+   "draw": 4.5,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:00:32.269676",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源AI",
+   "home": 4.6,
+   "draw": 4.2,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:00:32.269676",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源AZ",
+   "home": 4.75,
+   "draw": 4.2,
+   "away": 1.62,
+   "changed_at": "2026-12-30T00:00:32.269676",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源U",
+   "home": 5.13,
+   "draw": 4.42,
+   "away": 1.68,
+   "changed_at": "2026-12-30T00:00:32.269676",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源O(荷属安的列斯群岛)",
+   "home": 5.0,
+   "draw": 4.3,
+   "away": 1.64,
+   "changed_at": "2026-12-30T00:00:32.269676",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148046,
+   "match": "伊普斯维奇 vs 切尔西",
+   "company": "数据源J",
+   "home": 4.87,
+   "draw": 4.39,
+   "away": 1.67,
+   "changed_at": "2026-12-30T00:00:32.269676",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148045,
+   "match": "阿斯顿维拉 vs 利物浦",
+   "company": "流动性(英国)",
+   "home": 2.68,
+   "draw": 3.95,
+   "away": 2.66,
+   "changed_at": "2026-12-30T00:00:32.227641",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148045,
+   "match": "阿斯顿维拉 vs 利物浦",
+   "company": "数据源N(直布罗陀)",
+   "home": 2.5,
+   "draw": 3.8,
+   "away": 2.5,
+   "changed_at": "2026-12-30T00:00:32.227641",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148032,
+   "match": "纽卡斯尔联 vs 诺丁汉森林",
+   "company": "数据源J",
+   "home": 2.17,
+   "draw": 3.59,
+   "away": 3.42,
+   "changed_at": "2026-12-30T00:00:32.171117",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148031,
+   "match": "曼彻斯特联 vs 桑德兰",
+   "company": "流动性(英国)",
+   "home": 1.63,
+   "draw": 4.6,
+   "away": 5.8,
+   "changed_at": "2026-12-30T00:00:32.162546",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148031,
+   "match": "曼彻斯特联 vs 桑德兰",
+   "company": "数据源AZ",
+   "home": 1.57,
+   "draw": 4.33,
+   "away": 5.0,
+   "changed_at": "2026-12-30T00:00:32.162546",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "流动性(英国)",
+   "home": 4.6,
+   "draw": 4.3,
+   "away": 1.81,
+   "changed_at": "2026-12-30T00:00:32.143193",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "数据源AI",
+   "home": 4.0,
+   "draw": 4.0,
+   "away": 1.75,
+   "changed_at": "2026-12-30T00:00:32.143193",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "数据源AZ",
+   "home": 4.2,
+   "draw": 4.0,
+   "away": 1.75,
+   "changed_at": "2026-12-30T00:00:32.143193",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148028,
+   "match": "考文垂 vs 布伦特福德",
+   "company": "数据源J",
+   "home": 4.25,
+   "draw": 4.2,
+   "away": 1.79,
+   "changed_at": "2026-12-30T00:00:32.143193",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148029,
+   "match": "水晶宫 vs 伯恩茅斯",
+   "company": "流动性(英国)",
+   "home": 3.85,
+   "draw": 3.85,
+   "away": 2.06,
+   "changed_at": "2026-12-30T00:00:32.090099",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148029,
+   "match": "水晶宫 vs 伯恩茅斯",
+   "company": "数据源J",
+   "home": 3.72,
+   "draw": 3.83,
+   "away": 1.99,
+   "changed_at": "2026-12-30T00:00:32.090099",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源AF",
+   "home": 5.0,
+   "draw": 4.2,
+   "away": 1.57,
+   "changed_at": "2026-12-30T00:00:32.008728",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源C(英国)",
+   "home": 5.0,
+   "draw": 4.2,
+   "away": 1.57,
+   "changed_at": "2026-12-30T00:00:32.008728",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "流动性(英国)",
+   "home": 5.7,
+   "draw": 4.5,
+   "away": 1.65,
+   "changed_at": "2026-12-30T00:00:32.008728",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源AI",
+   "home": 5.0,
+   "draw": 4.33,
+   "away": 1.57,
+   "changed_at": "2026-12-30T00:00:32.008728",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源AZ",
+   "home": 5.0,
+   "draw": 4.2,
+   "away": 1.57,
+   "changed_at": "2026-12-30T00:00:32.008728",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源N(直布罗陀)",
+   "home": 5.0,
+   "draw": 4.2,
+   "away": 1.6,
+   "changed_at": "2026-12-30T00:00:32.008728",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源J",
+   "home": 5.33,
+   "draw": 4.24,
+   "away": 1.65,
+   "changed_at": "2026-12-30T00:00:32.008728",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "流动性(英国)",
+   "home": 5.1,
+   "draw": 3.65,
+   "away": 1.86,
+   "changed_at": "2026-12-30T00:00:31.924967",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源AZ",
+   "home": 4.75,
+   "draw": 3.4,
+   "away": 1.75,
+   "changed_at": "2026-12-30T00:00:31.924967",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源D(英国)",
+   "home": 4.4,
+   "draw": 3.4,
+   "away": 1.83,
+   "changed_at": "2026-12-30T00:00:31.924967",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源U",
+   "home": 4.88,
+   "draw": 3.71,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:00:31.924967",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源N(直布罗陀)",
+   "home": 4.75,
+   "draw": 3.5,
+   "away": 1.77,
+   "changed_at": "2026-12-30T00:00:31.924967",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源J",
+   "home": 4.87,
+   "draw": 3.55,
+   "away": 1.85,
+   "changed_at": "2026-12-30T00:00:31.924967",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "流动性(英国)",
+   "home": 3.3,
+   "draw": 3.55,
+   "away": 2.4,
+   "changed_at": "2026-12-30T00:00:31.748046",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源D(英国)",
+   "home": 2.9,
+   "draw": 3.4,
+   "away": 2.3,
+   "changed_at": "2026-12-30T00:00:31.748046",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源N(直布罗陀)",
+   "home": 3.0,
+   "draw": 3.4,
+   "away": 2.25,
+   "changed_at": "2026-12-30T00:00:31.748046",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源J",
+   "home": 3.23,
+   "draw": 3.44,
+   "away": 2.35,
+   "changed_at": "2026-12-30T00:00:31.748046",
+   "is_closed": false
+  },
+  {
+   "match_id": 26148946,
+   "match": "巴赫拉 vs 穆桑纳",
+   "company": "数据源I(英国)",
+   "home": 2.0,
+   "draw": 2.93,
+   "away": 3.25,
+   "changed_at": "2026-12-29T23:55:52.681432",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147887,
+   "match": "瓦迪格拉 vs 佩特雷姆",
+   "company": "数据源I(英国)",
+   "home": 1.55,
+   "draw": 3.28,
+   "away": 5.03,
+   "changed_at": "2026-12-29T23:55:48.011976",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147906,
+   "match": "MC阿尔及尔 vs 圣罗拉",
+   "company": "数据源I(英国)",
+   "home": 1.45,
+   "draw": 3.37,
+   "away": 6.18,
+   "changed_at": "2026-12-29T23:55:48.005243",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147949,
+   "match": "南希尔兹 vs 达宁顿",
+   "company": "数据源I(英国)",
+   "home": 1.32,
+   "draw": 4.75,
+   "away": 5.8,
+   "changed_at": "2026-12-29T23:55:46.894655",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147948,
+   "match": "威尔德斯通 vs 伊斯特雷格",
+   "company": "数据源I(英国)",
+   "home": 1.73,
+   "draw": 3.39,
+   "away": 3.65,
+   "changed_at": "2026-12-29T23:55:46.890587",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源I(英国)",
+   "home": 1.45,
+   "draw": 3.94,
+   "away": 4.84,
+   "changed_at": "2026-12-29T23:55:45.745194",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147945,
+   "match": "韦康比流浪者 vs 斯蒂夫尼奇",
+   "company": "数据源I(英国)",
+   "home": 1.82,
+   "draw": 3.13,
+   "away": 3.57,
+   "changed_at": "2026-12-29T23:55:45.741528",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147944,
+   "match": "维冈竞技 vs 诺茨郡",
+   "company": "数据源I(英国)",
+   "home": 2.7,
+   "draw": 3.01,
+   "away": 2.24,
+   "changed_at": "2026-12-29T23:55:45.737320",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147941,
+   "match": "普利茅斯 vs 米尔顿凯恩斯",
+   "company": "数据源I(英国)",
+   "home": 2.3,
+   "draw": 3.18,
+   "away": 2.49,
+   "changed_at": "2026-12-29T23:55:45.730819",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147937,
+   "match": "布莱克浦 vs 布拉德福德",
+   "company": "数据源I(英国)",
+   "home": 3.36,
+   "draw": 3.07,
+   "away": 1.9,
+   "changed_at": "2026-12-29T23:55:44.395036",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147936,
+   "match": "巴恩斯利 vs 伯顿",
+   "company": "数据源I(英国)",
+   "home": 1.58,
+   "draw": 3.69,
+   "away": 4.06,
+   "changed_at": "2026-12-29T23:55:44.392144",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147935,
+   "match": "AFC温布尔登 vs 卢顿",
+   "company": "数据源I(英国)",
+   "home": 5.51,
+   "draw": 4.17,
+   "away": 1.38,
+   "changed_at": "2026-12-29T23:55:44.388433",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147934,
+   "match": "约克城 vs 弗利特伍德",
+   "company": "数据源I(英国)",
+   "home": 2.05,
+   "draw": 3.2,
+   "away": 2.86,
+   "changed_at": "2026-12-29T23:55:44.385353",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147933,
+   "match": "沃尔索尔 vs 切斯特菲尔德",
+   "company": "数据源I(英国)",
+   "home": 2.36,
+   "draw": 3.29,
+   "away": 2.36,
+   "changed_at": "2026-12-29T23:55:44.381883",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源I(英国)",
+   "home": 3.16,
+   "draw": 3.26,
+   "away": 1.9,
+   "changed_at": "2026-12-29T23:55:44.377695",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源I(英国)",
+   "home": 1.78,
+   "draw": 3.1,
+   "away": 3.8,
+   "changed_at": "2026-12-29T23:55:44.374173",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147929,
+   "match": "北安普顿 vs 切尔滕汉姆",
+   "company": "数据源I(英国)",
+   "home": 2.0,
+   "draw": 2.98,
+   "away": 3.19,
+   "changed_at": "2026-12-29T23:55:44.370722",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147928,
+   "match": "纽波特郡 vs 什鲁斯伯里",
+   "company": "数据源I(英国)",
+   "home": 1.93,
+   "draw": 3.01,
+   "away": 3.35,
+   "changed_at": "2026-12-29T23:55:43.257003",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147926,
+   "match": "吉林汉姆 vs 巴尼特",
+   "company": "数据源I(英国)",
+   "home": 3.16,
+   "draw": 3.1,
+   "away": 1.96,
+   "changed_at": "2026-12-29T23:55:43.251838",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147925,
+   "match": "克鲁 vs 特兰米尔流浪",
+   "company": "数据源I(英国)",
+   "home": 2.56,
+   "draw": 3.18,
+   "away": 2.25,
+   "changed_at": "2026-12-29T23:55:43.248624",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147900,
+   "match": "雷克瑟姆 vs 布莱克本",
+   "company": "数据源I(英国)",
+   "home": 1.82,
+   "draw": 3.25,
+   "away": 3.98,
+   "changed_at": "2026-12-29T23:55:43.241957",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147921,
+   "match": "沃特福德 vs 狼队",
+   "company": "数据源I(英国)",
+   "home": 4.4,
+   "draw": 3.71,
+   "away": 1.64,
+   "changed_at": "2026-12-29T23:55:43.235917",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147954,
+   "match": "南安普顿 vs 西汉姆联",
+   "company": "数据源I(英国)",
+   "home": 2.47,
+   "draw": 3.34,
+   "away": 2.46,
+   "changed_at": "2026-12-29T23:55:42.100986",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源I(英国)",
+   "home": 1.52,
+   "draw": 3.96,
+   "away": 5.13,
+   "changed_at": "2026-12-29T23:55:42.097983",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147918,
+   "match": "米尔沃尔 vs 朴茨茅斯",
+   "company": "数据源I(英国)",
+   "home": 1.84,
+   "draw": 3.24,
+   "away": 3.96,
+   "changed_at": "2026-12-29T23:55:42.094687",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147917,
+   "match": "米德尔斯堡 vs 博尔顿",
+   "company": "数据源I(英国)",
+   "home": 1.34,
+   "draw": 4.73,
+   "away": 6.57,
+   "changed_at": "2026-12-29T23:55:42.091187",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147916,
+   "match": "德比郡 vs 谢菲尔德联",
+   "company": "数据源I(英国)",
+   "home": 2.97,
+   "draw": 3.12,
+   "away": 2.21,
+   "changed_at": "2026-12-29T23:55:42.086917",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147915,
+   "match": "伯恩利 vs 林肯城",
+   "company": "数据源I(英国)",
+   "home": 2.2,
+   "draw": 3.15,
+   "away": 2.97,
+   "changed_at": "2026-12-29T23:55:42.077902",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147908,
+   "match": "托特纳姆热刺 vs 布莱顿",
+   "company": "数据源I(英国)",
+   "home": 2.99,
+   "draw": 3.42,
+   "away": 2.21,
+   "changed_at": "2026-12-29T23:55:40.962375",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147907,
+   "match": "赫尔城 vs 利兹联",
+   "company": "数据源I(英国)",
+   "home": 4.27,
+   "draw": 3.4,
+   "away": 1.82,
+   "changed_at": "2026-12-29T23:55:40.958049",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源I(英国)",
+   "home": 4.94,
+   "draw": 4.11,
+   "away": 1.58,
+   "changed_at": "2026-12-29T23:55:40.942086",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147954,
+   "match": "南安普顿 vs 西汉姆联",
+   "company": "数据源I(英国)",
+   "home": 2.53,
+   "draw": 3.42,
+   "away": 2.53,
+   "changed_at": "2026-12-29T23:40:37.953716",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147954,
+   "match": "南安普顿 vs 西汉姆联",
+   "company": "数据源K(菲律宾)",
+   "home": 2.53,
+   "draw": 3.42,
+   "away": 2.53,
+   "changed_at": "2026-12-29T23:40:37.950266",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源I(英国)",
+   "home": 4.94,
+   "draw": 4.13,
+   "away": 1.65,
+   "changed_at": "2026-12-29T23:40:37.941556",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147953,
+   "match": "埃弗顿 vs 曼彻斯特城",
+   "company": "数据源K(菲律宾)",
+   "home": 4.94,
+   "draw": 4.13,
+   "away": 1.65,
+   "changed_at": "2026-12-29T23:40:37.938828",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147952,
+   "match": "雷丁 vs 彼得堡联",
+   "company": "数据源I(英国)",
+   "home": 1.43,
+   "draw": 4.16,
+   "away": 5.5,
+   "changed_at": "2026-12-29T23:40:37.927378",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147949,
+   "match": "南希尔兹 vs 达宁顿",
+   "company": "数据源I(英国)",
+   "home": 1.33,
+   "draw": 4.91,
+   "away": 6.0,
+   "changed_at": "2026-12-29T23:40:37.917193",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147948,
+   "match": "威尔德斯通 vs 伊斯特雷格",
+   "company": "数据源I(英国)",
+   "home": 1.76,
+   "draw": 3.49,
+   "away": 3.76,
+   "changed_at": "2026-12-29T23:40:37.898572",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147931,
+   "match": "罗奇代尔 vs 索尔福德市",
+   "company": "数据源I(英国)",
+   "home": 3.25,
+   "draw": 3.36,
+   "away": 1.94,
+   "changed_at": "2026-12-29T23:40:37.881025",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147929,
+   "match": "北安普顿 vs 切尔滕汉姆",
+   "company": "数据源I(英国)",
+   "home": 2.04,
+   "draw": 3.06,
+   "away": 3.28,
+   "changed_at": "2026-12-29T23:40:37.870678",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147934,
+   "match": "约克城 vs 弗利特伍德",
+   "company": "数据源I(英国)",
+   "home": 2.09,
+   "draw": 3.29,
+   "away": 2.94,
+   "changed_at": "2026-12-29T23:40:37.854879",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147928,
+   "match": "纽波特郡 vs 什鲁斯伯里",
+   "company": "数据源I(英国)",
+   "home": 1.97,
+   "draw": 3.09,
+   "away": 3.45,
+   "changed_at": "2026-12-29T23:40:37.845318",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147928,
+   "match": "纽波特郡 vs 什鲁斯伯里",
+   "company": "数据源F",
+   "home": 1.88,
+   "draw": 3.25,
+   "away": 3.47,
+   "changed_at": "2026-12-29T23:40:37.844174",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147933,
+   "match": "沃尔索尔 vs 切斯特菲尔德",
+   "company": "数据源I(英国)",
+   "home": 2.42,
+   "draw": 3.39,
+   "away": 2.42,
+   "changed_at": "2026-12-29T23:40:37.831371",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147926,
+   "match": "吉林汉姆 vs 巴尼特",
+   "company": "数据源I(英国)",
+   "home": 3.25,
+   "draw": 3.19,
+   "away": 2.0,
+   "changed_at": "2026-12-29T23:40:37.819842",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源I(英国)",
+   "home": 1.83,
+   "draw": 3.16,
+   "away": 3.87,
+   "changed_at": "2026-12-29T23:40:37.137324",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147930,
+   "match": "维尔港 vs 布里斯托流浪",
+   "company": "数据源F",
+   "home": 1.8,
+   "draw": 3.3,
+   "away": 3.78,
+   "changed_at": "2026-12-29T23:40:37.135861",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147925,
+   "match": "克鲁 vs 特兰米尔流浪",
+   "company": "数据源I(英国)",
+   "home": 2.63,
+   "draw": 3.27,
+   "away": 2.3,
+   "changed_at": "2026-12-29T23:40:37.124432",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源I(英国)",
+   "home": 1.54,
+   "draw": 4.07,
+   "away": 5.3,
+   "changed_at": "2026-12-29T23:40:37.117986",
+   "is_closed": false
+  },
+  {
+   "match_id": 26147919,
+   "match": "诺维奇 vs 查尔顿",
+   "company": "数据源B",
+   "home": 1.52,
+   "draw": 4.25,
+   "away": 5.3,
+   "changed_at": "2026-12-29T23:40:37.115474",
+   "is_closed": false
+  }
+ ]
+}

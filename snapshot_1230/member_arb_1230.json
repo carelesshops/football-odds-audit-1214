@@ -1,0 +1,731 @@
+{
+ "role": "model-arbiter",
+ "member": "甄选明",
+ "generated_at": "2026-12-30T01:08:00",
+ "batch": {
+  "date": "2026-12-30",
+  "weekday": "周三",
+  "total_matches": 8,
+  "league_mix": {
+   "英格兰超级联赛": 7,
+   "澳大利亚足球超级联赛": 1
+  },
+  "match_ids": [
+   "周三001",
+   "周三002",
+   "周三003",
+   "周三004",
+   "周三005",
+   "周三006",
+   "周三007",
+   "周三008"
+  ]
+ },
+ "kpi": {
+  "global_primary": 54.0,
+  "global_primary_n": 7345,
+  "blind": 43.1,
+  "epl_kpi": 62.2,
+  "epl_kpi_n": 135,
+  "epl_kpi_wilson": 53.8,
+  "epl_kpi_caliber": "KPI 365 天窗口内『主推』命中率口径；样本量 135，与 capability 中英超条目（n=906，全量预测条目口径）不同源，不可混用",
+  "hit_rate_all": 65.8,
+  "hit_rate_all_n": 9593,
+  "total_models": 14252,
+  "active_models": 2442,
+  "league_count": 103,
+  "window_days": 365,
+  "blind_wilson_95": [
+   42.0,
+   44.2
+  ],
+  "source": "snapshot_1230/platform_kpi.json 与 platform_capability.json.kpi（两处 raw 完全一致），并已与实时 /api/stats/center/public-kpi 逐字段复核相同"
+ },
+ "league_backing": {
+  "英格兰超级联赛": {
+   "layer": "strong",
+   "layer_cn": "优势层",
+   "n": 906,
+   "hit": 54.3,
+   "wilson": 51.0,
+   "wilson_95": [
+    51.0,
+    57.5
+   ],
+   "edge": 11.2,
+   "edge_safe": 7.9,
+   "gap_self": 0.3,
+   "recoverable": 0.0,
+   "backing": "有",
+   "backing_note": "有联赛级优势层背书：n=906 ≥ min_n=30，Wilson 95% 下界 51.0% > 盲选主胜基准 43.1%，下界超额 +7.9pp。此为联赛层级历史能力，不代表本批任何单场的确定性判断依据",
+   "caveat": "gap_self 仅 +0.3pp（相对自身全局主推 54.0%），即英超超额几乎全部来自『高于盲选基准』而非『高于自身平均』；优势幅度薄"
+  },
+  "澳大利亚足球超级联赛": {
+   "layer": "none",
+   "layer_cn": "无平台联赛画像条目（未覆盖）",
+   "n": 0,
+   "hit": null,
+   "wilson": null,
+   "wilson_95": null,
+   "edge": null,
+   "edge_safe": null,
+   "gap_self": null,
+   "recoverable": null,
+   "backing": "无",
+   "backing_note": "无任何联赛级优势层/观察层/短板层背书。平台能力画像的联赛全集为 /api/leagues 的 49 个联赛（合计 8650 条预测），经实时接口逐条核对，其中不存在『澳大利亚足球超级联赛』或任何澳超别名；capability 的 strong(27)/strong_all/obs(16)/weak(7) 三层全集中均无澳超条目",
+   "auxiliary_disclosure": {
+    "note": "仅作联赛层结构披露，n<30 仅供参考，不得据以推导单场冷门或任何单场结论",
+    "source": "snapshot_1230/platform_predictions.json（近窗口预测池，399 条，2026-10-08~2026-12-29）",
+    "n": 13,
+    "correct": 3,
+    "hit": 23.1,
+    "wilson": 8.2,
+    "wilson_95": [
+     8.2,
+     50.3
+    ],
+    "tier": "观察级（n=13 < 30，仅供参考）",
+    "edge_vs_blind": -20.0,
+    "attachment_models": [
+     {
+      "name": "澳大利亚超专精-蒙古超·进化V2",
+      "settled": 5,
+      "correct": 2,
+      "hit": 40.0,
+      "wilson": 11.8,
+      "tier": "样本不足(n<30)，仅供参考"
+     },
+     {
+      "name": "澳大利亚超·精英-V6",
+      "settled": 1,
+      "correct": 1,
+      "hit": 100.0,
+      "wilson": 20.7,
+      "tier": "样本不足(n=1)，仅供参考"
+     }
+    ]
+   }
+  }
+ },
+ "league_backing_answers": {
+  "英超有无联赛级优势层背书": "有。英格兰超级联赛位于优势层（strong）：n=906、命中率 54.3%、Wilson 95% 下界 51.0%、点估计超额 +11.2pp、下界超额 +7.9pp（vs 盲选基准 43.1%）。判据全部基于 Wilson 下界与样本量，未使用点估计排序",
+  "澳超有无": "无。澳超不在平台 49 个联赛的能力画像全集内，三层（strong/obs/weak）均无条目，因此既无优势层背书也无短板层条目；近窗口预测池中澳超仅 13 条已结算、n<30，属观察级，仅供参考",
+  "分层铁律执行": "分层一律以 Wilson 95% 下界判定优势层、以样本量 ≥30 且点估计低于自身全局 3pp 判定短板层；n<30 一律观察级，不进入任何能力结论"
+ },
+ "leaderboard_top10": [
+  {
+   "rank": 1,
+   "name": "欧国联·裴宣-V2",
+   "league": "欧洲国家联赛",
+   "n": 33,
+   "correct": 32,
+   "hit": 96.97,
+   "wilson": 84.68,
+   "wilson_95": [
+    84.7,
+    99.5
+   ],
+   "shrink": 12.32,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "active",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 97.0,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 1
+  },
+  {
+   "rank": 2,
+   "name": "欧国联专精-斗木獬·进化V2",
+   "league": "欧洲国家联赛",
+   "n": 29,
+   "correct": 25,
+   "hit": 86.21,
+   "wilson": 69.44,
+   "wilson_95": [
+    69.4,
+    94.5
+   ],
+   "shrink": 16.76,
+   "small_sample": true,
+   "status": "active",
+   "evolution_stage": "active",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 86.2,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 2
+  },
+  {
+   "rank": 3,
+   "name": "葡超·文殊菩萨-V9",
+   "league": "葡萄牙超级联赛",
+   "n": 32,
+   "correct": 27,
+   "hit": 84.38,
+   "wilson": 68.25,
+   "wilson_95": [
+    68.2,
+    93.1
+   ],
+   "shrink": 16.15,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "evolving",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 84.4,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 3
+  },
+  {
+   "rank": 4,
+   "name": "西甲·闻仲-V2",
+   "league": "西班牙甲级联赛",
+   "n": 44,
+   "correct": 36,
+   "hit": 81.82,
+   "wilson": 68.04,
+   "wilson_95": [
+    68.0,
+    90.5
+   ],
+   "shrink": 15.66,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "active",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 83.7,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 5
+  },
+  {
+   "rank": 5,
+   "name": "曹仁·意甲",
+   "league": "意大利甲级联赛",
+   "n": 34,
+   "correct": 28,
+   "hit": 82.35,
+   "wilson": 66.49,
+   "wilson_95": [
+    66.5,
+    91.7
+   ],
+   "shrink": 15.91,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "active",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 82.4,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 6
+  },
+  {
+   "rank": 6,
+   "name": "张飞·葡超",
+   "league": "葡萄牙超级联赛",
+   "n": 32,
+   "correct": 26,
+   "hit": 81.25,
+   "wilson": 64.69,
+   "wilson_95": [
+    64.7,
+    91.1
+   ],
+   "shrink": 19.21,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "active",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 83.9,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 4
+  },
+  {
+   "rank": 7,
+   "name": "欧国联·裴宣",
+   "league": "欧洲国家联赛",
+   "n": 90,
+   "correct": 66,
+   "hit": 73.33,
+   "wilson": 63.38,
+   "wilson_95": [
+    63.4,
+    81.4
+   ],
+   "shrink": 9.92,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "active",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 73.3,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 10
+  },
+  {
+   "rank": 8,
+   "name": "挪甲·诸葛诞-V4",
+   "league": "挪威甲级联赛",
+   "n": 42,
+   "correct": 32,
+   "hit": 76.19,
+   "wilson": 61.47,
+   "wilson_95": [
+    61.5,
+    86.5
+   ],
+   "shrink": 14.73,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "active",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 76.2,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 9
+  },
+  {
+   "rank": 9,
+   "name": "关羽·荷甲",
+   "league": "荷兰甲级联赛",
+   "n": 37,
+   "correct": 28,
+   "hit": 75.68,
+   "wilson": 59.88,
+   "wilson_95": [
+    59.9,
+    86.6
+   ],
+   "shrink": 17.92,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "active",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 77.8,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 7
+  },
+  {
+   "rank": 10,
+   "name": "瑞超·李逵",
+   "league": "瑞典超级联赛",
+   "n": 30,
+   "correct": 23,
+   "hit": 76.67,
+   "wilson": 59.07,
+   "wilson_95": [
+    59.1,
+    88.2
+   ],
+   "shrink": 17.63,
+   "small_sample": false,
+   "status": "active",
+   "evolution_stage": "retired",
+   "confidence_tier": "reliable",
+   "platform_hit_rate_field": 76.7,
+   "hit_self_consistent": true,
+   "hit_note": "hit 列按 correct/settled 自洽口径重算；平台原始 hit_rate 字段与之在部分行不同源（rank4/6/9），已并列保留于 platform_hit_rate_field",
+   "point_estimate_rank": 8
+  }
+ ],
+ "leaderboard_audit": {
+  "small_sample_n_lt_30": [
+   {
+    "rank": 2,
+    "name": "欧国联专精-斗木獬·进化V2",
+    "n": 29,
+    "hit": 86.2,
+    "wilson": 69.44,
+    "judgement": "n=29 < 30，样本不足，仅供参考；点估计 86.2% 含明显抽样噪声"
+   }
+  ],
+  "shrink_max": {
+   "rank": 6,
+   "name": "张飞·葡超",
+   "shrink": 19.21,
+   "note": "点估计 83.9% 在榜内排第 3，但下界收缩 19.21pp 后落到 rank 6；与 rank 3/4/5 差距仅在 1~2pp 区间内，属下界不可分辨区间"
+  },
+  "largest_sample": {
+   "rank": 7,
+   "name": "欧国联·裴宣",
+   "n": 90,
+   "hit": 73.3,
+   "wilson": 63.38,
+   "note": "榜内样本量最大、收缩量最小（9.92pp），其 73.3% 点估计虽在榜内排倒数第 2，按下界却稳居 rank 7"
+  },
+  "point_estimate_trap_example": "若按点估计排序：张飞·葡超（83.9%）会从 rank 6 跳到第 3 位、关羽·荷甲（77.8%）升到第 7、欧国联·裴宣（73.3%，n=90）跌到末位；按 Wilson 下界排序则维持官方名次。这正是禁止用点估计排序的实例",
+  "platform_rank_basis": "wilson_lower_bound（raw.rank_basis），score 字段 = Wilson 95% 下界（本次独立重算与 score 逐条一致，差值 <0.01）"
+ },
+ "leaderboard_resorted_by_wilson_top5": [
+  "欧国联·裴宣-V2",
+  "欧国联专精-斗木獬·进化V2",
+  "葡超·文殊菩萨-V9",
+  "西甲·闻仲-V2",
+  "曹仁·意甲"
+ ],
+ "leaderboard_resort_verdict": "无需重排：官方榜单的 rank_basis 已是 Wilson 95% 下界，按下界重排后前 5 名与官方名次完全一致（欧国联·裴宣-V2 / 欧国联专精-斗木獬·进化V2 / 葡超·文殊菩萨-V9 / 西甲·闻仲-V2 / 曹仁·意甲）。真正需要警惕的不是榜单排序本身，而是榜内 n=29 的模型仍被平台标记为 confidence_tier=reliable",
+ "leaderboard_batch_relevance": {
+  "note": "榜单前 10 的专精联赛为 欧洲国家联赛(3)、葡萄牙超级联赛(2)、西班牙甲级联赛、意大利甲级联赛、挪威甲级联赛、荷兰甲级联赛、瑞典超级联赛，共 7 个联赛——不含英格兰超级联赛，也不含澳超",
+  "implication": "本批 8 场无法从该排行榜获得任何联赛专属模型背书；排行榜对英超/澳超均无选型价值"
+ },
+ "batch_model_attachment": {
+  "note": "以下为各场实际挂载的平台预测模型及其自身历史已结算表现；所有模型 n<30，均标注样本不足、仅供参考，不构成本场结论依据",
+  "epl_models": [
+   {
+    "name": "马超·英超",
+    "settled": 14,
+    "correct": 8,
+    "hit": 57.1,
+    "wilson": 32.6,
+    "wilson_95": [
+     32.6,
+     78.6
+    ],
+    "shrink": 24.5,
+    "tier": "样本不足(n=14)，仅供参考",
+    "attached_to": [
+     "周三002",
+     "周三003",
+     "周三004",
+     "周三005",
+     "周三006",
+     "周三007",
+     "周三008"
+    ],
+    "wilson_recalibrated": true
+   },
+   {
+    "name": "张郃·英超",
+    "settled": 0,
+    "correct": 0,
+    "hit": null,
+    "wilson": null,
+    "tier": "无已结算历史样本，无法评估",
+    "attached_to": [
+     "周三002",
+     "周三003",
+     "周三005",
+     "周三006",
+     "周三007",
+     "周三008"
+    ]
+   },
+   {
+    "name": "英超·姜子牙-V5",
+    "settled": 9,
+    "correct": 4,
+    "hit": 44.4,
+    "wilson": 18.9,
+    "tier": "样本不足(n=9)，仅供参考（本批未挂载）"
+   }
+  ],
+  "au_models": [
+   {
+    "name": "澳大利亚超专精-蒙古超·进化V2",
+    "settled": 5,
+    "correct": 2,
+    "hit": 40.0,
+    "wilson": 11.8,
+    "tier": "样本不足(n=5)，仅供参考",
+    "attached_to": [
+     "周三001"
+    ]
+   },
+   {
+    "name": "澳大利亚超·精英-V6",
+    "settled": 1,
+    "correct": 1,
+    "hit": 100.0,
+    "wilson": 20.7,
+    "tier": "样本不足(n=1)，仅供参考",
+    "attached_to": [
+     "周三001"
+    ]
+   }
+  ],
+  "pool_level_epl_disclosure": {
+   "source": "platform_predictions.json 近窗口预测池",
+   "n": 27,
+   "correct": 13,
+   "hit": 48.1,
+   "wilson": 30.7,
+   "wilson_95": [
+    30.7,
+    66.0
+   ],
+   "tier": "n=27 < 30，观察级，仅供参考",
+   "note": "近窗口池内英超命中率 48.1% 低于 capability 全量条目 54.3%（n=906），两套口径不同，不可互相替代；不据此改判英超分层"
+  }
+ },
+ "weak_layer": [
+  {
+   "league": "英格兰冠军联赛",
+   "n": 897,
+   "hit": 47.5,
+   "wilson": 44.2,
+   "gap_self": -6.5,
+   "recoverable": 58.6
+  },
+  {
+   "league": "意大利丙级联赛",
+   "n": 186,
+   "hit": 45.7,
+   "wilson": 38.7,
+   "gap_self": -8.3,
+   "recoverable": 15.4
+  },
+  {
+   "league": "阿根廷后备联赛",
+   "n": 159,
+   "hit": 46.7,
+   "wilson": 39.0,
+   "gap_self": -7.3,
+   "recoverable": 11.6
+  },
+  {
+   "league": "德国地区联赛",
+   "n": 100,
+   "hit": 42.4,
+   "wilson": 32.8,
+   "gap_self": -11.6,
+   "recoverable": 11.6
+  },
+  {
+   "league": "英格兰足总杯赛",
+   "n": 159,
+   "hit": 48.4,
+   "wilson": 40.8,
+   "gap_self": -5.6,
+   "recoverable": 8.9
+  },
+  {
+   "league": "阿根廷乙级联赛",
+   "n": 137,
+   "hit": 50.4,
+   "wilson": 42.1,
+   "gap_self": -3.6,
+   "recoverable": 5.0
+  },
+  {
+   "league": "德国戊级联赛",
+   "n": 30,
+   "hit": 46.7,
+   "wilson": 30.2,
+   "gap_self": -7.3,
+   "recoverable": 2.2
+  }
+ ],
+ "weak_layer_audit": {
+  "recoverable_total": 113.3,
+  "count": 7,
+  "evolution_priority": [
+   "① 英格兰冠军联赛（英冠）：n=897、命中 47.5%、Wilson 下界 44.2%、可挽回约 58.6 场，为绝对首要进化对象",
+   "② 意大利丙级联赛：可挽回约 15.4 场",
+   "③ 阿根廷后备联赛 与 德国地区联赛：各约 11.6 场（德国地区联赛 gap_self −11.6pp 为全层最大缺口）",
+   "④ 英格兰足总杯赛：约 8.9 场",
+   "⑤ 阿根廷乙级联赛：约 5.0 场",
+   "⑥ 德国戊级联赛：约 2.2 场"
+  ],
+  "batch_overlap": {
+   "in_weak_layer": [],
+   "note": "本批 8 场涉及的联赛为英格兰超级联赛（7 场，优势层）与澳超（1 场，未覆盖），均不落在短板层；短板层 7 个联赛与本批 0 场重合",
+   "important_disambiguation": "短板层首位『英格兰冠军联赛』= 英冠（Championship），与本批 7 场所属的『英格兰超级联赛』（英超，Premier League）是两个不同联赛，不可混同；本批无英冠场次，也无足总杯场次",
+   "prohibition": "以上仅为联赛层结构与进化优先级披露，不构成任何单场冷门判断或方向结论"
+  }
+ },
+ "batch_applicability": {
+  "epl_matches": 7,
+  "au_matches": 1,
+  "backed_matches": 7,
+  "unbacked_matches": 1,
+  "backed_leagues": [
+   "英格兰超级联赛"
+  ],
+  "unbacked_leagues": [
+   "澳大利亚足球超级联赛"
+  ],
+  "note": "本批 8 场中，7 场（周三002~008）落在有联赛级优势层背书的英格兰超级联赛（n=906，Wilson 下界 51.0%，下界超额 +7.9pp）；1 场（周三001，澳超）落在无平台联赛画像背书的联赛，既非优势层亦非短板层，属无背书/未覆盖（近窗口仅 13 条已结算，n<30，仅供参考）。此为联赛层样本外结构披露（哪些联赛我们有历史能力底座、哪些没有），不是任何单场结论的置信度、更不是本场有把握的意思；单场结论仍须由各场独立证据链给出",
+  "sample_out_of_sample_framing": "样本外结构披露 = 本批赛前所能得到的最高粒度能力背书只到联赛层；联赛层背书不向单场传递任何概率承诺"
+ },
+ "caliber_corrections": [
+  "【必须分列】KPI『命中率_英超 62.2% / 样本 135』与 capability『英格兰超级联赛 hit 54.3% / n 906』口径不同：前者是 KPI 365 天窗口内『主推』命中率的英超子集（Wilson 下界 53.8%），后者是平台 /api/leagues 全量预测条目口径（Wilson 下界 51.0%）。两者不可混用、不可互相印证、不可取其一代表另一；分层判定一律以后者（全量条目 n=906）为准",
+  "【不可混用的第三套】『全量命中率 65.8% / n 9593』既不等于主推 54.0% / n 7345，也不等于能力画像的 8650 条预测总量；三个分母分别是 KPI 主推窗口、KPI 全量窗口、联赛画像条目汇总，不可相加或互换",
+  "【快照切片说明】snapshot_1230/platform_leagues.json 顶层 leagues 为按命中率排序的 top-15 展示切片，同文件 raw 数组保留完整 50 条联赛条目（其中 49 条有预测、合计 8650 条 = capability.total_predictions）；故「澳超是否存在能力画像条目」可直接由 raw 复核，无需依赖外部接口",
+  "【分层展示截断】platform_capability.json 的 strong/obs 数组是 top-10 截断展示（strong_all 实有 27 条、obs_count 实有 16 条但仅列 10 条、weak 7 条全列）。澳超不在展示的 10 条 obs 内，但经完整 49 联赛全集复核确认其根本不在这 49 个联赛中",
+  "【强/短板层不互斥】英格兰冠军联赛同时出现在 strong_all（Wilson 下界 44.2% > 43.1%）与 weak_all（点估计 47.5% < 54.0%−3.0pp），导致 strong_share 85.7% + weak_share 19.3% = 105.0% > 100%（样本量重复计入）。引用占比时必须说明该重叠，不可当作互斥分层占比",
+  "【榜单已按 Wilson 排序】官方榜单 rank_basis = wilson_lower_bound，score 字段即 Wilson 95% 下界（本次独立重算逐条一致）。因此『是否应按下界收缩后重排』的答案是：不需要重排，按下界重排后前 5 与官方名次完全一致；若改用点估计排序反而制造错误名次",
+  "【平台标签与项目铁律冲突】榜内『欧国联专精-斗木獬·进化V2』n=29（<30）仍被平台标记 confidence_tier=reliable；本项目铁律为 n<30 一律观察级、仅供参考，本次以项目铁律为准",
+  "【路径纠错】external_1230.json 不存在；正确路径为 gh_repo/snapshot_1230/external_anchor_1230.json（已核实存在并完成读取，8 场锚点齐备）",
+  "【两套预测口径】platform_predictions.json 是近窗口预测池（399 条，2026-10-08~2026-12-29，n<30 级别的观察级数据），与能力画像的全量联赛条目（8650 条 / 49 联赛）不同源；两者得出的联赛级命中率不可直接比较或替代",
+  "【不臆造模型】排行榜前 10 与能力画像之外，本报告不虚构任何模型名或命中率；澳超在平台联赛画像中不存在这一事实，以 /api/leagues 全集实测为准"
+ ],
+ "key_findings": [
+  "英超有联赛级优势层背书：英格兰超级联赛 n=906、命中率 54.3%、Wilson 95% 下界 51.0%、点估计超额 +11.2pp、下界超额 +7.9pp（vs 盲选主胜基准 43.1%），判据全部基于 Wilson 下界与样本量。但其 gap_self 仅 +0.3pp，超额几乎全部来自『高于盲选基准』而非『高于自身全局水平』，优势面薄",
+  "澳超无任何背书：平台能力画像的 49 个联赛全集中不存在澳超或任何别名，strong/obs/weak 三层皆无该联赛条目。近窗口预测池澳超仅 13 条已结算、命中 23.1%、Wilson 下界 8.2%，n<30 属观察级、仅供参考；这只说明我们缺该联赛的能力底座，不构成对周三001 的任何方向判断",
+  "本批适用性：8 场中 7 场落在有背书的英超，1 场落在无背书的澳超。这是联赛层样本外结构披露，不是单场置信度，更不表示本场有把握",
+  "排行榜本身无误导：rank_basis 已是 Wilson 下界，按下界重排前 5 与官方名次完全一致。真实风险点有两个——(1) 榜内 n=29 的模型被平台标为 reliable，与本项目 n<30 一律观察级的铁律冲突；(2) 点估计陷阱实例：张飞·葡超点估计 83.9% 按 hit_rate 降序位列第 4，但下界收缩 19.21pp 后落到 rank 6；而样本量最大（n=90）、收缩最小（9.92pp）的欧国联·裴宣点估计 73.3% 排倒数第 2，下界却稳居 rank 7",
+  "排行榜对本批零选型价值：前 10 的专精联赛共 7 个（欧国联/葡超/西甲/意甲/挪甲/荷甲/瑞超），既无英超专精模型也无澳超专精模型。本批实际挂载的是马超·英超（已结算 14、命中 57.1%、下界 32.6%、收缩 24.5pp，n<30 仅供参考）、张郃·英超（0 条已结算）、澳超两家（5 条 / 1 条），全部为小样本或无样本",
+  "短板层与本批零重合：7 个短板联赛可挽回合计约 113.3 场，首位是英格兰冠军联赛（英冠，n=897、命中 47.5%、可挽回约 58.6 场），其次意大利丙级联赛 15.4 场、阿根廷后备联赛与德国地区联赛各 11.6 场。注意英冠与本批 7 场的英超是完全不同的联赛，本批无英冠/足总杯场次",
+  "口径不一致已在报告中逐项隔离：KPI 英超 62.2%（n=135，窗口主推口径）与能力画像英超 54.3%（n=906，全量条目口径）必须分列；platform_leagues.json 仅有 15 条联赛不能当作全集；strong/obs 数组为 top-10 截断；强/短板两层因英冠重叠导致占比合计 105.0%；external_1230.json 路径错误已纠正为 external_anchor_1230.json",
+  "全部统计口径已与实时接口复核：platform_kpi.json 与 platform_capability.json.kpi 逐字段一致，platform_leaderboard.json 的 10 条模型顺序与 score 与实时 /api/leaderboard 完全相同，/api/leagues 的 49 联赛全集可复算出相同的 strong 27 / obs 16 / weak 7 三层与 8650 条总量"
+ ],
+ "caveats": [
+  "本报告为模型选型与联赛层背书核查，不含任何单场方向判断；任何单场结论须由各场独立证据链（指数、进球分布、外部源一致性等）单独给出",
+  "『联赛级背书』只表示该联赛存在统计可检验的历史能力底座，不表示本批任何一场有把握，更不构成任何方向性结论",
+  "命中率一律与样本量同时给出；所有 n<30 的条目一律标注『样本不足，仅供参考』，其中澳超的 13 条、模型级 1~14 条均属此类",
+  "分层判定全部以 Wilson 95% 下界与 min_n=30 为准，未使用点估计排序；点估计仅作展示",
+  "短板层与进化优先级仅作联赛层结构披露，不得据以推导单场冷门结论",
+  "全部内容为历史已结算数据的统计描述，不承诺未来表现，不含任何交易导向表述或建议",
+  "澳超无平台联赛画像条目这一事实以 2026-12-30T01:0x 的 /api/leagues 实测为准；平台后续若补入该联赛条目，分层结论需重算"
+ ],
+ "reproducibility": {
+  "inputs": [
+   "gh_repo/snapshot_1230/platform_capability.json",
+   "gh_repo/snapshot_1230/platform_leaderboard.json",
+   "gh_repo/snapshot_1230/platform_leagues.json",
+   "gh_repo/snapshot_1230/platform_kpi.json",
+   "gh_repo/snapshot_1230/external_anchor_1230.json",
+   "gh_repo/data/matches_1230.json",
+   "gh_repo/data/preds_1230_result.json"
+  ],
+  "method": "Wilson 95% 下界（z=1.96）独立重算全部条目；分层规则复刻 fetch_capability（min_n=30，优势层 wilson>blind，短板层 hit<gp−3pp）；用实时 /api/leagues（49 联赛）与 /api/leaderboard、/api/stats/center/public-kpi 做完整性与一致性复核；仅读取输入文件，未修改任何既有文件"
+ },
+ "leaderboard_point_estimate_order": [
+  {
+   "name": "欧国联·裴宣-V2",
+   "hit_rate": 97.0,
+   "point_rank": 1
+  },
+  {
+   "name": "欧国联专精-斗木獬·进化V2",
+   "hit_rate": 86.2,
+   "point_rank": 2
+  },
+  {
+   "name": "葡超·文殊菩萨-V9",
+   "hit_rate": 84.4,
+   "point_rank": 3
+  },
+  {
+   "name": "张飞·葡超",
+   "hit_rate": 83.9,
+   "point_rank": 4
+  },
+  {
+   "name": "西甲·闻仲-V2",
+   "hit_rate": 83.7,
+   "point_rank": 5
+  },
+  {
+   "name": "曹仁·意甲",
+   "hit_rate": 82.4,
+   "point_rank": 6
+  },
+  {
+   "name": "关羽·荷甲",
+   "hit_rate": 77.8,
+   "point_rank": 7
+  },
+  {
+   "name": "瑞超·李逵",
+   "hit_rate": 76.7,
+   "point_rank": 8
+  },
+  {
+   "name": "挪甲·诸葛诞-V4",
+   "hit_rate": 76.2,
+   "point_rank": 9
+  },
+  {
+   "name": "欧国联·裴宣",
+   "hit_rate": 73.3,
+   "point_rank": 10
+  }
+ ],
+ "leaderboard_point_estimate_note": "按平台 hit_rate 降序：张飞·葡超 83.9% 位列第 4（文殊菩萨-V9 84.4% 在其上），此前表述「榜内第 3」有误已更正；官方 rank_basis 为 wilson_lower_bound，按下界排序前 5 与官方名次一致",
+ "batch_model_attachment_reproducibility": {
+  "method": "从 platform_predictions.json 按 model 字段筛 status ∈ {correct, incorrect} 复算",
+  "rows": [
+   {
+    "name": "马超·英超",
+    "pool_total": 24,
+    "pool_settled": 14,
+    "pool_correct": 8,
+    "member_settled": 14,
+    "member_correct": 8,
+    "match": true,
+    "wilson_recalc": [
+     32.6,
+     78.6
+    ],
+    "wilson_member": [
+     32.6,
+     78.6
+    ]
+   },
+   {
+    "name": "张郃·英超",
+    "pool_total": 8,
+    "pool_settled": 0,
+    "pool_correct": 0,
+    "member_settled": 0,
+    "member_correct": 0,
+    "match": true,
+    "wilson_recalc": [
+     null,
+     null
+    ],
+    "wilson_member": null
+   },
+   {
+    "name": "英超·姜子牙-V5",
+    "pool_total": 9,
+    "pool_settled": 9,
+    "pool_correct": 4,
+    "member_settled": 9,
+    "member_correct": 4,
+    "match": true,
+    "wilson_recalc": [
+     18.9,
+     73.3
+    ],
+    "wilson_member": null
+   },
+   {
+    "name": "澳大利亚超专精-蒙古超·进化V2",
+    "pool_total": 6,
+    "pool_settled": 5,
+    "pool_correct": 2,
+    "member_settled": 5,
+    "member_correct": 2,
+    "match": true,
+    "wilson_recalc": [
+     11.8,
+     76.9
+    ],
+    "wilson_member": null
+   },
+   {
+    "name": "澳大利亚超·精英-V6",
+    "pool_total": 2,
+    "pool_settled": 1,
+    "pool_correct": 1,
+    "member_settled": 1,
+    "member_correct": 1,
+    "match": true,
+    "wilson_recalc": [
+     20.7,
+     100.0
+    ],
+    "wilson_member": null
+   }
+  ],
+  "note": "仲裁员模型的 settled/correct 口径经独立复算逐项一致；马超·英超 Wilson 上界由 78.7 更正为 78.6"
+ }
+}

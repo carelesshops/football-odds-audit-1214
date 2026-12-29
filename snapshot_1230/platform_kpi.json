@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "总模型数": 14252,
+  "活跃模型数": 2442,
+  "累计已结算(当前窗口)": 7345,
+  "累计已结算(全量)": 56247,
+  "覆盖联赛数": 103,
+  "历史同指数样本": 1232607,
+  "主推命中率": 54.0,
+  "主推样本量": 7345,
+  "全量命中率": 65.8,
+  "全量样本量": 9593,
+  "命中率_英超": 62.2,
+  "命中率_英超样本": 135,
+  "盲选主胜基准": 43.1,
+  "统计窗口(天)": 365,
+  "raw": {
+    "code": 0,
+    "data": {
+      "total_models": 14252,
+      "active_models": 2442,
+      "total_settled": 7345,
+      "total_settled_all": 56247,
+      "league_count": 103,
+      "same_odds_samples": 1232607,
+      "hit_rate_primary": 54.0,
+      "hit_rate_primary_n": 7345,
+      "blind_home_pct": 43.1,
+      "hit_rate_all": 65.8,
+      "hit_rate_all_n": 9593,
+      "hit_rate_epl": 62.2,
+      "hit_rate_epl_n": 135,
+      "window_days": 365
+    },
+    "message": "success"
+  }
+}

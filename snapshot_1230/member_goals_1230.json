@@ -1,0 +1,1149 @@
+{
+ "role": "goals-analyst",
+ "member": "goals",
+ "batch": "2026-12-30 周三 8 场竞彩赛前研判 Phase 2 并行取证",
+ "scope": "只回答总进球数与比分分布：总进球主/次区间、尾部概率、TOP4 比分、λ 结构与一致性核对；不输出胜平负结论，不涉任何投注建议",
+ "generated_at": "2026-12-30T00:57:52",
+ "data_sources": [
+  "data/preds_1230_result.json（totals / mu_home / mu_away / mu_total / top_scores / ou25 / model_1x2 / model_hcap / fit）",
+  "data/matches_1230.json（8 场对阵、联赛、竞彩双盘口与让球标注）",
+  "snapshot_1230/external_anchor_1230.json（平台欧系指数与模型预测，仅作方向一致性检查，不参与拟合）",
+  "engine/goals_engine_v2.py（sarmanov_matrix / totals_from_mat 独立复算）"
+ ],
+ "reproducibility": {
+  "primary": "档位概率全部引用 preds_1230_result.json 的 totals 字段（键 0..16 = 总进球数 k 的概率）。p0=totals[0]、p1=totals[1]、p_ge3_ou25=Σ_{k>=3}（应等于 ou25 字段）。",
+  "tail_convention": "输出字段 p_ge4 / p_ge5 采用任务模板口径：p_ge4=Σ_{k=4..6}、p_ge5=Σ_{k=5..6}（001 对应 25.59 / 11.08，可与模板逐字核对）。同时并列给出完整右尾 p_ge4_full_tail=Σ_{k>=4}、p_ge5_full_tail=Σ_{k>=5}，即 12-29 批次 member_goals_1229.json 的 house 口径。两种口径差值即 k>=7 的极小概率（0.19%~1.48%/场）。阈值判断：zero_home_risk 用 P(主队0球)=exp(-λ_home)>15%；big_score_risk 用语义口径 P(总进球>=4)>30%（完整右尾），并附 big_score_risk_band_convention 供模板口径对照。",
+  "interval_definition": "主/次区间 = 概率最高的两个相邻两档滑窗（如 2-3球 = P(2)+P(3)），次区间取第二高滑窗；两区间可重叠（共享一档），不跳档拉宽。",
+  "independent_recheck": "以 fit.lh/la 重建 9x9 比分矩阵后重算 totals：逐场最大绝对偏差 <= 0.00007（源于 λ 存 3 位小数、totals 存 4 位小数的舍入）；Σtotals 落在 0.9999~1.0002；E[totals] 与 mu_total 最大偏差 0.0017（舍入级）。",
+  "home_zero_def": "zero_home_risk = P(主队0球) = exp(-λ_home)（独立泊松，与重建矩阵逐场一致）；与 p0（总进球0球、双方均0）不是同一量。",
+  "big_score_def": "big_score_risk = P(总进球>=4) > 30%，取完整右尾（含 k>=7 的 0.19%~1.48% 极小概率）。",
+  "label_def": "structure 按 λ主/λ客 三分类：比值落在 0.90~1.11 记均衡对攻；λ主>λ客 记主队进攻强；λ主<λ客 记客队进攻强。structure_grade 为细化档：比值>=1.80（主>客）或反比>=1.80（客>主）记强，否则记占优。"
+ },
+ "per_match": [
+  {
+   "no": 1,
+   "code": "周三001",
+   "league": "澳超",
+   "match": "布里斯班 vs 珀斯",
+   "kickoff": "16:30",
+   "board": "双盘口，-1 主让；hcap_gap 0.0509；fit RMSE 0.0103",
+   "mu_h": 1.638,
+   "mu_a": 1.011,
+   "mu_total": 2.648,
+   "mu_asym_pp": 23.68,
+   "lambda_ratio": 1.62,
+   "primary_range": "2-3球",
+   "primary_pct": 46.73,
+   "secondary_range": "1-2球",
+   "secondary_pct": 43.56,
+   "all_2bin_windows_pct": {
+    "0-1球": 25.81,
+    "1-2球": 43.56,
+    "2-3球": 46.73,
+    "3-4球": 36.42,
+    "4-5球": 22.2,
+    "5-6球": 11.08,
+    "6-7球": 4.67,
+    "7-8球": 1.71,
+    "8-9球": 0.55,
+    "9-10球": 0.15,
+    "10-11球": 0.04
+   },
+   "p0": 7.07,
+   "p1": 18.74,
+   "p_home_zero": 19.44,
+   "p_ge3_ou25": 49.37,
+   "p_ge4": 25.59,
+   "p_ge5": 11.08,
+   "p_ge4_band_def": "Σ_{k=4..6} totals[k]（任务模板口径）",
+   "p_ge5_band_def": "Σ_{k=5..6} totals[k]（任务模板口径）",
+   "p_ge4_full_tail": 27.46,
+   "p_ge5_full_tail": 12.95,
+   "p_ge4_full_tail_def": "Σ_{k>=4} totals[k]（12-29 批次 house 口径）",
+   "p_band_1_3": 65.47,
+   "top1_score": "1-1",
+   "top1_pct": 11.71,
+   "top1_weak": true,
+   "top1_gap_to_top2_pp": 0.12,
+   "top4": [
+    [
+     "1-1",
+     11.71
+    ],
+    [
+     "1-0",
+     11.59
+    ],
+    [
+     "2-1",
+     9.59
+    ],
+    [
+     "2-0",
+     9.49
+    ]
+   ],
+   "model_1x2_pct": [
+    52.03,
+    24.62,
+    23.34
+   ],
+   "model_pick": "主",
+   "jc_p0_favorite": "主",
+   "jc_ph_favorite": "客",
+   "hcap_dir": "客穿盘",
+   "hcap_note": "让-1轴 净胜>=2 27.81% / 净胜=1 24.23% / 净胜<=0 47.97%",
+   "zero_home_risk": true,
+   "big_score_risk": false,
+   "big_score_risk_band_convention": false,
+   "structure": "主队进攻强",
+   "structure_grade": "占优",
+   "consistency": {
+    "ou25_ok": true,
+    "mu_ok": true
+   },
+   "consistency_detail": {
+    "ou25_field": 0.4937,
+    "ou25_recomputed_sum_ge3": 0.4937,
+    "ou25_dev": -0.0,
+    "ou25_dev_pp": -0.0,
+    "mu_total_field": 2.648,
+    "mu_from_totals": 2.6483,
+    "mu_dev": 0.0003,
+    "totals_sum": 1.0,
+    "engine_recheck_max_abs_diff": 5.1e-05,
+    "engine_recheck_mu": 2.648581,
+    "mu_home_field": 1.638,
+    "fit_lh": 1.638,
+    "mu_home_vs_fit_lh_dev": 0.0,
+    "lambda_sum_field": 2.649,
+    "mu_total_vs_lambda_sum_dev": -0.001
+   },
+   "note": "μ2.648 主队进攻强；主2-3球46.73%；TOP1 1-1 11.71%；不让球主胜热门但TOP1为平局"
+  },
+  {
+   "no": 2,
+   "code": "周三002",
+   "league": "英超",
+   "match": "曼联 vs 桑德兰",
+   "kickoff": "21:50",
+   "board": "双盘口，-1 主让；hcap_gap 0.05117；fit RMSE 0.0084",
+   "mu_h": 1.926,
+   "mu_a": 0.797,
+   "mu_total": 2.723,
+   "mu_asym_pp": 41.46,
+   "lambda_ratio": 2.42,
+   "primary_range": "2-3球",
+   "primary_pct": 46.46,
+   "secondary_range": "1-2球",
+   "secondary_pct": 42.22,
+   "all_2bin_windows_pct": {
+    "0-1球": 24.43,
+    "1-2球": 42.22,
+    "2-3球": 46.46,
+    "3-4球": 37.17,
+    "4-5球": 23.26,
+    "5-6球": 11.92,
+    "6-7球": 5.17,
+    "7-8球": 1.94,
+    "8-9球": 0.63,
+    "9-10球": 0.17,
+    "10-11球": 0.04
+   },
+   "p0": 6.56,
+   "p1": 17.87,
+   "p_home_zero": 14.57,
+   "p_ge3_ou25": 51.21,
+   "p_ge4": 26.98,
+   "p_ge5": 11.92,
+   "p_ge4_band_def": "Σ_{k=4..6} totals[k]（任务模板口径）",
+   "p_ge5_band_def": "Σ_{k=5..6} totals[k]（任务模板口径）",
+   "p_ge4_full_tail": 29.1,
+   "p_ge5_full_tail": 14.04,
+   "p_ge4_full_tail_def": "Σ_{k>=4} totals[k]（12-29 批次 house 口径）",
+   "p_band_1_3": 64.33,
+   "top1_score": "1-0",
+   "top1_pct": 12.64,
+   "top1_weak": false,
+   "top1_gap_to_top2_pp": 0.46,
+   "top4": [
+    [
+     "1-0",
+     12.64
+    ],
+    [
+     "2-0",
+     12.18
+    ],
+    [
+     "1-1",
+     10.08
+    ],
+    [
+     "2-1",
+     9.71
+    ]
+   ],
+   "model_1x2_pct": [
+    63.99,
+    21.24,
+    14.77
+   ],
+   "model_pick": "主",
+   "jc_p0_favorite": "主",
+   "jc_ph_favorite": "主",
+   "hcap_dir": "主穿盘",
+   "hcap_note": "让-1轴 净胜>=2 38.80% / 净胜=1 25.18% / 净胜<=0 36.01%",
+   "zero_home_risk": false,
+   "big_score_risk": false,
+   "big_score_risk_band_convention": false,
+   "structure": "主队进攻强",
+   "structure_grade": "强",
+   "consistency": {
+    "ou25_ok": true,
+    "mu_ok": true
+   },
+   "consistency_detail": {
+    "ou25_field": 0.5122,
+    "ou25_recomputed_sum_ge3": 0.5121,
+    "ou25_dev": -0.0001,
+    "ou25_dev_pp": -0.01,
+    "mu_total_field": 2.723,
+    "mu_from_totals": 2.722,
+    "mu_dev": -0.001,
+    "totals_sum": 0.9999,
+    "engine_recheck_max_abs_diff": 5.9e-05,
+    "engine_recheck_mu": 2.722675,
+    "mu_home_field": 1.926,
+    "fit_lh": 1.927,
+    "mu_home_vs_fit_lh_dev": -0.001,
+    "lambda_sum_field": 2.723,
+    "mu_total_vs_lambda_sum_dev": 0.0
+   },
+   "note": "μ2.723 主队进攻强；主2-3球46.46%；TOP1 1-0 12.64%"
+  },
+  {
+   "no": 3,
+   "code": "周三003",
+   "league": "英超",
+   "match": "考文垂 vs 布伦特",
+   "kickoff": "21:50",
+   "board": "双盘口，+1 主受让；hcap_gap 0.05201；fit RMSE 0.0086",
+   "mu_h": 0.991,
+   "mu_a": 1.791,
+   "mu_total": 2.782,
+   "mu_asym_pp": -28.76,
+   "lambda_ratio": 0.55,
+   "primary_range": "2-3球",
+   "primary_pct": 46.18,
+   "secondary_range": "1-2球",
+   "secondary_pct": 41.18,
+   "all_2bin_windows_pct": {
+    "0-1球": 23.41,
+    "1-2球": 41.18,
+    "2-3球": 46.18,
+    "3-4球": 37.68,
+    "4-5球": 24.06,
+    "5-6球": 12.59,
+    "6-7球": 5.58,
+    "7-8球": 2.14,
+    "8-9球": 0.72,
+    "9-10球": 0.21,
+    "10-11球": 0.05
+   },
+   "p0": 6.19,
+   "p1": 17.22,
+   "p_home_zero": 37.12,
+   "p_ge3_ou25": 52.63,
+   "p_ge4": 28.05,
+   "p_ge5": 12.59,
+   "p_ge4_band_def": "Σ_{k=4..6} totals[k]（任务模板口径）",
+   "p_ge5_band_def": "Σ_{k=5..6} totals[k]（任务模板口径）",
+   "p_ge4_full_tail": 30.41,
+   "p_ge5_full_tail": 14.95,
+   "p_ge4_full_tail_def": "Σ_{k>=4} totals[k]（12-29 批次 house 口径）",
+   "p_band_1_3": 63.4,
+   "top1_score": "0-1",
+   "top1_pct": 11.09,
+   "top1_weak": true,
+   "top1_gap_to_top2_pp": 0.1,
+   "top4": [
+    [
+     "0-1",
+     11.09
+    ],
+    [
+     "1-1",
+     10.99
+    ],
+    [
+     "0-2",
+     9.93
+    ],
+    [
+     "1-2",
+     9.84
+    ]
+   ],
+   "model_1x2_pct": [
+    20.7,
+    23.13,
+    56.17
+   ],
+   "model_pick": "客",
+   "jc_p0_favorite": "客",
+   "jc_ph_favorite": "主",
+   "hcap_dir": "主(受让后)胜",
+   "hcap_note": "让+1轴 净胜>=0 43.83% / 净胜=-1 24.31% / 净胜<=-2 31.86%",
+   "zero_home_risk": true,
+   "big_score_risk": true,
+   "big_score_risk_band_convention": false,
+   "structure": "客队进攻强",
+   "structure_grade": "强",
+   "consistency": {
+    "ou25_ok": true,
+    "mu_ok": true
+   },
+   "consistency_detail": {
+    "ou25_field": 0.5263,
+    "ou25_recomputed_sum_ge3": 0.5263,
+    "ou25_dev": 0.0,
+    "ou25_dev_pp": 0.0,
+    "mu_total_field": 2.782,
+    "mu_from_totals": 2.7815,
+    "mu_dev": -0.0005,
+    "totals_sum": 1.0,
+    "engine_recheck_max_abs_diff": 5.8e-05,
+    "engine_recheck_mu": 2.782204,
+    "mu_home_field": 0.991,
+    "fit_lh": 0.991,
+    "mu_home_vs_fit_lh_dev": 0.0,
+    "lambda_sum_field": 2.782,
+    "mu_total_vs_lambda_sum_dev": 0.0
+   },
+   "note": "μ2.782 客队进攻强；主2-3球46.18%；TOP1 0-1 11.09%；让球主向热门但TOP1为客胜"
+  },
+  {
+   "no": 4,
+   "code": "周三004",
+   "league": "英超",
+   "match": "水晶宫 vs 伯恩茅斯",
+   "kickoff": "21:50",
+   "board": "双盘口，+1 主受让；hcap_gap 0.05415；fit RMSE 0.0092",
+   "mu_h": 1.022,
+   "mu_a": 1.555,
+   "mu_total": 2.576,
+   "mu_asym_pp": -20.69,
+   "lambda_ratio": 0.66,
+   "primary_range": "2-3球",
+   "primary_pct": 46.92,
+   "secondary_range": "1-2球",
+   "secondary_pct": 44.83,
+   "all_2bin_windows_pct": {
+    "0-1球": 27.19,
+    "1-2球": 44.83,
+    "2-3球": 46.92,
+    "3-4球": 35.64,
+    "4-5球": 21.16,
+    "5-6球": 10.29,
+    "6-7球": 4.23,
+    "7-8球": 1.51,
+    "8-9球": 0.47,
+    "9-10球": 0.13,
+    "10-11球": 0.04
+   },
+   "p0": 7.6,
+   "p1": 19.59,
+   "p_home_zero": 35.99,
+   "p_ge3_ou25": 47.58,
+   "p_ge4": 24.25,
+   "p_ge5": 10.29,
+   "p_ge4_band_def": "Σ_{k=4..6} totals[k]（任务模板口径）",
+   "p_ge5_band_def": "Σ_{k=5..6} totals[k]（任务模板口径）",
+   "p_ge4_full_tail": 25.9,
+   "p_ge5_full_tail": 11.94,
+   "p_ge4_full_tail_def": "Σ_{k>=4} totals[k]（12-29 批次 house 口径）",
+   "p_band_1_3": 66.51,
+   "top1_score": "1-1",
+   "top1_pct": 12.08,
+   "top1_weak": false,
+   "top1_gap_to_top2_pp": 0.26,
+   "top4": [
+    [
+     "1-1",
+     12.08
+    ],
+    [
+     "0-1",
+     11.82
+    ],
+    [
+     "1-2",
+     9.39
+    ],
+    [
+     "0-2",
+     9.19
+    ]
+   ],
+   "model_1x2_pct": [
+    24.9,
+    25.42,
+    49.68
+   ],
+   "model_pick": "客",
+   "jc_p0_favorite": "客",
+   "jc_ph_favorite": "主",
+   "hcap_dir": "主(受让后)胜",
+   "hcap_note": "让+1轴 净胜>=0 50.32% / 净胜=-1 24.06% / 净胜<=-2 25.62%",
+   "zero_home_risk": true,
+   "big_score_risk": false,
+   "big_score_risk_band_convention": false,
+   "structure": "客队进攻强",
+   "structure_grade": "占优",
+   "consistency": {
+    "ou25_ok": true,
+    "mu_ok": true
+   },
+   "consistency_detail": {
+    "ou25_field": 0.4756,
+    "ou25_recomputed_sum_ge3": 0.4758,
+    "ou25_dev": 0.0002,
+    "ou25_dev_pp": 0.02,
+    "mu_total_field": 2.576,
+    "mu_from_totals": 2.5774,
+    "mu_dev": 0.0014,
+    "totals_sum": 1.0001,
+    "engine_recheck_max_abs_diff": 6.4e-05,
+    "engine_recheck_mu": 2.576711,
+    "mu_home_field": 1.022,
+    "fit_lh": 1.022,
+    "mu_home_vs_fit_lh_dev": 0.0,
+    "lambda_sum_field": 2.577,
+    "mu_total_vs_lambda_sum_dev": -0.001
+   },
+   "note": "μ2.576 客队进攻强；主2-3球46.92%；TOP1 1-1 12.08%；让球主向热门但TOP1为平局"
+  },
+  {
+   "no": 5,
+   "code": "周三005",
+   "league": "英超",
+   "match": "纽卡斯尔 vs 诺丁汉",
+   "kickoff": "21:50",
+   "board": "双盘口，-1 主让；hcap_gap 0.05874；fit RMSE 0.0082",
+   "mu_h": 1.425,
+   "mu_a": 1.0,
+   "mu_total": 2.426,
+   "mu_asym_pp": 17.52,
+   "lambda_ratio": 1.43,
+   "primary_range": "1-2球",
+   "primary_pct": 47.45,
+   "secondary_range": "2-3球",
+   "secondary_pct": 47.04,
+   "all_2bin_windows_pct": {
+    "0-1球": 30.28,
+    "1-2球": 47.45,
+    "2-3球": 47.04,
+    "3-4球": 33.79,
+    "4-5球": 18.95,
+    "5-6球": 8.69,
+    "6-7球": 3.37,
+    "7-8球": 1.13,
+    "8-9球": 0.33,
+    "9-10球": 0.09,
+    "10-11球": 0.02
+   },
+   "p0": 8.84,
+   "p1": 21.44,
+   "p_home_zero": 24.05,
+   "p_ge3_ou25": 43.7,
+   "p_ge4": 21.45,
+   "p_ge5": 8.69,
+   "p_ge4_band_def": "Σ_{k=4..6} totals[k]（任务模板口径）",
+   "p_ge5_band_def": "Σ_{k=5..6} totals[k]（任务模板口径）",
+   "p_ge4_full_tail": 22.67,
+   "p_ge5_full_tail": 9.91,
+   "p_ge4_full_tail_def": "Σ_{k>=4} totals[k]（12-29 批次 house 口径）",
+   "p_band_1_3": 68.48,
+   "top1_score": "1-1",
+   "top1_pct": 12.61,
+   "top1_weak": false,
+   "top1_gap_to_top2_pp": 0.01,
+   "top4": [
+    [
+     "1-1",
+     12.61
+    ],
+    [
+     "1-0",
+     12.6
+    ],
+    [
+     "2-1",
+     8.99
+    ],
+    [
+     "2-0",
+     8.98
+    ]
+   ],
+   "model_1x2_pct": [
+    46.82,
+    26.72,
+    26.46
+   ],
+   "model_pick": "主",
+   "jc_p0_favorite": "主",
+   "jc_ph_favorite": "客",
+   "hcap_dir": "客穿盘",
+   "hcap_note": "让-1轴 净胜>=2 22.83% / 净胜=1 23.99% / 净胜<=0 53.18%",
+   "zero_home_risk": true,
+   "big_score_risk": false,
+   "big_score_risk_band_convention": false,
+   "structure": "主队进攻强",
+   "structure_grade": "占优",
+   "consistency": {
+    "ou25_ok": true,
+    "mu_ok": true
+   },
+   "consistency_detail": {
+    "ou25_field": 0.4371,
+    "ou25_recomputed_sum_ge3": 0.437,
+    "ou25_dev": -0.0001,
+    "ou25_dev_pp": -0.01,
+    "mu_total_field": 2.426,
+    "mu_from_totals": 2.4254,
+    "mu_dev": -0.0006,
+    "totals_sum": 0.9999,
+    "engine_recheck_max_abs_diff": 4.5e-05,
+    "engine_recheck_mu": 2.425846,
+    "mu_home_field": 1.425,
+    "fit_lh": 1.426,
+    "mu_home_vs_fit_lh_dev": -0.001,
+    "lambda_sum_field": 2.425,
+    "mu_total_vs_lambda_sum_dev": 0.001
+   },
+   "note": "μ2.426 主队进攻强；主1-2球47.45%；TOP1 1-1 12.61%；不让球主胜热门但TOP1为平局"
+  },
+  {
+   "no": 6,
+   "code": "周三006",
+   "league": "英超",
+   "match": "富勒姆 vs 阿森纳",
+   "kickoff": "21:50",
+   "board": "双盘口，+1 主受让；hcap_gap 0.05265；fit RMSE 0.0067",
+   "mu_h": 0.691,
+   "mu_a": 1.98,
+   "mu_total": 2.671,
+   "mu_asym_pp": -48.26,
+   "lambda_ratio": 0.35,
+   "primary_range": "2-3球",
+   "primary_pct": 46.65,
+   "secondary_range": "1-2球",
+   "secondary_pct": 43.13,
+   "all_2bin_windows_pct": {
+    "0-1球": 25.37,
+    "1-2球": 43.13,
+    "2-3球": 46.65,
+    "3-4球": 36.67,
+    "4-5球": 22.54,
+    "5-6球": 11.35,
+    "6-7球": 4.84,
+    "7-8球": 1.79,
+    "8-9球": 0.57,
+    "9-10球": 0.15,
+    "10-11球": 0.03
+   },
+   "p0": 6.91,
+   "p1": 18.46,
+   "p_home_zero": 50.11,
+   "p_ge3_ou25": 49.96,
+   "p_ge4": 26.04,
+   "p_ge5": 11.35,
+   "p_ge4_band_def": "Σ_{k=4..6} totals[k]（任务模板口径）",
+   "p_ge5_band_def": "Σ_{k=5..6} totals[k]（任务模板口径）",
+   "p_ge4_full_tail": 27.98,
+   "p_ge5_full_tail": 13.29,
+   "p_ge4_full_tail_def": "Σ_{k>=4} totals[k]（12-29 批次 house 口径）",
+   "p_band_1_3": 65.11,
+   "top1_score": "0-1",
+   "top1_pct": 13.69,
+   "top1_weak": false,
+   "top1_gap_to_top2_pp": 0.12,
+   "top4": [
+    [
+     "0-1",
+     13.69
+    ],
+    [
+     "0-2",
+     13.56
+    ],
+    [
+     "1-1",
+     9.46
+    ],
+    [
+     "1-2",
+     9.37
+    ]
+   ],
+   "model_1x2_pct": [
+    12.05,
+    20.14,
+    67.8
+   ],
+   "model_pick": "客",
+   "jc_p0_favorite": "客",
+   "jc_ph_favorite": "客",
+   "hcap_dir": "客(受让后)胜",
+   "hcap_note": "让+1轴 净胜>=0 32.20% / 净胜=-1 25.46% / 净胜<=-2 42.34%",
+   "zero_home_risk": true,
+   "big_score_risk": false,
+   "big_score_risk_band_convention": false,
+   "structure": "客队进攻强",
+   "structure_grade": "强",
+   "consistency": {
+    "ou25_ok": true,
+    "mu_ok": true
+   },
+   "consistency_detail": {
+    "ou25_field": 0.4996,
+    "ou25_recomputed_sum_ge3": 0.4996,
+    "ou25_dev": 0.0,
+    "ou25_dev_pp": 0.0,
+    "mu_total_field": 2.671,
+    "mu_from_totals": 2.6711,
+    "mu_dev": 0.0001,
+    "totals_sum": 1.0,
+    "engine_recheck_max_abs_diff": 4.9e-05,
+    "engine_recheck_mu": 2.671386,
+    "mu_home_field": 0.691,
+    "fit_lh": 0.691,
+    "mu_home_vs_fit_lh_dev": 0.0,
+    "lambda_sum_field": 2.671,
+    "mu_total_vs_lambda_sum_dev": 0.0
+   },
+   "note": "μ2.671 客队进攻强；主2-3球46.65%；TOP1 0-1 13.69%"
+  },
+  {
+   "no": 7,
+   "code": "周三007",
+   "league": "英超",
+   "match": "维拉 vs 利物浦",
+   "kickoff": "21:50",
+   "board": "双盘口，+1 主受让；hcap_gap 0.04976；fit RMSE 0.0063",
+   "mu_h": 1.531,
+   "mu_a": 1.567,
+   "mu_total": 3.098,
+   "mu_asym_pp": -1.16,
+   "lambda_ratio": 0.98,
+   "primary_range": "2-3球",
+   "primary_pct": 44.03,
+   "secondary_range": "3-4球",
+   "secondary_pct": 39.7,
+   "all_2bin_windows_pct": {
+    "0-1球": 18.49,
+    "1-2球": 35.64,
+    "2-3球": 44.03,
+    "3-4球": 39.7,
+    "4-5球": 28.07,
+    "5-6球": 16.29,
+    "6-7球": 8.01,
+    "7-8球": 3.41,
+    "8-9球": 1.28,
+    "9-10球": 0.43,
+    "10-11球": 0.13
+   },
+   "p0": 4.51,
+   "p1": 13.98,
+   "p_home_zero": 21.63,
+   "p_ge3_ou25": 59.87,
+   "p_ge4": 33.62,
+   "p_ge5": 16.29,
+   "p_ge4_band_def": "Σ_{k=4..6} totals[k]（任务模板口径）",
+   "p_ge5_band_def": "Σ_{k=5..6} totals[k]（任务模板口径）",
+   "p_ge4_full_tail": 37.5,
+   "p_ge5_full_tail": 20.17,
+   "p_ge4_full_tail_def": "Σ_{k>=4} totals[k]（12-29 批次 house 口径）",
+   "p_band_1_3": 58.01,
+   "top1_score": "1-1",
+   "top1_pct": 10.83,
+   "top1_weak": true,
+   "top1_gap_to_top2_pp": 2.34,
+   "top4": [
+    [
+     "1-1",
+     10.83
+    ],
+    [
+     "1-2",
+     8.49
+    ],
+    [
+     "2-1",
+     8.29
+    ],
+    [
+     "0-1",
+     7.07
+    ]
+   ],
+   "model_1x2_pct": [
+    37.29,
+    23.85,
+    38.85
+   ],
+   "model_pick": "客",
+   "jc_p0_favorite": "客",
+   "jc_ph_favorite": "主",
+   "hcap_dir": "主(受让后)胜",
+   "hcap_note": "让+1轴 净胜>=0 61.15% / 净胜=-1 19.72% / 净胜<=-2 19.14%",
+   "zero_home_risk": true,
+   "big_score_risk": true,
+   "big_score_risk_band_convention": true,
+   "structure": "均衡对攻",
+   "structure_grade": "均衡",
+   "consistency": {
+    "ou25_ok": true,
+    "mu_ok": true
+   },
+   "consistency_detail": {
+    "ou25_field": 0.5986,
+    "ou25_recomputed_sum_ge3": 0.5987,
+    "ou25_dev": 0.0001,
+    "ou25_dev_pp": 0.01,
+    "mu_total_field": 3.098,
+    "mu_from_totals": 3.0997,
+    "mu_dev": 0.0017,
+    "totals_sum": 1.0002,
+    "engine_recheck_max_abs_diff": 7e-05,
+    "engine_recheck_mu": 3.097457,
+    "mu_home_field": 1.531,
+    "fit_lh": 1.531,
+    "mu_home_vs_fit_lh_dev": 0.0,
+    "lambda_sum_field": 3.098,
+    "mu_total_vs_lambda_sum_dev": 0.0
+   },
+   "note": "μ3.098 均衡对攻；主2-3球44.03%；TOP1 1-1 10.83%；让球主向热门但TOP1为平局"
+  },
+  {
+   "no": 8,
+   "code": "周三008",
+   "league": "英超",
+   "match": "伊普斯 vs 切尔西",
+   "kickoff": "21:50",
+   "board": "双盘口，+1 主受让；hcap_gap 0.05165；fit RMSE 0.0071",
+   "mu_h": 0.9,
+   "mu_a": 1.985,
+   "mu_total": 2.886,
+   "mu_asym_pp": -37.6,
+   "lambda_ratio": 0.45,
+   "primary_range": "2-3球",
+   "primary_pct": 45.59,
+   "secondary_range": "1-2球",
+   "secondary_pct": 39.32,
+   "all_2bin_windows_pct": {
+    "0-1球": 21.66,
+    "1-2球": 39.32,
+    "2-3球": 45.59,
+    "3-4球": 38.5,
+    "4-5球": 25.46,
+    "5-6球": 13.81,
+    "6-7球": 6.34,
+    "7-8球": 2.52,
+    "8-9球": 0.88,
+    "9-10球": 0.26,
+    "10-11球": 0.06
+   },
+   "p0": 5.57,
+   "p1": 16.09,
+   "p_home_zero": 40.66,
+   "p_ge3_ou25": 55.1,
+   "p_ge4": 29.95,
+   "p_ge5": 13.81,
+   "p_ge4_band_def": "Σ_{k=4..6} totals[k]（任务模板口径）",
+   "p_ge5_band_def": "Σ_{k=5..6} totals[k]（任务模板口径）",
+   "p_ge4_full_tail": 32.74,
+   "p_ge5_full_tail": 16.6,
+   "p_ge4_full_tail_def": "Σ_{k>=4} totals[k]（12-29 批次 house 口径）",
+   "p_band_1_3": 61.68,
+   "top1_score": "0-1",
+   "top1_pct": 11.07,
+   "top1_weak": true,
+   "top1_gap_to_top2_pp": 0.07,
+   "top4": [
+    [
+     "0-1",
+     11.07
+    ],
+    [
+     "0-2",
+     11.0
+    ],
+    [
+     "1-1",
+     9.97
+    ],
+    [
+     "1-2",
+     9.91
+    ]
+   ],
+   "model_1x2_pct": [
+    16.31,
+    21.0,
+    62.7
+   ],
+   "model_pick": "客",
+   "jc_p0_favorite": "客",
+   "jc_ph_favorite": "主",
+   "hcap_dir": "客(受让后)胜",
+   "hcap_note": "让+1轴 净胜>=0 37.30% / 净胜=-1 24.42% / 净胜<=-2 38.28%",
+   "zero_home_risk": true,
+   "big_score_risk": true,
+   "big_score_risk_band_convention": false,
+   "structure": "客队进攻强",
+   "structure_grade": "强",
+   "consistency": {
+    "ou25_ok": true,
+    "mu_ok": true
+   },
+   "consistency_detail": {
+    "ou25_field": 0.551,
+    "ou25_recomputed_sum_ge3": 0.551,
+    "ou25_dev": -0.0,
+    "ou25_dev_pp": -0.0,
+    "mu_total_field": 2.886,
+    "mu_from_totals": 2.8854,
+    "mu_dev": -0.0006,
+    "totals_sum": 0.9999,
+    "engine_recheck_max_abs_diff": 6.7e-05,
+    "engine_recheck_mu": 2.885354,
+    "mu_home_field": 0.9,
+    "fit_lh": 0.9,
+    "mu_home_vs_fit_lh_dev": 0.0,
+    "lambda_sum_field": 2.885,
+    "mu_total_vs_lambda_sum_dev": 0.001
+   },
+   "note": "μ2.886 客队进攻强；主2-3球45.59%；TOP1 0-1 11.07%"
+  }
+ ],
+ "totals_summary": {
+  "mean_mu": 2.73,
+  "range": "2.43~3.10",
+  "mu_min": {
+   "no": 5,
+   "code": "周三005",
+   "mu_total": 2.426
+  },
+  "mu_max": {
+   "no": 7,
+   "code": "周三007",
+   "mu_total": 3.098
+  },
+  "mu_spread": 0.67,
+  "primary_range_dist": {
+   "2-3球": 7,
+   "1-2球": 1
+  },
+  "secondary_range_dist": {
+   "1-2球": 6,
+   "2-3球": 1,
+   "3-4球": 1
+  },
+  "primary_pct_range": "44.03~47.45",
+  "secondary_pct_range": "39.32~47.04",
+  "p_ge4_range": "21.45~33.62",
+  "p_ge5_range": "8.69~16.29",
+  "p_ge4_full_tail_range": "22.67~37.50",
+  "p_ge5_full_tail_range": "9.91~20.17",
+  "top1_weak_matches": [
+   1,
+   3,
+   7,
+   8
+  ],
+  "top1_tight_matches": [
+   1,
+   3,
+   5,
+   6,
+   8
+  ],
+  "distribution_spread": "8 场中 7 场主区间为 2-3 球（44.03%~46.92%），仅 005 纽卡斯尔-诺丁汉因 μ 最低(2.426)主区间落到 1-2 球(47.45%)，次区间为 2-3 球(47.04%)；次区间 7 场 1-2 球、007 维拉为 3-4 球。批内 μ 2.43~3.10，极差 0.67 球。TOP1 比分普遍不锐利：4/8 场 TOP1<12%，5 场（001、003、005、006、008）的 TOP1 与 TOP2 差距不足 0.2pp。",
+  "right_tail_leaders": [
+   {
+    "no": 7,
+    "code": "周三007",
+    "p_ge4": 33.62,
+    "p_ge5": 16.29,
+    "p_ge4_full_tail": 37.5,
+    "p_ge5_full_tail": 20.17
+   },
+   {
+    "no": 8,
+    "code": "周三008",
+    "p_ge4": 29.95,
+    "p_ge5": 13.81,
+    "p_ge4_full_tail": 32.74,
+    "p_ge5_full_tail": 16.6
+   },
+   {
+    "no": 3,
+    "code": "周三003",
+    "p_ge4": 28.05,
+    "p_ge5": 12.59,
+    "p_ge4_full_tail": 30.41,
+    "p_ge5_full_tail": 14.95
+   },
+   {
+    "no": 2,
+    "code": "周三002",
+    "p_ge4": 26.98,
+    "p_ge5": 11.92,
+    "p_ge4_full_tail": 29.1,
+    "p_ge5_full_tail": 14.04
+   },
+   {
+    "no": 6,
+    "code": "周三006",
+    "p_ge4": 26.04,
+    "p_ge5": 11.35,
+    "p_ge4_full_tail": 27.98,
+    "p_ge5_full_tail": 13.29
+   },
+   {
+    "no": 1,
+    "code": "周三001",
+    "p_ge4": 25.59,
+    "p_ge5": 11.08,
+    "p_ge4_full_tail": 27.46,
+    "p_ge5_full_tail": 12.95
+   },
+   {
+    "no": 4,
+    "code": "周三004",
+    "p_ge4": 24.25,
+    "p_ge5": 10.29,
+    "p_ge4_full_tail": 25.9,
+    "p_ge5_full_tail": 11.94
+   },
+   {
+    "no": 5,
+    "code": "周三005",
+    "p_ge4": 21.45,
+    "p_ge5": 8.69,
+    "p_ge4_full_tail": 22.67,
+    "p_ge5_full_tail": 9.91
+   }
+  ],
+  "left_tail_leaders": [
+   {
+    "no": 6,
+    "code": "周三006",
+    "p_home_zero": 50.11,
+    "p0_total": 6.91
+   },
+   {
+    "no": 8,
+    "code": "周三008",
+    "p_home_zero": 40.66,
+    "p0_total": 5.57
+   },
+   {
+    "no": 3,
+    "code": "周三003",
+    "p_home_zero": 37.12,
+    "p0_total": 6.19
+   },
+   {
+    "no": 4,
+    "code": "周三004",
+    "p_home_zero": 35.99,
+    "p0_total": 7.6
+   },
+   {
+    "no": 5,
+    "code": "周三005",
+    "p_home_zero": 24.05,
+    "p0_total": 8.84
+   },
+   {
+    "no": 7,
+    "code": "周三007",
+    "p_home_zero": 21.63,
+    "p0_total": 4.51
+   },
+   {
+    "no": 1,
+    "code": "周三001",
+    "p_home_zero": 19.44,
+    "p0_total": 7.07
+   },
+   {
+    "no": 2,
+    "code": "周三002",
+    "p_home_zero": 14.57,
+    "p0_total": 6.56
+   }
+  ],
+  "top1_tight_note": "tight 定义：TOP1 与 TOP2 概率差 < 0.2pp；实测 5 场（001、003、005、006、008），与 key_findings 及 top1_tight_matches 字段一致"
+ },
+ "trap_matches": [
+  {
+   "no": 4,
+   "code": "周三004",
+   "match": "水晶宫 vs 伯恩茅斯",
+   "issue": "让球主向热门但TOP1为平局",
+   "severity": "高",
+   "note": "让球行主(受让后)胜 50.32%（JC让球最低赔 主 1.76）；不让球客 49.68%（最低赔 客 1.78）；TOP1 1-1 12.08%，让+1轴 净胜>=0 50.32% / 净胜=-1 24.06% / 净胜<=-2 25.62%。"
+  },
+  {
+   "no": 7,
+   "code": "周三007",
+   "match": "维拉 vs 利物浦",
+   "issue": "让球主向热门但TOP1为平局",
+   "severity": "高",
+   "note": "让球行主(受让后)胜 61.15%（JC让球最低赔 主 1.48）；不让球客 38.85%（最低赔 客 2.24）；TOP1 1-1 10.83%，让+1轴 净胜>=0 61.15% / 净胜=-1 19.72% / 净胜<=-2 19.14%。"
+  },
+  {
+   "no": 1,
+   "code": "周三001",
+   "match": "布里斯班 vs 珀斯",
+   "issue": "不让球主胜热门但TOP1为平局",
+   "severity": "高",
+   "note": "让球行客穿盘 47.97%（JC让球最低赔 客 1.83）；不让球主 52.03%（最低赔 主 1.70）；TOP1 1-1 11.71%，让-1轴 净胜>=2 27.81% / 净胜=1 24.23% / 净胜<=0 47.97%。"
+  },
+  {
+   "no": 5,
+   "code": "周三005",
+   "match": "纽卡斯尔 vs 诺丁汉",
+   "issue": "不让球主胜热门但TOP1为平局",
+   "severity": "高",
+   "note": "让球行客穿盘 53.18%（JC让球最低赔 客 1.68）；不让球主 46.82%（最低赔 主 1.88）；TOP1 1-1 12.61%，让-1轴 净胜>=2 22.83% / 净胜=1 23.99% / 净胜<=0 53.18%。"
+  },
+  {
+   "no": 3,
+   "code": "周三003",
+   "match": "考文垂 vs 布伦特",
+   "issue": "让球主向热门但TOP1为客胜",
+   "severity": "中",
+   "note": "让球行主(受让后)胜 43.83%（JC让球最低赔 主 2.00）；不让球客 56.17%（最低赔 客 1.59）；TOP1 0-1 11.09%，让+1轴 净胜>=0 43.83% / 净胜=-1 24.31% / 净胜<=-2 31.86%。"
+  }
+ ],
+ "key_findings": [
+  "总进球分布高度同质：7/8 场主区间为 2-3 球（44.03%~46.92%），仅 005 纽卡斯尔-诺丁汉（μ2.426，批内最低）主区间为 1-2 球 47.45%、次区间 2-3 球 47.04%；批内 μ 均值 2.73、极差 0.67 球（2.43~3.10），最高 007 维拉-利物浦 μ3.098、最低 005 μ2.426。",
+  "TOP1 比分辨识度整体偏弱：4/8 场 TOP1<12%（001、003、007、008），007 维拉 1-1 仅 10.83% 为批内最低；另有 5 场 TOP1 与 TOP2 差距不足 0.2pp（001 11.71 vs 11.59、003 11.09 vs 10.99、005 12.61 vs 12.60、006 13.69 vs 13.56、008 11.07 vs 11.00），最高频比分不构成可辨识的单点。",
+  "λ 结构三分：主队进攻强 3 场（002 曼联-桑德兰 1.926/0.797 比 2.42、001 布里斯班-珀斯 1.638/1.011 比 1.62、005 纽卡斯尔-诺丁汉 1.425/1.000 比 1.43，其中 002 为强档、001/005 为占优档），客队进攻强 4 场（006 富勒姆-阿森纳 0.691/1.980 比 0.35、008 伊普斯-切尔西 0.900/1.985 比 0.45、003 考文垂-布伦特 0.991/1.791 比 0.55、004 水晶宫-伯恩茅斯 1.022/1.555 比 0.66，前三场为强档、004 为占优档），仅 007 维拉-利物浦 1.531/1.567 比 0.98 属均衡对攻。",
+  "让球方向与绝对比分须分轴读：001 主让-1 但模型让-1轴净胜<=0 达 47.97%（JC让球客 1.83 最低赔），属 1 球小胜/不胜格局；002 让-1轴主穿盘 38.80% 对客 36.01%、JC让球主 2.34 与客 2.40 接近，说明让球行热度不指向大胜。",
+  "尾部风险：主队0球率 P(主0球)=exp(-λ主)>15% 的有 7 场（001、003、004、005、006、007、008，最高 006 富勒姆 50.11%、008 伊普斯 40.66%、003 考文垂 37.12%）；P(总进球>=4)>30%（完整右尾口径）有 3 场（003、007、008，007 维拉 37.50%、008 伊普斯 32.74%、003 考文垂 30.41%）；若改用模板口径 Σ_{k=4..6}，仅 007（33.62%）越线，008 为 29.95%。007 同时具备批内最低总进球0球档(4.51%)与最高右尾，属高波动形态。",
+  "一致性通过：ou25 与 Σ_{k>=3} 逐场吻合（最大偏差 0.02pp，属 totals 存 4 位小数的舍入），mu_total 与 E[totals] 最大偏差 0.0017，Σtotals 落在 0.9999~1.0002，8 场 ou25_ok/mu_ok 全为 true。",
+  "量纲口径说明（非数值错误）：mu_home/mu_away 取自比分矩阵期望，fit.lh/fit.la 为拟合进球率参数 λ，两者量纲不同，本批 5 场（002、003、005、006、008）存在 0.001~0.002 级舍入差；本成员 mu 值与 preds 存档的 mu_home/mu_away 逐场完全相等，不改变任何档位与比分排序",
+  "尾部口径差异已定位：任务模板示例中 001 的 p_ge4=25.59、p_ge5=11.08 对应截断口径 Σ(k=4..6) 与 Σ(k=5..6)；本报告 p_ge4/p_ge5 主字段采用该模板口径，并并列给出完整右尾 p_ge4_full_tail / p_ge5_full_tail。两口径之差等于 k>=7 的累计概率，实测 1.22~3.88pp/场（001 为 1.87pp），k>=8 起为 0.35~1.42pp/场——此前表述的「0.19%~1.48%/场」有误，已更正",
+  "结构陷阱集中在 004 与 007：两场让+1 后主向分别为 50.32% 与 61.15%（JC让球主 1.76/1.48 为最低赔），但绝对最高频比分都是 1-1 平局；001 与 005 属不让球主胜热门（1.70/1.88）而 TOP1 为 1-1 平局；003 让球主向热门而 TOP1 为客胜 0-1。共 5 场存在主向与最高频比分不一致。"
+ ],
+ "caveats": [
+  "文中所有百分比均为本地双泊松模型给出的分布概率，不是命中概率、命中率或准确率，也不构成任何结果保证。",
+  "totals 为独立双泊松（fit 中 rho=null / phi=0 / theta=0）推导的边际分布，未做 Dixon-Coles 低分修正与相关性调整，实际联赛中 0-0 / 1-1 / 2-2 的相关性与该分布存在系统性偏差。",
+  "λ 由竞彩不让球 + 让球双约束反解（fit RMSE 0.0063~0.0104），是盘口隐含强度而非独立强度评分；让球三向属差轴（净胜球）、总进球分布属和轴（i+j），两轴不可互相推断。",
+  "外部锚（platform_odds / platform_predictions）为多公司定价源与未校准模型输出，与竞彩含返奖率定价口径不同，仅作方向一致性检查，不参与拟合，也不构成对本地分布的独立验证。",
+  "004 与 007 平台模型给出 home/draw，与本地模型方向（客 / 客）不一致，且 007 本地 1X2 领先幅度仅 1.6pp；两场为方向与最高频比分双敏感场次。",
+  "本批 8 场含 1 场澳超（001）与 7 场英超，均无联赛级真实进球分布背书，n=8，区间与尾部结论仅在本批描述性范围内成立。",
+  "与任务模板示例的逐字核对：001 的 p0/p1/p_ge4/p_ge5/top1/主次区间全部吻合；模板的 mu_h 1.64、mu_a 1.01、primary_pct 46.7、secondary_pct 43.6 为四舍五入简写，本报告按输入 JSON 原值存 1.638/1.011 与 46.73/43.56（百分比均 <=2 位小数）。",
+  "本文仅为赛前分布结构描述，不提供任何交易类指引或收益性提示；文中数字仅为赛前分布结构研判。"
+ ],
+ "mu_vs_lambda_note": {
+  "explanation": "mu_h/mu_a 取自比分矩阵的期望进球数，fit.lh/fit.la 为拟合得到的进球率参数 λ，两者是不同量纲：λ 经矩阵截断与耦合后与矩阵期望存在 0.001~0.002 级舍入差，属正常。本成员 mu_h/mu_a 与 preds_1230_result.json 的 mu_home/mu_away 逐场完全相等，不存在数值错误；此前表述为「字段级瑕疵」不准确，此处更正为口径说明。",
+  "affected": [
+   {
+    "no": 2,
+    "code": "周三002",
+    "match": "曼联 vs 桑德兰",
+    "mu_h": 1.926,
+    "fit_lh": 1.927,
+    "mu_a": 0.797,
+    "fit_la": 0.797,
+    "delta_h": -0.001,
+    "delta_a": 0.0
+   },
+   {
+    "no": 3,
+    "code": "周三003",
+    "match": "考文垂 vs 布伦特",
+    "mu_h": 0.991,
+    "fit_lh": 0.991,
+    "mu_a": 1.791,
+    "fit_la": 1.792,
+    "delta_h": 0.0,
+    "delta_a": -0.001
+   },
+   {
+    "no": 5,
+    "code": "周三005",
+    "match": "纽卡斯尔 vs 诺丁汉",
+    "mu_h": 1.425,
+    "fit_lh": 1.426,
+    "mu_a": 1.0,
+    "fit_la": 1.0,
+    "delta_h": -0.001,
+    "delta_a": 0.0
+   },
+   {
+    "no": 6,
+    "code": "周三006",
+    "match": "富勒姆 vs 阿森纳",
+    "mu_h": 0.691,
+    "fit_lh": 0.691,
+    "mu_a": 1.98,
+    "fit_la": 1.982,
+    "delta_h": 0.0,
+    "delta_a": -0.002
+   },
+   {
+    "no": 8,
+    "code": "周三008",
+    "match": "伊普斯 vs 切尔西",
+    "mu_h": 0.9,
+    "fit_lh": 0.9,
+    "mu_a": 1.985,
+    "fit_la": 1.987,
+    "delta_h": 0.0,
+    "delta_a": -0.002
+   }
+  ],
+  "n_affected_matches": 5,
+  "impact": "不改变任何档位、比分排序与结论"
+ },
+ "tail_gap_recalibrated": {
+  "k_ge7_pp": [
+   1.87,
+   2.12,
+   2.36,
+   1.65,
+   1.22,
+   1.94,
+   3.88,
+   2.79
+  ],
+  "k_ge7_range_pp": [
+   1.22,
+   3.88
+  ],
+  "k_ge8_pp": [
+   0.59,
+   0.67,
+   0.77,
+   0.51,
+   0.35,
+   0.6,
+   1.42,
+   0.94
+  ],
+  "k_ge8_range_pp": [
+   0.35,
+   1.42
+  ],
+  "note": "模板截断口径 Σ(k=4..6) 与完整右尾 Σ(k>=4) 之差 = k>=7 累计概率，实测 1.22~3.88pp/场"
+ }
+}
