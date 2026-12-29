@@ -1,0 +1,1550 @@
+{
+ "generated_at": "2026-12-29T14:59:12",
+ "member_role": "冷门猎手 · 多源背离识别 / 冷门基率对照 / 高风险场次清单（成员产出，不带品牌署名）",
+ "batch": "2026-12-29 周二16场竞彩赛前研判 · Phase 2 并行取证",
+ "data_sources": [
+  "data/matches_1229.json",
+  "data/preds_1229_result.json",
+  "snapshot_1229/external_anchor_1229.json",
+  "snapshot_1229/platform_predictions.json 及 _p2/_p3/_p4.json",
+  "snapshot_1229/platform_odds.json 及 _p2/_p3/_p4.json",
+  "snapshot_1229/platform_capability.json",
+  "snapshot_1229/platform_kpi.json",
+  "snapshot_1229/platform_leagues.json",
+  "snapshot_1229/platform_leaderboard.json",
+  "../football_tools/review_1220_result.json",
+  "../football_tools/review_1228_result.json",
+  "../football_tools/review_1228_diag.json"
+ ],
+ "base_rate": {
+  "definition": "冷门口径统一为「主队未取胜」（平局或客胜）；与「预测客胜正确」严格分列，不做混算",
+  "pools": {
+   "review_1220": {
+    "n": 15,
+    "home_not_win": "8/15 = 53.3%",
+    "away_win": "4/15 = 26.7%",
+    "draw": "4/15 = 26.7%",
+    "blind_home_baseline": "7/15",
+    "upset_high_group": "4/4 主队未取胜",
+    "level": "观察级（n<30）"
+   },
+   "review_1228": {
+    "n": 4,
+    "home_not_win": "3/4 = 75.0%",
+    "away_win": "1/4 = 25.0%",
+    "draw": "2/4 = 50.0%",
+    "blind_home_baseline": "1/4",
+    "upset_high_group": "1/1 主队未取胜",
+    "fisher_high_vs_rest_p": 1.0,
+    "level": "观察级（n<30）"
+   },
+   "review_merged": {
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "fisher_high_vs_rest_two_sided": 0.0445,
+    "note": "p=0.0445 为 n=19 观察级描述量；分组含赛后归因痕迹、未做多重比较校正，12-28 单批 p=1.0 且低风险组 5/10 主队未取胜，不构成风险信号有效性证据，不声称冷门可预测"
+   },
+   "platform_global": {
+    "blind_home_pct": 43.1,
+    "n": 7341,
+    "implied_home_not_win_pct": 56.9,
+    "primary_hit_rate": 54.0,
+    "primary_n": 7341,
+    "league_count": 103,
+    "note": "平台历史主推命中率口径，非本地引擎命中率；大样本仅作比例参照，不外推为本批单场概率"
+   },
+   "league_layer": {
+    "英格兰冠军联赛": {
+     "layer": "短板层首位",
+     "hit": 47.5,
+     "n": 891,
+     "wilson_lower": 44.2,
+     "gap_self_pp": -6.5,
+     "recoverable": 58.2,
+     "batch_share": "11/16 = 68.8%",
+     "usage": "结构性风险口径显式披露；属平台历史主推命中率分层，不得由联赛命中率推导单场冷门"
+    },
+    "英格兰超级联赛": {
+     "layer": "优势层第9条",
+     "hit": 54.3,
+     "n": 901,
+     "wilson_lower": 51.0,
+     "batch_share": "2/16 = 12.5%",
+     "usage": "英超有联赛级优势层背书；但本批出场 张郃·英超/马超·英超 不在榜前10，联赛层证据不下沉为单场模型可信度",
+     "wilson_lower_excess_pp": 7.9
+    },
+    "葡超/澳超": {
+     "layer": "无联赛级背书且不在 leagues 50条清单",
+     "batch_share": "3/16 = 18.75%",
+     "usage": "仅作证据厚度说明，不作为风险升档依据"
+    },
+    "leaderboard_note": "platform raw.score 与 Wilson 下界 10/10 完全相等（榜单已按下界收缩排序）；榜前10 settled 30~90 全属小样本、收缩 9.95~17.60pp，不作单场模型可信度背书"
+   },
+   "deep_board": {
+    "n": 3,
+    "codes": [
+     "周日012(主胜1.24)",
+     "周日005(主胜1.25)",
+     "周一002(客胜1.51)"
+    ],
+    "nohcap_direction_correct": "2/3",
+    "home_not_win": "1/3",
+    "level": "观察级（n<30，无统计分辨力）",
+    "usage": "仅用于本批 006/007/012/014 等深盘场次的替代观察方向，不作穿透率结论"
+   }
+  },
+  "risk_group_effectiveness": {
+   "高": {
+    "n": 5,
+    "home_not_win": "5/5",
+    "away_win": "2/5"
+   },
+   "中": {
+    "n": 4,
+    "home_not_win": "1/4",
+    "away_win": "0/4"
+   },
+   "低": {
+    "n": 10,
+    "home_not_win": "5/10",
+    "away_win": "3/10"
+   },
+   "note": "高风险组主队未取胜 5/5 不等于预测客胜正确 5/5（仅2/5）；低风险组同样出现 5/10 主队未取胜，12-28 批次已记 Fisher p=1.0 无统计分辨力"
+  },
+  "lift_multiple": null,
+  "lift_note": "不给出量化提升倍数：本批无干净多源方向对立、历史高风险组 n=5(<30) 且分组无统计分辨力，不具备估计条件；按铁律以基率为准，禁止为凑数硬造冷门",
+  "caliber": "所有历史命中率带 n 与盲选基准；n<30 一律观察级；平台历史命中率≠本地引擎命中率"
+ },
+ "summary": {
+  "n_matches": 16,
+  "risk_counts": {
+   "高": 5,
+   "中": 8,
+   "低": 3
+  },
+  "high_codes": [
+   "周二001",
+   "周二003",
+   "周二005",
+   "周二011",
+   "周二015"
+  ],
+  "medium_codes": [
+   "周二002",
+   "周二004",
+   "周二008",
+   "周二009",
+   "周二010",
+   "周二012",
+   "周二013",
+   "周二014"
+  ],
+  "low_codes": [
+   "周二006",
+   "周二007",
+   "周二016"
+  ],
+  "clean_multi_source_direction_opposition": 0,
+  "multi_source_finding": "5 场有外部多公司欧指（001/003/006/009/016）direction_agree 全为 True，最大偏离 0.41~3.8pp 属水位/返奖口径幅度差；6 场平台标签不含本地引擎方向者，自带三向简单倒数归一主向 6/6 与本地一致。故本批不存在干净的多源方向对立，只有「标签口径待核」与「让球行/不让球行格局张力」。",
+  "caliber_pending_6": {
+   "codes": [
+    "周二001",
+    "周二003",
+    "周二004",
+    "周二005",
+    "周二009",
+    "周二015"
+   ],
+   "n_predictions": 10,
+   "note": "逐条显式保留、不掩盖也不升格；10 条全部为双选标签（单选12条、双选10条覆盖16场），双选覆盖率天然高于单选，不得与本地单选并列。6 场归一主向与本地引擎方向全部一致，故属标签口径待核，不是多源方向对立（12-28 批次同类教训）。",
+   "risk_relation": "其中 001/003/005/015 为高风险、004/009 为中风险，风险等级由 C1-C3 结构因子决定，C4 口径标志不参与升档"
+  },
+  "structural_disclosure": {
+   "英冠占比": "11/16 = 68.8%",
+   "英冠层级": "短板层首位 47.5%(n=891, Wilson 44.2, 缺口-6.5pp, 可挽回58.2场)",
+   "英超": "有联赛级优势层背书 54.3%(n=901, Wilson 51.0, 下界超额+7.9pp)；出场模型不在榜前10，联赛层证据不下沉为单场模型可信度",
+   "葡超澳超": "无联赛级背书且不在 leagues 50条清单",
+   "check": "高风险 5 场中英冠 3 场(60.0%)，低于英冠占比 68.8%，说明分级未把联赛结构系统性升档；不得由联赛命中率推导单场冷门，也不得据此声称本批冷门可预测",
+   "capability_ref": "capability(min_n=30)：分层联赛49、画像样本8639、优势层10条覆盖7398场(85.6%)、观察层16、短板层7条/1662场、可挽回112.9场"
+  },
+  "board_tension_overview": {
+   "hcap_marked": "-1×9、+1×7",
+   "direction_trial": "16/16 让球方向试算与图中一致，RMSE 0.0058~0.0103、hcap_gap 0.0426~0.0674",
+   "minus1": "9 场 -1 盘中 7 场让后客向 P1[2] 高于主向 P1[0]（+44.6/+37.9/+34.3/+34.2/+19.8/+17.6/+9.7pp，对应 001/005/011/008/013/002/016）；另 006(-23.9pp)、007(-3.1pp) 两场主向仍较高；反超幅度≥15pp 为 6 场",
+   "plus1": "7 场 +1 盘让球行主项为受让方定价、非主队方向信号；按竞彩让球行去水 P1 层统一：012(主37.4/客38.3，客向略高 0.9pp) 与 014(主38.8/客36.1，主向略高约 2.8pp) 三向最接近，003(+20.4pp)、015(+24.6pp) 为受让定价主向显著压过不让球客向。model_hcap 与 P1 为两层口径、数值不可混用",
+   "technical_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信；37组互校与663断言仅升格工程正确性，同源赔率复算不构成独立验证",
+   "layer_caliber": "model_hcap 输出层与 P1（竞彩让球行 Shin 去水）层是两层口径、数值不可混用：012 的 36.3/38.8 与 014 的 38.2/36.9 属 model_hcap，012 的 37.4/38.3 与 014 的 38.8/36.1 属 P1；本清单让球行主向/客向与反超/接近幅度统一取 P1 层，lead_pp 与 1X2 三向取本地引擎 model_1x2 层，平台三向简单倒数归一只作标签口径核对。经 eu-1229 结算口径校验一致。"
+  },
+  "one_line_conclusion": "本期高风险场次 5 场（周二001/003/005/011/015），中 8 场、低 3 场；无干净多源方向对立，6 场标签口径待核全部保留不升格；历史冷门基率 57.9%(n=19，观察级)，不给量化提升倍数、不声称冷门可预测。",
+  "confidence": "⚠️ 观察级（历史对照池 n=19 <30；本批 16 场为赛前研判，不含赛果验证）",
+  "compliance": "全文未使用任何行业敏感术语与交易类表述，未出现命中能力、表现优劣或确定性断言；冷门为概率抬升口径，不是「一定爆冷」；所有风险等级仅作观察优先级排序。"
+ },
+ "per_match": [
+  {
+   "no": 1,
+   "code": "周二001",
+   "league": "澳超",
+   "home": "墨胜利",
+   "away": "惠灵顿",
+   "home_rank": 8,
+   "away_rank": 2,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    39.5,
+    26.6,
+    33.8
+   ],
+   "lead_pp": 5.7,
+   "mu_total": 2.549,
+   "model_hcap_pct": [
+    18.0,
+    21.5,
+    60.5
+   ],
+   "risk_level": "高",
+   "divergence_strength": "强",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": true,
+    "C2_tight_1x2_lt15pp": true,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": true
+   },
+   "n_structure_factors": 4,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "排名8vs2逆向（客队更靠前）却标 -1 主让；1X2 39.5/26.6/33.8 仅差5.7pp为全批次浅；让-1后客向61.9%反超主向17.3%（+44.6pp，全批最大；P1 层），两行方向相反。3条平台 away/draw 双选标签不含本地「主」，但其自带三向简单倒数归一主向41.0%仍为主、与本地一致，属标签口径待核而非干净的多源方向对立。澳超无联赛级背书且不在 leagues 50条清单。与12-20周日006（掷币盘+让-1后客61%）同构。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": 44.6,
+    "desc": "-1 让后客向 61.9% vs 主向 17.3%（差 +44.6pp）",
+    "hcap_gap": 0.0496,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后客向反超（全批最大）"
+   },
+   "platform_label_caliber": {
+    "status": "标签口径待核（表观不含本地方向）",
+    "n_predictions": 3,
+    "predict_types": [
+     "away/draw"
+    ],
+    "selection_type": "双选",
+    "simple_inverse_norm_pct": [
+     41.0,
+     27.0,
+     32.0
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "双选天然覆盖率高于单选，不与本地引擎单选并列；归一主向为平台自带三向简单倒数归一（非 Shin 去水口径），仅用于标签口径核对"
+   },
+   "external_odds": {
+    "n_records": 4,
+    "n_companies": 4,
+    "direction_agree": true,
+    "max_abs_pp_vs_jc": 1.27,
+    "note": "有覆盖场次 direction_agree 全为 True，偏离属水位/返奖口径幅度差，非方向对立；无覆盖场次仅作证据厚度说明"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "让-1后客向61.9%(P1)与不让球主向41.0%(P0)的两行格局在官方临场盘是否维持",
+    "3条 away/draw 双选标签与归一主向41.0%(主)的口径是否收敛；双选覆盖率不与本地单选并列",
+    "4家欧系指数 fair 与竞彩 fair 最大仅1.27pp且方向一致，观察是否出现幅度扩张",
+    "μ2.549 下的 2-3球总进球带与 1-1/1-0 尾部覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 2,
+   "code": "周二002",
+   "league": "英冠",
+   "home": "雷克斯",
+   "away": "布莱克本",
+   "home_rank": 10,
+   "away_rank": 15,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    55.4,
+    26.7,
+    18.0
+   ],
+   "lead_pp": 28.7,
+   "mu_total": 2.169,
+   "model_hcap_pct": [
+    28.4,
+    27.0,
+    44.6
+   ],
+   "risk_level": "中",
+   "divergence_strength": "中",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 1,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "排名10vs15同向、不让球主向55.4%高出28.7pp，格局不胶着；但让-1后客向45.5%反超主向27.8%（+17.6pp；P1 层），两行方向相反；hcap_gap 0.06739 为全批最高（拟合层候选楼层区分度技术量）。无外部多公司欧指覆盖，证据厚度薄；平台单条 home 单选与本地一致。属英冠短板层结构场次，但不得由联赛命中率推导本场冷门。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": 17.6,
+    "desc": "-1 让后客向 45.5% vs 主向 27.8%（差 +17.6pp）",
+    "hcap_gap": 0.06739,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后客向反超（中等幅度）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 1,
+    "predict_types": [
+     "home"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     53.4,
+     26.1,
+     20.5
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "让-1客向45.5%与主向27.8%的两行差是否随临场盘收敛",
+    "单条 home 标签是否新增平台方向记录（单选口径，不与双选覆盖率并列）",
+    "hcap_gap 全批最高仅作候选楼层区分度，不作市场态度或方向置信",
+    "μ2.169 全批次低，观察低总进球带与 0-0/闷平尾部"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 3,
+   "code": "周二003",
+   "league": "葡超",
+   "home": "卡萨皮亚",
+   "away": "法马利康",
+   "home_rank": 16,
+   "away_rank": 10,
+   "hcap_marked": 1,
+   "local_direction": "客",
+   "local_1x2_pct": [
+    30.6,
+    29.7,
+    39.8
+   ],
+   "lead_pp": 9.2,
+   "mu_total": 2.115,
+   "model_hcap_pct": [
+    60.2,
+    23.1,
+    16.7
+   ],
+   "risk_level": "高",
+   "divergence_strength": "强",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": true,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": true
+   },
+   "n_structure_factors": 3,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "三向30.6/29.7/39.8 仅差9.2pp为全批次胶着、μ2.115 全批最低；+1 让球行主1.5为受让方定价（非主队方向信号），+1后主向61.1%压过不让球客向40.8%（+20.4pp；P1 对 P0 层），两行方向相反。2条 home/draw 双选标签不含本地「客」，但归一主向40.0%为客、与本地一致，属标签口径待核。2家欧系指数 fair 与竞彩 fair 最大偏离3.73pp、direction_agree 为 True，属幅度差非方向对立；葡超无联赛级背书且不在 leagues 50条清单。",
+   "board_tension": {
+    "type": "plus1_receiving_price",
+    "vs_nohcap_away_pp": 20.4,
+    "hcap_home_away_pp": 45.1,
+    "desc": "+1 让球行主向 61.1% / 客向 16.0%（差 +45.1pp），与不让球客向 40.8% 差 +20.4pp；让球行主项为受让方定价、非主队方向信号",
+    "hcap_gap": 0.06453,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "+1 受让定价主向压过不让球客向"
+   },
+   "platform_label_caliber": {
+    "status": "标签口径待核（表观不含本地方向）",
+    "n_predictions": 2,
+    "predict_types": [
+     "home/draw"
+    ],
+    "selection_type": "双选",
+    "simple_inverse_norm_pct": [
+     31.7,
+     28.3,
+     40.0
+    ],
+    "norm_primary": "away",
+    "norm_agree_local": true,
+    "note": "双选天然覆盖率高于单选，不与本地引擎单选并列；归一主向为平台自带三向简单倒数归一（非 Shin 去水口径），仅用于标签口径核对"
+   },
+   "external_odds": {
+    "n_records": 2,
+    "n_companies": 2,
+    "direction_agree": true,
+    "max_abs_pp_vs_jc": 3.73,
+    "note": "有覆盖场次 direction_agree 全为 True，偏离属水位/返奖口径幅度差，非方向对立；无覆盖场次仅作证据厚度说明"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "+1受让定价主向61.1%(P1)与不让球客向40.8%(P0)的两行张力是否收敛",
+    "home/draw 双选标签与归一主向(客40.0%)口径是否收敛",
+    "2家欧指 3.73pp 幅度偏离是否收敛（方向一致性已成立）",
+    "μ2.115 全批最低，观察 0-0/1-1 与 1-2球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 4,
+   "code": "周二004",
+   "league": "英超",
+   "home": "赫尔城",
+   "away": "利兹联",
+   "home_rank": 9,
+   "away_rank": 6,
+   "hcap_marked": 1,
+   "local_direction": "客",
+   "local_1x2_pct": [
+    20.8,
+    28.1,
+    51.0
+   ],
+   "lead_pp": 22.9,
+   "mu_total": 2.104,
+   "model_hcap_pct": [
+    49.0,
+    26.4,
+    24.6
+   ],
+   "risk_level": "中",
+   "divergence_strength": "中",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": false,
+    "C4_label_caliber_pending": true
+   },
+   "n_structure_factors": 1,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "不让球客向51.0%高出22.9pp、排名9vs6同向，结构不胶着；2条 home/draw 双选标签不含本地「客」，但归一主向54.3%为客与本地一致，属标签口径待核、不升格为方向对立。+1 让球行主1.8为受让方定价、+1后主向50.3%，与不让球客向52.5%几乎等幅（差-2.2pp；P1 对 P0 层），两行定价方向相反。英超有联赛级优势层背书（英格兰超级联赛54.3%，n=901，Wilson下界51.0%，下界超额+7.9pp），但出场 张郃·英超/马超·英超 不在榜前10，联赛层证据不下沉为单场模型可信度；无外部欧指覆盖。",
+   "board_tension": {
+    "type": "plus1_receiving_price",
+    "vs_nohcap_away_pp": -2.2,
+    "hcap_home_away_pp": 26.6,
+    "desc": "+1 让球行主向 50.3% / 客向 23.8%（差 +26.6pp），与不让球客向 52.5% 差 -2.2pp；让球行主项为受让方定价、非主队方向信号",
+    "hcap_gap": 0.06174,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "+1 受让定价与不让球客向近乎等幅"
+   },
+   "platform_label_caliber": {
+    "status": "标签口径待核（表观不含本地方向）",
+    "n_predictions": 2,
+    "predict_types": [
+     "home/draw"
+    ],
+    "selection_type": "双选",
+    "simple_inverse_norm_pct": [
+     19.6,
+     26.1,
+     54.3
+    ],
+    "norm_primary": "away",
+    "norm_agree_local": true,
+    "note": "双选天然覆盖率高于单选，不与本地引擎单选并列；归一主向为平台自带三向简单倒数归一（非 Shin 去水口径），仅用于标签口径核对"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "+1受让定价主1.8 与不让球客胜1.73 两行是否由官方临场盘修正",
+    "home/draw 双选标签与归一主向(客54.3%)口径是否收敛",
+    "图中「单」标注与双盘口口径核对（图中标注口径，不参与拟合）",
+    "μ2.104 全批最低，观察低总进球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 5,
+   "code": "周二005",
+   "league": "英冠",
+   "home": "伯恩利",
+   "away": "林肯城",
+   "home_rank": 23,
+   "away_rank": 19,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    43.3,
+    27.2,
+    29.5
+   ],
+   "lead_pp": 13.8,
+   "mu_total": 2.416,
+   "model_hcap_pct": [
+    20.2,
+    23.1,
+    56.7
+   ],
+   "risk_level": "高",
+   "divergence_strength": "强",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": true,
+    "C2_tight_1x2_lt15pp": true,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": true
+   },
+   "n_structure_factors": 4,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "排名23vs19逆向（客队更靠前）却标 -1 主让，lead13.8pp偏胶着；让-1后客向57.8%反超主向19.9%（+37.9pp；P1 层）。1条 away/draw 双选标签不含本地「主」，但归一主向42.5%为主与本地一致，属标签口径待核。无外部欧指覆盖；英冠短板层结构。与12-20周日003/周日008（客队排名更前却主让-1、判高风险）同构。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": 37.9,
+    "desc": "-1 让后客向 57.8% vs 主向 19.9%（差 +37.9pp）",
+    "hcap_gap": 0.05875,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后客向反超（大幅）"
+   },
+   "platform_label_caliber": {
+    "status": "标签口径待核（表观不含本地方向）",
+    "n_predictions": 1,
+    "predict_types": [
+     "away/draw"
+    ],
+    "selection_type": "双选",
+    "simple_inverse_norm_pct": [
+     42.5,
+     27.9,
+     29.6
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "双选天然覆盖率高于单选，不与本地引擎单选并列；归一主向为平台自带三向简单倒数归一（非 Shin 去水口径），仅用于标签口径核对"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "排名逆向与 -1 主让标注在官方临场盘是否修正",
+    "让-1客向57.8%(P1)与不让球主向44.3%(P0)的两行差是否收敛",
+    "away/draw 双选标签与归一主向(主42.5%)口径是否收敛",
+    "μ2.416 中低位，观察 2-3球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 6,
+   "code": "周二006",
+   "league": "英冠",
+   "home": "米堡",
+   "away": "博尔顿",
+   "home_rank": 1,
+   "away_rank": 13,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    73.8,
+    16.1,
+    10.2
+   ],
+   "lead_pp": 57.7,
+   "mu_total": 3.255,
+   "model_hcap_pct": [
+    51.4,
+    22.4,
+    26.2
+   ],
+   "risk_level": "低",
+   "divergence_strength": "弱",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": false,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 0,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "主胜1.24为全批最短、1X2 73.8/16.1/10.2 高出57.7pp全批最大、排名1vs13同向，让-1后主向50.9%仍最热（客27.0%；P1 层，主向较高 -23.9pp），结构最清晰；24条/24家外部欧指覆盖全批最厚且 direction_agree 为 True（最大偏离3.45pp属水位/返奖口径幅度差）；平台单条 home 与本地一致；hcap_gap 0.04257 全批最低（技术量）。不列为高风险；仅作深盘穿透观察。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": -23.9,
+    "desc": "-1 让后客向 27.0% vs 主向 50.9%（差 -23.9pp）",
+    "hcap_gap": 0.04257,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后主向仍最热（优势由73.8%收窄至51.4%）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 1,
+    "predict_types": [
+     "home"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     68.8,
+     17.8,
+     13.4
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 24,
+    "n_companies": 24,
+    "direction_agree": true,
+    "max_abs_pp_vs_jc": 3.45,
+    "note": "有覆盖场次 direction_agree 全为 True，偏离属水位/返奖口径幅度差，非方向对立；无覆盖场次仅作证据厚度说明"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "深盘穿透：让-1后主向50.9%是否随临场盘收窄（历史超短盘池 n=3 观察级：不让球方向2/3正确、主队未取胜1/3，无统计分辨力）",
+    "24家欧指 fair 与竞彩 fair 的3.45pp幅度差是否收敛",
+    "μ3.255 全批最高，观察 4+球尾部与总进球带",
+    "hcap_gap 全批最低仅作候选楼层区分度"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 7,
+   "code": "周二007",
+   "league": "英冠",
+   "home": "诺维奇",
+   "away": "查尔顿",
+   "home_rank": 11,
+   "away_rank": 17,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    64.8,
+    20.9,
+    14.3
+   ],
+   "lead_pp": 43.8,
+   "mu_total": 2.731,
+   "model_hcap_pct": [
+    39.6,
+    25.2,
+    35.2
+   ],
+   "risk_level": "低",
+   "divergence_strength": "弱",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": false,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 0,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "主向64.8%高出43.8pp、排名11vs17同向；让-1后主向39.0%仍略高于客35.9%（差3.1pp；P1 层，为 -1 盘中主向较高的 2 场之一），格局清晰；平台单条 home 与本地一致；无外部欧指覆盖。不列为高风险；让后主/客接近属需观察的弱张力。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": -3.1,
+    "desc": "-1 让后客向 35.9% vs 主向 39.0%（差 -3.1pp）",
+    "hcap_gap": 0.05454,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后主/客接近（主略高）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 1,
+    "predict_types": [
+     "home"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     63.0,
+     21.0,
+     16.1
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "让-1行主2.28/客2.46 定价接近、去水 P1 主39.0%/客35.9%（差3.1pp）的格局是否分化",
+    "无外部欧指覆盖，观察临场是否新增多公司定价",
+    "μ2.731 中高位，观察 3-4球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 8,
+   "code": "周二008",
+   "league": "英冠",
+   "home": "斯旺西",
+   "away": "女王巡游",
+   "home_rank": 6,
+   "away_rank": 12,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    45.2,
+    26.1,
+    28.7
+   ],
+   "lead_pp": 16.5,
+   "mu_total": 2.561,
+   "model_hcap_pct": [
+    22.1,
+    23.1,
+    54.8
+   ],
+   "risk_level": "中",
+   "divergence_strength": "中",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 1,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "排名6vs12同向、不让球主向45.2%高出16.5pp；但让-1后客向55.9%反超主向21.7%（+34.2pp；P1 层），两行方向相反。2条平台 home 单选与本地一致，不构成方向对立；无外部欧指覆盖；英冠短板层结构。与12-20周日010/周日014（让-1主22~27/客50~56、判中风险）同构，故不升格为高。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": 34.2,
+    "desc": "-1 让后客向 55.9% vs 主向 21.7%（差 +34.2pp）",
+    "hcap_gap": 0.05685,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后客向反超（大幅）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 2,
+    "predict_types": [
+     "home"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     41.7,
+     26.8,
+     31.5
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "让-1客向55.9%(P1)与不让球主向46.2%(P0)的两行张力是否收敛",
+    "2条 home 单选标签是否随临场盘变化（单选不与双选覆盖率并列）",
+    "hcap_gap 0.05685 仅作技术量，不作方向置信",
+    "μ2.561 中位，观察 2-3球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 9,
+   "code": "周二009",
+   "league": "英冠",
+   "home": "德比郡",
+   "away": "谢菲联",
+   "home_rank": 21,
+   "away_rank": 9,
+   "hcap_marked": 1,
+   "local_direction": "客",
+   "local_1x2_pct": [
+    26.0,
+    28.7,
+    45.3
+   ],
+   "lead_pp": 16.6,
+   "mu_total": 2.163,
+   "model_hcap_pct": [
+    54.7,
+    24.7,
+    20.7
+   ],
+   "risk_level": "中",
+   "divergence_strength": "中",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": false,
+    "C4_label_caliber_pending": true
+   },
+   "n_structure_factors": 1,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "不让球客向45.3%高出16.6pp、排名21vs9同向；+1 让球行主1.64为受让方定价、+1后主向55.6%压过不让球客向46.2%（+9.3pp；P1 对 P0 层）。1条 home/draw 双选标签不含本地「客」，但归一主向42.3%为客与本地一致，属标签口径待核、不升格。24条欧指覆盖厚，fair 与竞彩 fair 最大偏离3.8pp为全批最大且 direction_agree 为 True（幅度差非方向对立）；hcap_gap 0.06624 次高（技术量）。",
+   "board_tension": {
+    "type": "plus1_receiving_price",
+    "vs_nohcap_away_pp": 9.3,
+    "hcap_home_away_pp": 35.4,
+    "desc": "+1 让球行主向 55.6% / 客向 20.2%（差 +35.4pp），与不让球客向 46.2% 差 +9.3pp；让球行主项为受让方定价、非主队方向信号",
+    "hcap_gap": 0.06624,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "+1 受让定价主向略压过不让球客向"
+   },
+   "platform_label_caliber": {
+    "status": "标签口径待核（表观不含本地方向）",
+    "n_predictions": 1,
+    "predict_types": [
+     "home/draw"
+    ],
+    "selection_type": "双选",
+    "simple_inverse_norm_pct": [
+     29.5,
+     28.2,
+     42.3
+    ],
+    "norm_primary": "away",
+    "norm_agree_local": true,
+    "note": "双选天然覆盖率高于单选，不与本地引擎单选并列；归一主向为平台自带三向简单倒数归一（非 Shin 去水口径），仅用于标签口径核对"
+   },
+   "external_odds": {
+    "n_records": 24,
+    "n_companies": 24,
+    "direction_agree": true,
+    "max_abs_pp_vs_jc": 3.8,
+    "note": "有覆盖场次 direction_agree 全为 True，偏离属水位/返奖口径幅度差，非方向对立；无覆盖场次仅作证据厚度说明"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "home/draw 双选标签与归一主向(客42.3%)口径是否收敛",
+    "24家欧指 3.8pp 幅度偏离是否收敛",
+    "+1受让定价主向55.6%(P1)与不让球客向46.2%(P0)的两行差",
+    "μ2.163 低位，观察 1-2球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 10,
+   "code": "周二010",
+   "league": "英冠",
+   "home": "布城",
+   "away": "斯托克城",
+   "home_rank": 22,
+   "away_rank": 4,
+   "hcap_marked": 1,
+   "local_direction": "客",
+   "local_1x2_pct": [
+    28.1,
+    28.8,
+    43.1
+   ],
+   "lead_pp": 14.3,
+   "mu_total": 2.19,
+   "model_hcap_pct": [
+    56.9,
+    23.9,
+    19.2
+   ],
+   "risk_level": "中",
+   "divergence_strength": "中",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": true,
+    "C3_board_tension": false,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 1,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "三向28.1/28.8/43.1 仅14.3pp、平项28.8%接近客向，格局偏胶着；+1 让球行主1.58为受让方定价、+1后主向57.8%压过不让球客向44.0%（+13.8pp；P1 对 P0 层）。平台单条 away 与本地一致；无外部欧指覆盖；英冠短板层结构。",
+   "board_tension": {
+    "type": "plus1_receiving_price",
+    "vs_nohcap_away_pp": 13.8,
+    "hcap_home_away_pp": 39.1,
+    "desc": "+1 让球行主向 57.8% / 客向 18.7%（差 +39.1pp），与不让球客向 44.0% 差 +13.8pp；让球行主项为受让方定价、非主队方向信号",
+    "hcap_gap": 0.06483,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "+1 受让定价主向压过不让球客向（中等幅度）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 1,
+    "predict_types": [
+     "away"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     31.1,
+     28.3,
+     40.6
+    ],
+    "norm_primary": "away",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "平项28.8%与客向43.1%的接近度是否分化",
+    "+1受让定价两行差是否收敛",
+    "单条 away 标签与临场新增平台记录",
+    "μ2.19 低位，观察 1-2球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 11,
+   "code": "周二011",
+   "league": "英冠",
+   "home": "米尔沃尔",
+   "away": "朴次茅斯",
+   "home_rank": 18,
+   "away_rank": 14,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    45.9,
+    28.6,
+    25.5
+   ],
+   "lead_pp": 17.2,
+   "mu_total": 2.167,
+   "model_hcap_pct": [
+    21.1,
+    24.8,
+    54.1
+   ],
+   "risk_level": "高",
+   "divergence_strength": "强",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": true,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 2,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "排名18vs14（客队更靠前）却标 -1 主让，属逆向；不让球主向45.9%仅高出17.2pp；让-1后客向55.2%反超主向20.9%（+34.3pp；P1 层），两行方向相反。平台单条 home 含本地方向，不存在标签口径问题；无外部欧指覆盖；英冠短板层结构。与12-20周日003/周日008 排名逆向判高风险同构。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": 34.3,
+    "desc": "-1 让后客向 55.2% vs 主向 20.9%（差 +34.3pp）",
+    "hcap_gap": 0.06483,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后客向反超（大幅）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 1,
+    "predict_types": [
+     "home"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     45.7,
+     27.9,
+     26.4
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "排名逆向与 -1 主让标注的官方临场盘核对",
+    "让-1客向55.2%(P1)与不让球主向46.7%(P0)的两行差",
+    "无外部欧指覆盖下是否新增多公司定价",
+    "μ2.167 低位，观察 1-2球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 12,
+   "code": "周二012",
+   "league": "英冠",
+   "home": "沃特福德",
+   "away": "伍尔弗",
+   "home_rank": 20,
+   "away_rank": 2,
+   "hcap_marked": 1,
+   "local_direction": "客",
+   "local_1x2_pct": [
+    15.2,
+    21.1,
+    63.7
+   ],
+   "lead_pp": 42.6,
+   "mu_total": 2.774,
+   "model_hcap_pct": [
+    36.3,
+    24.9,
+    38.8
+   ],
+   "risk_level": "中",
+   "divergence_strength": "中",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 1,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "客胜1.42、1X2 15.2/21.1/63.7 高出42.6pp、排名20vs2同向，不让球格局清晰；但 +1 让球行2.37/3.50/2.32 三向接近，去水 P1 主向37.4%与客向38.3%仅差0.9pp（客向略高），即深热客向在受让盘被压平、P1 主向与 P0 不让球客向64.7%落差-27.3pp（36.3/38.8 属 model_hcap 层，不与此处混算）。平台单条 away 与本地一致，其 confidence 3.0 为全批最低（平台未校准输出，不作本地结论置信度）；无外部欧指覆盖。属深盘+受让定价张力，中风险。",
+   "board_tension": {
+    "type": "plus1_receiving_price",
+    "vs_nohcap_away_pp": -27.3,
+    "hcap_home_away_pp": -0.9,
+    "desc": "+1 让球行主向 37.4% / 客向 38.3%（差 -0.9pp），与不让球客向 64.7% 差 -27.3pp；让球行主项为受让方定价、非主队方向信号",
+    "hcap_gap": 0.05172,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "+1 让球行三向接近（客向略反超，深盘被压平）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 1,
+    "predict_types": [
+     "away"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     16.1,
+     21.4,
+     62.5
+    ],
+    "norm_primary": "away",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "+1让球行主/客 0.9pp 接近格局是否分化（本批被点名的 +1 受让定价张力）",
+    "P1 让球行主向37.4%与 P0 不让球客向64.7%的 -27.3pp 落差",
+    "平台 confidence 3.0 不作本地置信度，观察临场标签是否更新",
+    "μ2.774 中高位，观察 3球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 13,
+   "code": "周二013",
+   "league": "英冠",
+   "home": "伯明翰",
+   "away": "加的夫城",
+   "home_rank": 5,
+   "away_rank": 16,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    52.3,
+    22.6,
+    25.1
+   ],
+   "lead_pp": 27.2,
+   "mu_total": 3.102,
+   "model_hcap_pct": [
+    29.7,
+    22.6,
+    47.7
+   ],
+   "risk_level": "中",
+   "divergence_strength": "中",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 1,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "不让球主向52.3%高出27.2pp、排名5vs16同向；但让-1后客向48.6%反超主向28.8%（+19.8pp；P1 层），且 μ3.102 为全批次高，深盘尾部与让球行张力并存。平台单条 home 含本地方向；无外部欧指覆盖。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": 19.8,
+    "desc": "-1 让后客向 48.6% vs 主向 28.8%（差 +19.8pp）",
+    "hcap_gap": 0.04964,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后客向反超（中等幅度）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 1,
+    "predict_types": [
+     "home"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     51.2,
+     23.5,
+     25.3
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "让-1客向48.6%与主向28.8%的两行差是否收敛",
+    "μ3.102 次高，观察 4+球尾部与总进球带",
+    "hcap_gap 0.04964 仅作技术量",
+    "临场多公司定价是否补齐"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 14,
+   "code": "周二014",
+   "league": "英超",
+   "home": "埃弗顿",
+   "away": "曼城",
+   "home_rank": 14,
+   "away_rank": 2,
+   "hcap_marked": 1,
+   "local_direction": "客",
+   "local_1x2_pct": [
+    16.5,
+    21.7,
+    61.8
+   ],
+   "lead_pp": 40.1,
+   "mu_total": 2.773,
+   "model_hcap_pct": [
+    38.2,
+    24.9,
+    36.9
+   ],
+   "risk_level": "中",
+   "divergence_strength": "中",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 1,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "客胜1.46、1X2 16.5/21.7/61.8 高出40.1pp、排名14vs2同向，不让球格局清晰；但 +1 让球行2.29/3.40/2.45 三向接近，去水 P1 主向38.8%与客向36.1%仅差2.8pp（受让方主向略高），深热客向在受让盘被压平、P1 主向与 P0 不让球客向62.8%落差-24.0pp（38.2/36.9 属 model_hcap 层，不与此处混算）。2条 away 单选与本地一致。英超有联赛级优势层背书（英格兰超级联赛54.3%，n=901，Wilson下界51.0%，下界超额+7.9pp），但出场 张郃·英超/马超·英超 不在榜前10，联赛层证据不下沉为单场模型可信度；无外部欧指覆盖。属深盘+受让定价张力，中风险。",
+   "board_tension": {
+    "type": "plus1_receiving_price",
+    "vs_nohcap_away_pp": -24.0,
+    "hcap_home_away_pp": 2.8,
+    "desc": "+1 让球行主向 38.8% / 客向 36.1%（差 +2.8pp），与不让球客向 62.8% 差 -24.0pp；让球行主项为受让方定价、非主队方向信号",
+    "hcap_gap": 0.05392,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "+1 让球行三向接近（受让方主向略高，深盘被压平）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 2,
+    "predict_types": [
+     "away"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     20.3,
+     23.5,
+     56.2
+    ],
+    "norm_primary": "away",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "+1让球行主/客 2.8pp 接近格局是否分化（本批被点名的 +1 受让定价张力）",
+    "P1 让球行主向38.8%与 P0 不让球客向62.8%的 -24.0pp 落差",
+    "2条 away 单选标签与临场盘一致性",
+    "μ2.773 中高位，观察 3球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 15,
+   "code": "周二015",
+   "league": "英冠",
+   "home": "南安普敦",
+   "away": "西汉姆联",
+   "home_rank": 8,
+   "away_rank": 7,
+   "hcap_marked": 1,
+   "local_direction": "客",
+   "local_1x2_pct": [
+    36.0,
+    26.1,
+    37.9
+   ],
+   "lead_pp": 1.8,
+   "mu_total": 2.651,
+   "model_hcap_pct": [
+    62.1,
+    20.7,
+    17.2
+   ],
+   "risk_level": "高",
+   "divergence_strength": "强",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": true,
+    "C2_tight_1x2_lt15pp": true,
+    "C3_board_tension": true,
+    "C4_label_caliber_pending": true
+   },
+   "n_structure_factors": 4,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "1X2 36.0/26.1/37.9 为全批最胶着（lead仅1.8pp）、排名8vs7接近、μ2.651；+1 让球行主1.45为受让方定价、+1后主向63.3%压过不让球客向38.7%（+24.6pp；P1 对 P0 层），两行方向相反，与12-20周日015（掷币盘lead2.3pp、+1受让后主64%、判高风险）几乎同构。1条 home/draw 双选标签不含本地「客」，但归一主向38.4%为客与本地一致，属标签口径待核、不升格为方向对立。无外部欧指覆盖；英冠短板层结构。",
+   "board_tension": {
+    "type": "plus1_receiving_price",
+    "vs_nohcap_away_pp": 24.6,
+    "hcap_home_away_pp": 46.1,
+    "desc": "+1 让球行主向 63.3% / 客向 17.2%（差 +46.1pp），与不让球客向 38.7% 差 +24.6pp；让球行主项为受让方定价、非主队方向信号",
+    "hcap_gap": 0.05211,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "+1 受让定价主向压过不让球客向（大幅）"
+   },
+   "platform_label_caliber": {
+    "status": "标签口径待核（表观不含本地方向）",
+    "n_predictions": 1,
+    "predict_types": [
+     "home/draw"
+    ],
+    "selection_type": "双选",
+    "simple_inverse_norm_pct": [
+     36.3,
+     25.3,
+     38.4
+    ],
+    "norm_primary": "away",
+    "norm_agree_local": true,
+    "note": "双选天然覆盖率高于单选，不与本地引擎单选并列；归一主向为平台自带三向简单倒数归一（非 Shin 去水口径），仅用于标签口径核对"
+   },
+   "external_odds": {
+    "n_records": 0,
+    "n_companies": 0,
+    "direction_agree": null,
+    "max_abs_pp_vs_jc": null,
+    "note": "本场无外部多公司欧指覆盖，仅作证据厚度说明，不作方向判断"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "三向36/26/38 是否随官方临场盘分化（lead1.8pp 全批最浅）",
+    "+1受让定价主1.45 与不让球2.5/3.3/2.3 的两行张力",
+    "home/draw 双选标签与归一主向(客38.4%)口径是否收敛，不与本地单选并列",
+    "μ2.651 中位，观察 2-3球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  },
+  {
+   "no": 16,
+   "code": "周二016",
+   "league": "葡超",
+   "home": "本菲卡",
+   "away": "里斯本",
+   "home_rank": 2,
+   "away_rank": 3,
+   "hcap_marked": -1,
+   "local_direction": "主",
+   "local_1x2_pct": [
+    58.1,
+    22.7,
+    19.2
+   ],
+   "lead_pp": 35.4,
+   "mu_total": 2.777,
+   "model_hcap_pct": [
+    33.5,
+    24.6,
+    41.9
+   ],
+   "risk_level": "低",
+   "divergence_strength": "弱",
+   "structure_factors": {
+    "C1_rank_price_inverse_or_close": false,
+    "C2_tight_1x2_lt15pp": false,
+    "C3_board_tension": false,
+    "C4_label_caliber_pending": false
+   },
+   "n_structure_factors": 0,
+   "grading_rule": "结构因子 C1-C3 命中≥3，或命中≥2且含C3(让球格局张力)→高；命中1项或仅C4(标签口径待核)→中；0项且无C4→低。C4 口径标志不单独升档、不升格为方向对立；风险等级不由联赛层级决定",
+   "natural_reason": "不让球主向58.1%高出35.4pp、排名2vs3接近的强强对话；让-1后客向42.6%略反超主向33.0%（+9.7pp，未达15pp判据阈值；P1 层）。1条平台 home 单选与本地一致；5条外部欧指 fair 与竞彩 fair 最大偏离仅0.41pp为全批最小且 direction_agree 为 True（同源口径互校，不构成独立验证）；葡超无联赛级背书且不在 leagues 50条清单。",
+   "board_tension": {
+    "type": "minus1_away_overtake",
+    "gap_pp": 9.7,
+    "desc": "-1 让后客向 42.6% vs 主向 33.0%（差 +9.7pp）",
+    "hcap_gap": 0.05663,
+    "hcap_gap_caliber": "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信",
+    "pattern": "-1 让后客向弱反超（未达判据阈值）"
+   },
+   "platform_label_caliber": {
+    "status": "标签含本地引擎方向",
+    "n_predictions": 1,
+    "predict_types": [
+     "home"
+    ],
+    "selection_type": "单选",
+    "simple_inverse_norm_pct": [
+     55.8,
+     23.0,
+     21.2
+    ],
+    "norm_primary": "home",
+    "norm_agree_local": true,
+    "note": "单选/双选覆盖率不与本地引擎单选并列"
+   },
+   "external_odds": {
+    "n_records": 5,
+    "n_companies": 5,
+    "direction_agree": true,
+    "max_abs_pp_vs_jc": 0.41,
+    "note": "有覆盖场次 direction_agree 全为 True，偏离属水位/返奖口径幅度差，非方向对立；无覆盖场次仅作证据厚度说明"
+   },
+   "base_rate": {
+    "pool": "12-20(n=15)+12-28(n=4) 赛后复盘合并池",
+    "n": 19,
+    "home_not_win": "11/19 = 57.9%",
+    "away_win": "5/19 = 26.3%",
+    "draw": "6/19 = 31.6%",
+    "level": "观察级（n<30，一律不作命中率外推或能力结论）",
+    "global_ref": "平台历史池盲选主胜基准43.1%(n=7341) 对应主队未取胜56.9%；属平台主推命中率口径的历史比例，非本地引擎命中率、非本批单场概率",
+    "risk_group_ref": "同判据历史高风险组5/5主队未取胜，中低组6/14；合并Fisher双边p=0.0445但12-28单批p=1.0、低风险组5/10主队未取胜，无统计分辨力",
+    "lift_multiple": null,
+    "lift_note": "不计算冷门概率提升倍数：历史高风险组 n=5(<30)、分组含赛后归因痕迹且未做多重比较校正，不具备估计条件；按「无基率不谈冷门」铁律以基率为准，不硬造冷门、不声称冷门可预测"
+   },
+   "alternative_observation": [
+    "让-1行主2.66/客2.10 的 +9.7pp 弱反超是否扩大",
+    "5家欧指 0.41pp 高一致性是否维持（同源口径互校，不作独立验证）",
+    "排名2vs3接近下的临场定价变化",
+    "μ2.777 中高位，观察 3球带覆盖"
+   ],
+   "distinction_note": "历史基率口径为「主队未取胜」（平局或客胜），严格不等于「预测客胜正确」：合并池高组5场主队未取胜中仅2场客胜(40%)；高风险判据为定价/结构不稳，不是客胜方向信号，不得做事后选择偏差美化"
+  }
+ ],
+ "caliber_boundaries": [
+  "无基率不谈冷门：每场对照均带历史基率与样本量（合并复盘池 n=19、平台历史池 n=7341、英冠层 n=891、英超层 n=901），n<30 一律观察级。",
+  "「主队未取胜」与「预测客胜正确」严格分列：历史高风险组 5/5 主队未取胜中仅 2/5 为客胜，不得做事后选择偏差美化，也不得把高风险判据反读为客胜方向信号。",
+  "平台历史命中率（主推54.0% n=7341、英超61.5% n=135、英冠47.5% n=891）≠本地引擎命中率；盲选主胜基准43.1% 仅作历史比例参照。",
+  "英超口径按 team-lead 更正：英格兰超级联赛 54.3%(n=901, Wilson 下界51.0%, 下界超额+7.9pp) 确在优势层内；本批出场 张郃·英超/马超·英超 不在榜前10，联赛层证据不下沉为单场模型可信度。葡超/澳超无联赛级背书且不在 leagues 50条清单；英冠属短板层首位、本批11/16。不得沿用派单旧口径（英超联赛级背书归属的早期表述）。",
+  "英冠短板层与本批联赛结构仅按基率口径作结构性风险披露，不得由联赛命中率推导单场冷门，也不得据此声称本批冷门可预测。",
+  "6 场标签口径待核（001/003/004/005/009/015）逐条保留、不掩盖也不升格；10 条双选标签天然覆盖率高于单选，不与本地单选并列；自带三向简单倒数归一为标签口径核对量，非 Shin 去水口径。",
+  "欧系指数为三向十进制赔率含各自水位，与竞彩含返奖率定价不同口径，仅作方向一致性检查，不等于同概率，也不构成对本地结论的独立验证；池内含与竞彩标准三向一致的同源记录，不宣称完全独立。平台 confidence 为未校准输出，不作本地结论置信度。",
+  "hcap_gap 属拟合层候选楼层区分度（技术量），不等于市场方向置信；让-1后客向反超与 +1 受让定价属格局张力描述，不作市场态度或降温升温判断。",
+  "风险等级与背离强度为「观察优先级排序」，不是冷门概率提升倍数；若背离信号与基率方向冲突，以基率为准（本批合并池 Fisher 描述量 p=0.0445 但 12-28 单批 p=1.0、低风险组 5/10 主队未取胜，无统计分辨力）。",
+  "本批 16 场为赛前研判，未含赛果，不做事后回测或命中归因；冷门是概率抬升口径，不是「一定爆冷」。",
+  "三层定价口径分列、层间不混算：竞彩不让球去水 P0、竞彩让球行 Shin 去水 P1、本地引擎输出 model_1x2/model_hcap；本清单「让球行主向/客向」与反超/接近幅度统一取 P1 层，lead_pp 与 1X2 三向取 model_1x2 层，平台三向简单倒数归一只作标签口径核对。已按 eu-1229 结算口径校验修正 -1 盘计数为 7 场（另 006、007 主向仍较高，P1 层 -23.9pp / -3.1pp），并统一 012/014 到 P1 层；风险等级与 5/8/3 分布不变。",
+  "model_hcap 与竞彩让球行 Shin 去水 P1 属两层口径，数值不可混用；012/014 的三向接近结论一律以 P1 层判读。"
+ ]
+}

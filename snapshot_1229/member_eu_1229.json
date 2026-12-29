@@ -1,0 +1,697 @@
+{
+ "role": "欧亚指数分析师（Phase 2 并行取证）",
+ "scope": "欧亚指数方向与口径校验",
+ "batch_date": "2026-12-29",
+ "n_matches": 16,
+ "data_basis": [
+  "data/matches_1229.json",
+  "data/preds_1229_result.json",
+  "snapshot_1229/external_anchor_1229.json",
+  "data/skill_crosscheck_1229.json",
+  "snapshot_1229/platform_odds*.json（4页原始快照复核）",
+  "snapshot_1229/platform_predictions*.json（4页原始快照复核）"
+ ],
+ "core_caliber": {
+  "principle": "只从指数的变化里读市场态度，不看绝对值、看方向与速度；本批无同公司时序迁移序列，故 16/16 场只能作静态格局判读，任何趋势、降温、升温、临场迁移表述均不成立。",
+  "eu_vs_asian": "欧系指数为三向十进制赔率、含各自水位；竞彩不让球/让球为含返奖率的结算行定价；两者不同口径，欧系与亚系不可混算。本次判读只做「跨源方向同向检查」。",
+  "devig": "竞彩三向与多公司三向指数均经 Shin 去水归一后比较排序；37 组同源赔率复算（32 组竞彩盘口 + 5 组多公司三向指数锚）最大偏差 5e-07，仅属工程互校层，不构成独立数据源对结论的验证。",
+  "baselines": {
+   "random_three_way": "33%（三向随机基准）",
+   "platform_main_pick_hit_rate": "54.0%（n=7341），盲选主胜基准 43.1%",
+   "platform_full_hit_rate": "65.8%（n=9590）",
+   "platform_epl_hit_rate": "61.5%（n=135；平台 KPI 口径，与 capability.strong 第9条 英格兰超级联赛 54.3%（n=901）不同来源不同样本，不混算）",
+   "disclaimer": "以上为平台历史口径，不等于本地引擎命中率，不得升格本批 16 场结论；本批 16 场本身 n<30，统计层面全部为观察级。"
+  }
+ },
+ "per_match": [
+  {
+   "no": 1,
+   "code": "周二001",
+   "league": "澳超",
+   "match": "墨胜利 vs 惠灵顿",
+   "hcap_marked": -1,
+   "jc_p0": [2.18, 3.3, 2.65],
+   "jc_ph": [4.67, 4.0, 1.48],
+   "jc_fair_p0_pct": [41.0, 25.9, 33.1],
+   "jc_fair_ph_pct": [17.3, 20.8, 61.9],
+   "market_direction": "主",
+   "direction_order": "主41.0>客33.1>平25.9",
+   "top_gap_pp": 7.9,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": {
+    "n_records": 4, "n_companies": 4,
+    "latest_company": "数据源I(英国)", "latest_odds": [2.32, 3.32, 2.78],
+    "eu_fair_pct": [39.9, 27.2, 32.9], "jc_fair_pct": [41.0, 25.9, 33.1],
+    "max_abs_pp_vs_jc": 1.27,
+    "jc_overround": 1.139104, "eu_overround": 1.091952, "overround_gap": 0.047152,
+    "direction_agree": true, "time_window_ms": 3.924, "n_same_source_records": 0,
+    "verdict": "三向排序同为 主>客>平，属跨源水位/返奖率差异下的方向同向（overround 差 0.047152、去水最大差 1.27pp），不得当作模型正确性的独立验证；4 条记录分属 4 家公司、时间窗仅 3.924ms，不构成时序迁移。"
+   },
+   "platform_pred": {
+    "n": 3, "types": ["away/draw"], "selection": "双选", "confidence_range": [4.0, 6.0],
+    "label_contains_model_direction": false,
+    "three_way": [2.3, 3.5, 2.95], "normalized_pct": [41.0, 27.0, 32.0],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "标签口径待核"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [4.67,4.0,1.48] 去水 17.3/20.8/61.9 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "低",
+   "sample_tier": "观察级",
+   "basis": "判据：4 家公司三向指数（n=4<30）去水排序与竞彩同向，但首位仅高出次席 7.9pp、三向接近，跨源 overround 差 0.047152 使绝对水位不可比；平台 3 条 away/draw 双选标签不含本地主向，而自带三向归一 41.0/27.0/32.0 主向最高且与本地一致，属标签口径待核而非方向对立。样本量：指数 4 条、平台预测 3 条，均<30，统计层面观察级。",
+   "flags": ["跨源方向同向（非独立验证）", "无同公司时序", "标签口径待核", "双选标签", "澳超无联赛级背书且不在 leagues 50 条清单", "观察级样本"]
+  },
+  {
+   "no": 2,
+   "code": "周二002",
+   "league": "英冠",
+   "match": "雷克斯 vs 布莱克本",
+   "hcap_marked": -1,
+   "jc_p0": [1.62, 3.28, 4.6],
+   "jc_ph": [3.1, 3.21, 1.98],
+   "jc_fair_p0_pct": [56.3, 26.1, 17.6],
+   "jc_fair_ph_pct": [27.8, 26.7, 45.5],
+   "market_direction": "主",
+   "direction_order": "主56.3>平26.1>客17.6",
+   "top_gap_pp": 30.2,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 1, "types": ["home"], "selection": "单选", "confidence_range": [4.0, 4.0],
+    "label_contains_model_direction": true,
+    "three_way": [1.81, 3.7, 4.7], "normalized_pct": [53.4, 26.1, 20.5],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [3.1,3.21,1.98] 去水 27.8/26.7/45.5 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅有 1 条 pending 单选标签（confidence 4.0，平台未校准输出）；可判读的只是竞彩双盘口静态去水格局 主56.3>平26.1>客17.6（首位高出次席 30.2pp），无任何指数变化序列。样本量：外部指数 0 条、平台预测 1 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 3,
+   "code": "周二003",
+   "league": "葡超",
+   "match": "卡萨皮亚 vs 法马利康",
+   "hcap_marked": 1,
+   "jc_p0": [2.88, 2.98, 2.19],
+   "jc_ph": [1.5, 3.68, 5.0],
+   "jc_fair_p0_pct": [30.2, 29.1, 40.8],
+   "jc_fair_ph_pct": [61.1, 22.9, 16.0],
+   "market_direction": "客",
+   "direction_order": "客40.8>主30.2>平29.1",
+   "top_gap_pp": 10.6,
+   "model_pick": "客",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": {
+    "n_records": 2, "n_companies": 2,
+    "latest_company": "数据源I(英国)", "latest_odds": [2.66, 3.07, 2.45],
+    "eu_fair_pct": [33.9, 29.0, 37.1], "jc_fair_pct": [30.2, 29.1, 40.8],
+    "max_abs_pp_vs_jc": 3.73,
+    "jc_overround": 1.139414, "eu_overround": 1.109836, "overround_gap": 0.029578,
+    "direction_agree": true, "time_window_ms": 1.392, "n_same_source_records": 0,
+    "verdict": "三向排序同为 客>主>平，属跨源水位/返奖率差异下的方向同向（overround 差 0.029578、去水最大差 3.73pp）；仅 2 家公司各 1 条、时间窗 1.392ms，样本极少且无时序。"
+   },
+   "platform_pred": {
+    "n": 2, "types": ["home/draw"], "selection": "双选", "confidence_range": [4.0, 5.0],
+    "label_contains_model_direction": false,
+    "three_way": [2.9, 3.25, 2.3], "normalized_pct": [31.7, 28.3, 40.0],
+    "normalized_pick": "客", "normalized_matches_model": true,
+    "caliber": "标签口径待核"
+   },
+   "hcap_caliber": {
+    "is_plus1": true, "meaning": "+1 为主受让定价，让球行结算口径为「主队+1」后的三向。",
+    "ph_low_home": 1.5, "ph_fair_home_pct": 61.1,
+    "not_home_direction_signal": true,
+    "note": "让球行主 1.5（去水 61.1%）是受让方定价，不是主队方向信号；不让球去水客向 40.8% 居首、本地引擎亦为客，若把 1.5 误读为主队方向将与不让球格局及引擎方向完全相反。"
+   },
+   "confidence": "低",
+   "sample_tier": "观察级",
+   "basis": "判据：2 家公司三向指数去水排序与竞彩同向（客>主>平），但 n=2 家、跨源 overround 差 0.029578、去水最大差 3.73pp，且平台 2 条 home/draw 双选标签不含本地客向、自带三向归一 31.7/28.3/40.0 客向最高且与本地一致，属标签口径待核；首位仅高出次席 10.6pp，格局中等。样本量：指数 2 条、平台预测 2 条，<30，观察级。",
+   "flags": ["跨源方向同向（非独立验证）", "无同公司时序", "+1主受让", "标签口径待核", "双选标签", "葡超无联赛级背书且不在 leagues 50 条清单", "观察级样本"]
+  },
+  {
+   "no": 4,
+   "code": "周二004",
+   "league": "英超",
+   "match": "赫尔城 vs 利兹联",
+   "hcap_marked": 1,
+   "jc_p0": [4.1, 3.15, 1.73],
+   "jc_ph": [1.8, 3.3, 3.56],
+   "jc_fair_p0_pct": [20.2, 27.3, 52.5],
+   "jc_fair_ph_pct": [50.3, 25.9, 23.8],
+   "market_direction": "客",
+   "direction_order": "客52.5>平27.3>主20.2",
+   "top_gap_pp": 25.2,
+   "model_pick": "客",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 2, "types": ["home/draw"], "selection": "双选", "confidence_range": [4.0, 5.0],
+    "label_contains_model_direction": false,
+    "three_way": [4.8, 3.6, 1.73], "normalized_pct": [19.6, 26.1, 54.3],
+    "normalized_pick": "客", "normalized_matches_model": true,
+    "caliber": "标签口径待核"
+   },
+   "hcap_caliber": {
+    "is_plus1": true, "meaning": "+1 为主受让定价，让球行结算口径为「主队+1」后的三向。",
+    "ph_low_home": 1.8, "ph_fair_home_pct": 50.3,
+    "not_home_direction_signal": true,
+    "note": "让球行主 1.8（去水 50.3%）是受让方定价，不是主队方向信号；不让球去水客向 52.5% 明显居首、本地引擎为客。"
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），只有 2 条 pending 双选标签 home/draw（confidence 4.0~5.0，平台未校准输出）；该标签不含本地客向，但自带三向 [4.8,3.6,1.73] 归一 19.6/26.1/54.3 客向最高与本地一致，属标签口径待核，非干净多源方向对立、不得升格为背离信号。可判读的仅为竞彩静态去水格局 客52.5>平27.3>主20.2（首位高出次席 25.2pp）。样本量：外部指数 0 条、平台预测 2 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "+1主受让", "标签口径待核", "双选标签", "英超有联赛级优势层背书（本批出场模型不在榜前10，联赛层不下沉单场）", "观察级样本"]
+  },
+  {
+   "no": 5,
+   "code": "周二005",
+   "league": "英冠",
+   "match": "伯恩利 vs 林肯城",
+   "hcap_marked": -1,
+   "jc_p0": [2.03, 3.2, 3.0],
+   "jc_ph": [4.15, 3.76, 1.58],
+   "jc_fair_p0_pct": [44.3, 26.9, 28.9],
+   "jc_fair_ph_pct": [19.9, 22.3, 57.8],
+   "market_direction": "主",
+   "direction_order": "主44.3>客28.9>平26.9",
+   "top_gap_pp": 15.4,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 1, "types": ["away/draw"], "selection": "双选", "confidence_range": [4.0, 4.0],
+    "label_contains_model_direction": false,
+    "three_way": [2.26, 3.45, 3.25], "normalized_pct": [42.5, 27.9, 29.6],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "标签口径待核"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [4.15,3.76,1.58] 去水 19.9/22.3/57.8 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 1 条 pending 双选标签 away/draw（confidence 4.0）；标签不含本地主向，但自带三向 [2.26,3.45,3.25] 归一 42.5/27.9/29.6 主向最高且与本地一致，属标签口径待核，不升格为背离信号。另需注意排名 23vs19 与不让球主向逆向，属排名口径与指数格局不同层，不作趋势判断。可判读的仅为竞彩静态去水格局 主44.3>客28.9>平26.9（首位高出次席 15.4pp）。样本量：外部指数 0 条、平台预测 1 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "标签口径待核", "双选标签", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 6,
+   "code": "周二006",
+   "league": "英冠",
+   "match": "米堡 vs 博尔顿",
+   "hcap_marked": -1,
+   "jc_p0": [1.24, 5.1, 7.3],
+   "jc_ph": [1.78, 3.8, 3.18],
+   "jc_fair_p0_pct": [74.6, 15.5, 9.9],
+   "jc_fair_ph_pct": [50.9, 22.1, 27.0],
+   "market_direction": "主",
+   "direction_order": "主74.6>平15.5>客9.9",
+   "top_gap_pp": 59.1,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": {
+    "n_records": 24, "n_companies": 24,
+    "latest_company": "数据源H(直布罗陀)", "latest_odds": [1.33, 5.0, 7.0],
+    "eu_fair_pct": [71.2, 17.2, 11.7], "jc_fair_pct": [74.6, 15.5, 9.9],
+    "max_abs_pp_vs_jc": 3.45,
+    "jc_overround": 1.139516, "eu_overround": 1.094737, "overround_gap": 0.044779,
+    "direction_agree": true, "time_window_ms": 0.0, "n_same_source_records": 1,
+    "verdict": "24 家公司去水排序同为 主>平>客，属跨源水位/返奖率差异下的方向同向（overround 差 0.044779、去水最大差 3.45pp），不得当作模型正确性的独立验证；24 条记录全部同一时间戳（窗口 0ms）、每公司仅 1 条，且池内含 1 条「竞*官方」[1.24,5.1,7.3] 与竞彩不让球三向完全一致，故不宣称完全独立源、不作趋势判断。"
+   },
+   "platform_pred": {
+    "n": 1, "types": ["home"], "selection": "单选", "confidence_range": [4.0, 4.0],
+    "label_contains_model_direction": true,
+    "three_way": [1.4, 5.4, 7.2], "normalized_pct": [68.8, 17.8, 13.4],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [1.78,3.8,3.18] 去水 50.9/22.1/27.0 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "中",
+   "sample_tier": "观察级",
+   "basis": "判据：24 家公司三向指数去水排序与竞彩同向（主>平>客），不让球首位高出次席 59.1pp 为本批最清晰的静态格局；跨源 overround 差 0.044779、去水最大差 3.45pp，说明差异来自水位/返奖率口径而非方向分歧。但 24 条同时间戳、每公司仅 1 条、无同公司迁移序列，且含 1 条同源「竞*官方」记录，因此只给静态格局可读性的「中」，不给「高」，不作任何趋势表述。样本量：指数 24 条（<30）、平台预测 1 条（<30），统计层面仍为观察级。",
+   "flags": ["跨源方向同向（非独立验证）", "池内含同源记录", "无同公司时序", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 7,
+   "code": "周二007",
+   "league": "英冠",
+   "match": "诺维奇 vs 查尔顿",
+   "hcap_marked": -1,
+   "jc_p0": [1.4, 4.1, 5.55],
+   "jc_ph": [2.28, 3.4, 2.46],
+   "jc_fair_p0_pct": [65.7, 20.2, 14.1],
+   "jc_fair_ph_pct": [39.0, 25.1, 35.9],
+   "market_direction": "主",
+   "direction_order": "主65.7>平20.2>客14.1",
+   "top_gap_pp": 45.6,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 1, "types": ["home"], "selection": "单选", "confidence_range": [5.0, 5.0],
+    "label_contains_model_direction": true,
+    "three_way": [1.53, 4.6, 6.0], "normalized_pct": [63.0, 21.0, 16.1],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [2.28,3.4,2.46] 去水 39.0/25.1/35.9 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 1 条 pending 单选标签 home（confidence 5.0，平台未校准输出）；可判读的只是竞彩静态去水格局 主65.7>平20.2>客14.1（首位高出次席 45.6pp），无指数变化序列。样本量：外部指数 0 条、平台预测 1 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 8,
+   "code": "周二008",
+   "league": "英冠",
+   "match": "斯旺西 vs 女王巡游",
+   "hcap_marked": -1,
+   "jc_p0": [1.95, 3.32, 3.07],
+   "jc_ph": [3.85, 3.75, 1.63],
+   "jc_fair_p0_pct": [46.2, 25.7, 28.1],
+   "jc_fair_ph_pct": [21.7, 22.4, 55.9],
+   "market_direction": "主",
+   "direction_order": "主46.2>客28.1>平25.7",
+   "top_gap_pp": 18.1,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 2, "types": ["home"], "selection": "单选", "confidence_range": [4.0, 5.0],
+    "label_contains_model_direction": true,
+    "three_way": [2.25, 3.5, 2.985], "normalized_pct": [41.7, 26.8, 31.5],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [3.85,3.75,1.63] 去水 21.7/22.4/55.9 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 2 条 pending 单选标签 home（confidence 4.0~5.0）；可判读的只是竞彩静态去水格局 主46.2>客28.1>平25.7（首位高出次席 18.1pp），无指数变化序列。样本量：外部指数 0 条、平台预测 2 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 9,
+   "code": "周二009",
+   "league": "英冠",
+   "match": "德比郡 vs 谢菲联",
+   "hcap_marked": 1,
+   "jc_p0": [3.35, 3.06, 1.95],
+   "jc_ph": [1.64, 3.5, 4.1],
+   "jc_fair_p0_pct": [25.5, 28.2, 46.2],
+   "jc_fair_ph_pct": [55.6, 24.2, 20.2],
+   "market_direction": "客",
+   "direction_order": "客46.2>平28.2>主25.5",
+   "top_gap_pp": 18.0,
+   "model_pick": "客",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": {
+    "n_records": 24, "n_companies": 24,
+    "latest_company": "数据源G", "latest_odds": [3.0, 3.05, 2.12],
+    "eu_fair_pct": [29.0, 28.5, 42.4], "jc_fair_pct": [25.5, 28.2, 46.2],
+    "max_abs_pp_vs_jc": 3.8,
+    "jc_overround": 1.138125, "eu_overround": 1.1329, "overround_gap": 0.005225,
+    "direction_agree": true, "time_window_ms": 0.0, "n_same_source_records": 1,
+    "verdict": "24 家公司去水排序同为 客>平>主，属跨源水位/返奖率差异下的方向同向（overround 仅差 0.005225、去水最大差 3.80pp 为本批最大），不得当作模型正确性的独立验证；24 条记录全部同一时间戳（窗口 0ms）、每公司仅 1 条，池内含 1 条「竞*官方」[3.35,3.06,1.95] 与竞彩不让球三向完全一致，故不宣称完全独立源、不作趋势判断。"
+   },
+   "platform_pred": {
+    "n": 1, "types": ["home/draw"], "selection": "双选", "confidence_range": [4.0, 4.0],
+    "label_contains_model_direction": false,
+    "three_way": [3.25, 3.4, 2.27], "normalized_pct": [29.5, 28.2, 42.3],
+    "normalized_pick": "客", "normalized_matches_model": true,
+    "caliber": "标签口径待核"
+   },
+   "hcap_caliber": {
+    "is_plus1": true, "meaning": "+1 为主受让定价，让球行结算口径为「主队+1」后的三向。",
+    "ph_low_home": 1.64, "ph_fair_home_pct": 55.6,
+    "not_home_direction_signal": true,
+    "note": "让球行主 1.64（去水 55.6%）是受让方定价，不是主队方向信号；不让球去水客向 46.2% 居首、本地引擎为客，24 家多公司三向去水亦为客向 42.4%。"
+   },
+   "confidence": "中",
+   "sample_tier": "观察级",
+   "basis": "判据：24 家公司三向指数去水排序与竞彩同向（客>平>主），不让球首位高出次席 18.0pp；跨源 overround 差 0.005225、去水最大差 3.80pp。但 24 条同时间戳、每公司仅 1 条、含 1 条同源「竞*官方」记录，无迁移序列；平台 1 条 home/draw 双选标签不含本地客向，而自带三向归一 29.5/28.2/42.3 客向最高与本地一致，属标签口径待核、不升格为背离信号。故只给静态格局可读性的「中」。样本量：指数 24 条（<30）、平台预测 1 条（<30），统计层面仍为观察级。",
+   "flags": ["跨源方向同向（非独立验证）", "池内含同源记录", "无同公司时序", "+1主受让", "标签口径待核", "双选标签", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 10,
+   "code": "周二010",
+   "league": "英冠",
+   "match": "布城 vs 斯托克城",
+   "hcap_marked": 1,
+   "jc_p0": [3.11, 3.05, 2.04],
+   "jc_ph": [1.58, 3.6, 4.38],
+   "jc_fair_p0_pct": [27.7, 28.3, 44.0],
+   "jc_fair_ph_pct": [57.8, 23.5, 18.7],
+   "market_direction": "客",
+   "direction_order": "客44.0>平28.3>主27.7",
+   "top_gap_pp": 15.7,
+   "model_pick": "客",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 1, "types": ["away"], "selection": "单选", "confidence_range": [4.0, 4.0],
+    "label_contains_model_direction": true,
+    "three_way": [3.1, 3.4, 2.37], "normalized_pct": [31.1, 28.3, 40.6],
+    "normalized_pick": "客", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": true, "meaning": "+1 为主受让定价，让球行结算口径为「主队+1」后的三向。",
+    "ph_low_home": 1.58, "ph_fair_home_pct": 57.8,
+    "not_home_direction_signal": true,
+    "note": "让球行主 1.58（去水 57.8%）是受让方定价，不是主队方向信号；不让球去水客向 44.0% 居首、本地引擎为客。"
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 1 条 pending 单选标签 away（confidence 4.0）；可判读的只是竞彩静态去水格局 客44.0>平28.3>主27.7（首位高出次席 15.7pp），无指数变化序列。样本量：外部指数 0 条、平台预测 1 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "+1主受让", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 11,
+   "code": "周二011",
+   "league": "英冠",
+   "match": "米尔沃尔 vs 朴次茅斯",
+   "hcap_marked": -1,
+   "jc_p0": [1.93, 3.04, 3.42],
+   "jc_ph": [3.98, 3.55, 1.65],
+   "jc_fair_p0_pct": [46.7, 28.4, 24.9],
+   "jc_fair_ph_pct": [20.9, 23.8, 55.2],
+   "market_direction": "主",
+   "direction_order": "主46.7>平28.4>客24.9",
+   "top_gap_pp": 18.3,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 1, "types": ["home"], "selection": "单选", "confidence_range": [4.0, 4.0],
+    "label_contains_model_direction": true,
+    "three_way": [2.11, 3.45, 3.65], "normalized_pct": [45.7, 27.9, 26.4],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [3.98,3.55,1.65] 去水 20.9/23.8/55.2 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 1 条 pending 单选标签 home（confidence 4.0）；排名 18vs14 与不让球主向逆向属不同口径层，不作趋势判断。可判读的只是竞彩静态去水格局 主46.7>平28.4>客24.9（首位高出次席 18.3pp）。样本量：外部指数 0 条、平台预测 1 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 12,
+   "code": "周二012",
+   "league": "英冠",
+   "match": "沃特福德 vs 伍尔弗",
+   "hcap_marked": 1,
+   "jc_p0": [5.4, 4.0, 1.42],
+   "jc_ph": [2.37, 3.5, 2.32],
+   "jc_fair_p0_pct": [14.5, 20.7, 64.7],
+   "jc_fair_ph_pct": [37.4, 24.3, 38.3],
+   "market_direction": "客",
+   "direction_order": "客64.7>平20.7>主14.5",
+   "top_gap_pp": 44.0,
+   "model_pick": "客",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 1, "types": ["away"], "selection": "单选", "confidence_range": [3.0, 3.0],
+    "label_contains_model_direction": true,
+    "three_way": [6.0, 4.5, 1.54], "normalized_pct": [16.1, 21.4, 62.5],
+    "normalized_pick": "客", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": true, "meaning": "+1 为主受让定价，让球行结算口径为「主队+1」后的三向。",
+    "ph_low_home": null, "ph_fair_home_pct": 37.4,
+    "not_home_direction_signal": true,
+    "note": "让球行 [2.37,3.5,2.32] 去水 37.4/24.3/38.3 三向接近，无低赔主，同样不构成主队方向信号；不让球去水客向 64.7% 居首、本地引擎为客。属 +1 场次中「接近型」让球行，须与 003/004/009/010/015 的「低赔主」型区分口径。"
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 1 条 pending 单选标签 away（confidence 3.0，为本批最低未校准输出）；可判读的只是竞彩静态去水格局 客64.7>平20.7>主14.5（首位高出次席 44.0pp），无指数变化序列。样本量：外部指数 0 条、平台预测 1 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "+1主受让（接近型让球行）", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 13,
+   "code": "周二013",
+   "league": "英冠",
+   "match": "伯明翰 vs 加的夫城",
+   "hcap_marked": -1,
+   "jc_p0": [1.7, 3.87, 3.42],
+   "jc_ph": [3.0, 3.72, 1.86],
+   "jc_fair_p0_pct": [53.5, 21.6, 24.9],
+   "jc_fair_ph_pct": [28.8, 22.6, 48.6],
+   "market_direction": "主",
+   "direction_order": "主53.5>客24.9>平21.6",
+   "top_gap_pp": 28.6,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 1, "types": ["home"], "selection": "单选", "confidence_range": [4.0, 4.0],
+    "label_contains_model_direction": true,
+    "three_way": [1.88, 4.1, 3.8], "normalized_pct": [51.2, 23.5, 25.3],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [3.0,3.72,1.86] 去水 28.8/22.6/48.6 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 1 条 pending 单选标签 home（confidence 4.0）；可判读的只是竞彩静态去水格局 主53.5>客24.9>平21.6（首位高出次席 28.6pp），无指数变化序列。样本量：外部指数 0 条、平台预测 1 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 14,
+   "code": "周二014",
+   "league": "英超",
+   "match": "埃弗顿 vs 曼城",
+   "hcap_marked": 1,
+   "jc_p0": [4.85, 4.02, 1.46],
+   "jc_ph": [2.29, 3.4, 2.45],
+   "jc_fair_p0_pct": [16.6, 20.6, 62.8],
+   "jc_fair_ph_pct": [38.8, 25.1, 36.1],
+   "market_direction": "客",
+   "direction_order": "客62.8>平20.6>主16.6",
+   "top_gap_pp": 42.2,
+   "model_pick": "客",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 2, "types": ["away"], "selection": "单选", "confidence_range": [5.0, 6.0],
+    "label_contains_model_direction": true,
+    "three_way": [4.62, 4.0, 1.67], "normalized_pct": [20.3, 23.5, 56.2],
+    "normalized_pick": "客", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": true, "meaning": "+1 为主受让定价，让球行结算口径为「主队+1」后的三向。",
+    "ph_low_home": null, "ph_fair_home_pct": 38.8,
+    "not_home_direction_signal": true,
+    "note": "让球行 [2.29,3.4,2.45] 去水 38.8/25.1/36.1 三向接近，无低赔主，同样不构成主队方向信号；不让球去水客向 62.8% 居首、本地引擎为客。属 +1 场次中「接近型」让球行。"
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 2 条 pending 单选标签 away（confidence 5.0~6.0，平台未校准输出，不作本地结论置信度）；可判读的只是竞彩静态去水格局 客62.8>平20.6>主16.6（首位高出次席 42.2pp），无指数变化序列。样本量：外部指数 0 条、平台预测 2 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "+1主受让（接近型让球行）", "英超有联赛级优势层背书（本批出场模型不在榜前10，联赛层不下沉单场）", "观察级样本"]
+  },
+  {
+   "no": 15,
+   "code": "周二015",
+   "league": "英冠",
+   "match": "南安普敦 vs 西汉姆联",
+   "hcap_marked": 1,
+   "jc_p0": [2.5, 3.3, 2.3],
+   "jc_ph": [1.45, 4.22, 4.7],
+   "jc_fair_p0_pct": [35.3, 26.0, 38.7],
+   "jc_fair_ph_pct": [63.3, 19.5, 17.2],
+   "market_direction": "客（格局接近，方向可读性弱）",
+   "direction_order": "客38.7>主35.3>平26.0",
+   "top_gap_pp": 3.4,
+   "model_pick": "客",
+   "direction_vs_model": "同向但幅度极弱（静态格局）",
+   "eu_cross": null,
+   "platform_pred": {
+    "n": 1, "types": ["home/draw"], "selection": "双选", "confidence_range": [4.0, 4.0],
+    "label_contains_model_direction": false,
+    "three_way": [2.65, 3.8, 2.5], "normalized_pct": [36.3, 25.3, 38.4],
+    "normalized_pick": "客", "normalized_matches_model": true,
+    "caliber": "标签口径待核"
+   },
+   "hcap_caliber": {
+    "is_plus1": true, "meaning": "+1 为主受让定价，让球行结算口径为「主队+1」后的三向。",
+    "ph_low_home": 1.45, "ph_fair_home_pct": 63.3,
+    "not_home_direction_signal": true,
+    "note": "让球行主 1.45（去水 63.3%）为全批 +1 场次中最短的受让方定价，仍不是主队方向信号；不让球去水 35.3/26.0/38.7 三向接近，客向仅高出主向 3.4pp、本地引擎 lead_pp 仅 1.8，本场不宜作方向性判读。"
+   },
+   "confidence": "观察级",
+   "sample_tier": "观察级",
+   "basis": "判据：本场无平台多公司三向指数（n_odds_records=0），仅 1 条 pending 双选标签 home/draw（confidence 4.0），标签不含本地客向但自带三向归一 36.3/25.3/38.4 客向最高与本地一致（仅高出主向 2.1pp），属标签口径待核、不升格为背离信号；不让球静态格局首位仅高出次席 3.4pp，方向可读性本批最弱。样本量：外部指数 0 条、平台预测 1 条，<30，观察级。",
+   "flags": ["无多公司三向指数", "无同公司时序", "+1主受让", "标签口径待核", "双选标签", "格局接近（首位仅高出次席3.4pp）", "英冠短板层需披露", "观察级样本"]
+  },
+  {
+   "no": 16,
+   "code": "周二016",
+   "league": "葡超",
+   "match": "本菲卡 vs 里斯本",
+   "hcap_marked": -1,
+   "jc_p0": [1.55, 3.8, 4.32],
+   "jc_ph": [2.66, 3.48, 2.1],
+   "jc_fair_p0_pct": [59.0, 22.0, 19.0],
+   "jc_fair_ph_pct": [32.9, 24.4, 42.6],
+   "market_direction": "主",
+   "direction_order": "主59.0>平22.0>客19.0",
+   "top_gap_pp": 37.0,
+   "model_pick": "主",
+   "direction_vs_model": "同向（静态格局）",
+   "eu_cross": {
+    "n_records": 5, "n_companies": 5,
+    "latest_company": "数据源I(英国)", "latest_odds": [1.58, 4.0, 4.41],
+    "eu_fair_pct": [59.0, 21.7, 19.4], "jc_fair_pct": [59.0, 22.0, 19.0],
+    "max_abs_pp_vs_jc": 0.41,
+    "jc_overround": 1.139801, "eu_overround": 1.109669, "overround_gap": 0.030132,
+    "direction_agree": true, "time_window_ms": 2.167, "n_same_source_records": 0,
+    "verdict": "5 家公司去水排序同为 主>平>客，属跨源水位/返奖率差异下的方向同向（overround 差 0.030132、去水最大差 0.41pp 为本批最小）；5 条记录分属 5 家公司、时间窗 2.167ms，不构成同公司时序迁移，不作趋势判断。"
+   },
+   "platform_pred": {
+    "n": 1, "types": ["home"], "selection": "单选", "confidence_range": [6.0, 6.0],
+    "label_contains_model_direction": true,
+    "three_way": [1.67, 4.05, 4.4], "normalized_pct": [55.8, 23.0, 21.2],
+    "normalized_pick": "主", "normalized_matches_model": true,
+    "caliber": "单选标签，与本地单选同口径"
+   },
+   "hcap_caliber": {
+    "is_plus1": false, "meaning": "-1 主让定价；让球行 [2.66,3.48,2.1] 去水 32.9/24.4/42.6 为让球结算行格局，不与不让球行混算。",
+    "not_home_direction_signal": null
+   },
+   "confidence": "中",
+   "sample_tier": "观察级",
+   "basis": "判据：5 家公司三向指数去水排序与竞彩同向（主>平>客），不让球首位高出次席 37.0pp，跨源去水最大差仅 0.41pp、overround 差 0.030132 说明差异主要来自水位/返奖率口径；但 5 条记录每公司仅 1 条、时间窗 2.167ms，无同公司迁移序列，故只给静态格局可读性的「中」，不作趋势表述。样本量：指数 5 条（<30）、平台预测 1 条（<30），统计层面仍为观察级。",
+   "flags": ["跨源方向同向（非独立验证）", "无同公司时序", "葡超无联赛级背书且不在 leagues 50 条清单", "观察级样本"]
+  }
+ ],
+ "summary": {
+  "confidence_scale": {
+   "高": "需同公司时序迁移序列 + 多公司方向同向 + 与本地引擎方向一致；本批 0 场满足（无时序）。",
+   "中": "有 >=5 家多公司三向指数、去水排序同向、不让球首位高出次席 >=15pp；仅静态格局可读性，不含趋势判读。",
+   "低": "有 2~4 家多公司三向指数但样本过少、格局接近或标签口径待核。",
+   "观察级": "无平台多公司三向指数，仅有 1~2 条平台 pending 预测（confidence 3.0~6.0，平台未校准输出）+ 竞彩双盘口静态去水格局。",
+   "note": "confidence 为「方向格局可读性」分级，不是命中置信度；sample_tier 为统计样本量分级，16/16 场均为观察级。"
+  },
+  "confidence_distribution": {"高": 0, "中": 3, "低": 2, "观察级": 11},
+  "confidence_members": {
+   "中": ["周二006", "周二009", "周二016"],
+   "低": ["周二001", "周二003"],
+   "观察级": ["周二002", "周二004", "周二005", "周二007", "周二008", "周二010", "周二011", "周二012", "周二013", "周二014", "周二015"]
+  },
+  "sample_tier_disclosure": "16/16 场统计层面全部为观察级：本批共 16 场（<30 场），单场多公司三向指数记录 2~24 条、平台预测 1~3 条，均<30；平台 confidence 3.0~6.0 为未校准输出，不作本地结论置信度。所有方向判读只描述当前数据与历史口径，不外推未来。",
+  "direction_reading": {
+   "static_only": "16/16 场仅给静态格局判读（不让球去水三向排序），无任何指数变化方向/速度读数。",
+   "market_direction_vs_model": "16/16 场不让球去水首位方向与本地引擎 model_pick 同向；其中 15 场首位高出次席 >=7.9pp，周二015 仅 3.4pp（本地 lead_pp 1.8）为方向可读性最弱场次。",
+   "cross_source_direction_agree": "5/5 场有多公司三向指数的场次三向排序与竞彩去水全同向（周二001/003/006/009/016）。",
+   "platform_three_way_normalized": "16/16 场平台预测自带三向简单倒数归一主向与本地引擎一致，属同源三向定价的机械结果，不构成独立验证。"
+  },
+  "findings": {
+   "a_跨源方向同向的定位": {
+    "statement": "多公司三向指数与竞彩去水概率的一致性属「跨源水位/返奖率差异下的方向同向」，不得当作模型正确性的独立验证。",
+    "evidence": "5 场（周二001/003/006/009/016）三向排序 5/5 同向；竞彩不让球 overround 1.138125~1.139801，多公司三向指数锚 overround 1.091952~1.132900，差 0.005225~0.047152；去水后最大绝对差 0.41~3.80pp（0.41 / 1.27 / 3.45 / 3.73 / 3.80）。差异由各自行水位与返奖率口径解释，方向一致不等于同概率，也不构成对本地结论的独立验证。",
+    "engineering_layer": "37 组 Shin 去水复算（32 组竞彩盘口 + 5 组多公司三向指数锚）最大偏差 5e-07、verify 663 项断言通过，均属同源赔率独立算法互校的工程层。"
+   },
+   "b_无时序与同源污染": {
+    "statement": "无同公司迁移序列、且池内含同源记录，不能作趋势判断或独立源表述。",
+    "evidence": "4 页 /api/odds 原始 400 条、按 (match_id,company,三向,changed_at) 去重后 302 条 / 33 场 / 27 公司；本批 16 场只覆盖其中 5 场共 59 条 / 24 家公司，(company,match_id) 重复组 0，即每公司每场仅 1 条。周二006 与周二009 各 24 条全部同一时间戳（窗口 0ms），周二001/003/016 时间窗分别仅 3.924 / 1.392 / 2.167ms 且均属不同公司，属跨公司水位差而非时间迁移。16 场 eu_liquidity_move 全为 null、eu_move_delta_pp / eu_move_company / eu_move_window 全为 null。池内含 2 条「竞*官方」记录：周二006 [1.24,5.1,7.3] 与周二009 [3.35,3.06,1.95]，与竞彩不让球三向完全一致，故不得宣称「完全独立源」。",
+    "consequence": "初盘→中场→临场三阶段变化幅度、降温/升温、指数异动与迁移速度一律不可判读；本报告不给出任何趋势性结论。"
+   },
+   "c_add1_caliber": {
+    "statement": "+1 是主受让定价，让球行低赔不是主队方向信号；本批 7 场 +1 逐场点明。",
+    "n_plus1": 7,
+    "codes": ["周二003", "周二004", "周二009", "周二010", "周二012", "周二014", "周二015"],
+    "ratio": "-1×9、+1×7，16/16 与图中标注一致；让球方向拟合 RMSE 0.0058~0.0103、hcap_gap 0.0426~0.0674。",
+    "low_odds_home_group": {
+     "codes": ["周二003", "周二004", "周二009", "周二010", "周二015"],
+     "detail": "让球行主赔 1.5 / 1.8 / 1.64 / 1.58 / 1.45，去水主向 61.1 / 50.3 / 55.6 / 57.8 / 63.3%，均为「主队+1」受让结算行定价；同期不让球去水首位分别为 客40.8 / 客52.5 / 客46.2 / 客44.0 / 客38.7%，本地引擎亦全为客（周二015 仅高出主向 3.4pp）。"
+    },
+    "near_balanced_group": {
+     "codes": ["周二012", "周二014"],
+     "detail": "让球行 [2.37,3.5,2.32] 与 [2.29,3.4,2.45]，去水 37.4/24.3/38.3 与 38.8/25.1/36.1 三向接近、无低赔主，同样不构成主队方向信号；不让球去水客向 64.7% 与 62.8% 居首。"
+    },
+    "conclusion": "7 场让球行与不让球行属不同结算口径，不可混算；用让球行低赔推断主队方向会与不让球格局及本地引擎方向相反。"
+   },
+   "d_label_caliber_pending": {
+    "statement": "22 条平台预测中 6 场标签不含本地引擎方向，但 6 场自带三向简单倒数归一主向全部与本地引擎一致，属「标签口径待核」，不是干净的多源方向对立，须逐场标记、不得掩盖也不得升格为背离信号。",
+    "codes": ["周二001", "周二003", "周二004", "周二005", "周二009", "周二015"],
+    "per_code": [
+     {"code": "周二001", "label": "away/draw", "three_way": [2.3, 3.5, 2.95], "normalized_pct": [41.0, 27.0, 32.0], "normalized_pick": "主", "model_pick": "主"},
+     {"code": "周二003", "label": "home/draw", "three_way": [2.9, 3.25, 2.3], "normalized_pct": [31.7, 28.3, 40.0], "normalized_pick": "客", "model_pick": "客"},
+     {"code": "周二004", "label": "home/draw", "three_way": [4.8, 3.6, 1.73], "normalized_pct": [19.6, 26.1, 54.3], "normalized_pick": "客", "model_pick": "客"},
+     {"code": "周二005", "label": "away/draw", "three_way": [2.26, 3.45, 3.25], "normalized_pct": [42.5, 27.9, 29.6], "normalized_pick": "主", "model_pick": "主"},
+     {"code": "周二009", "label": "home/draw", "three_way": [3.25, 3.4, 2.27], "normalized_pct": [29.5, 28.2, 42.3], "normalized_pick": "客", "model_pick": "客"},
+     {"code": "周二015", "label": "home/draw", "three_way": [2.65, 3.8, 2.5], "normalized_pct": [36.3, 25.3, 38.4], "normalized_pick": "客", "model_pick": "客"}
+    ],
+    "mechanism": "6 场全部为双选标签，覆盖 2/3 结果面、未覆盖 1/3，本地引擎方向恰好都落在未覆盖的那一面，因此「标签不含本地方向」是覆盖口径的机械结果；同时 6/6 归一主向与本地一致。已在 per_match 中逐场标记 caliber=标签口径待核，并明确不升格为背离。"
+   },
+   "e_single_vs_double": {
+    "statement": "双选标签覆盖率天然高于单选，不得与本地单选并列比较。",
+    "evidence": "22 条 pending 预测覆盖 16 场：单选 12 条覆盖 10 场（1/3 结果面，对应三向随机基准 33%），双选 10 条覆盖 6 场（2/3 结果面）；本地引擎 16/16 场给出单选 model_pick。confidence 3.0~6.0 为平台未校准输出。",
+    "consequence": "两种标签不是同一比较维度，不作覆盖率并列比较，也不以双选标签的覆盖面推断方向强度；(d) 中 6 场「标签不含本地方向」全部出现在双选场次，与覆盖口径直接相关。"
+   },
+   "f_hcap_tension_crosscheck": {
+    "with": "与冷门/背离口径成员就逐场让球张力的口径对齐结论",
+    "agreed": "5 场外部多公司欧指（001/003/006/009/016）direction_agree 全为 True，max_abs_pp_vs_jc 0.41~3.80pp 属水位/返奖口径幅度差；6 场标签口径待核不升格为干净多源方向对立；hcap_gap 0.0426~0.0674 只作拟合层候选楼层区分度（技术量），不作市场方向置信 —— 与本产出一致，无结论冲突。",
+    "caliber_fix_1": "-1 盘 9 场按「竞彩让球行 Shin 去水 P1」层：让后客向高于主向为 7 场（+44.6 / +37.9 / +34.3 / +34.2 / +19.8 / +17.6 / +9.7pp，对应 001/005/011/008/013/002/016），主向较高为 2 场（006 -23.9pp、007 -3.1pp）。对方口径中「9 场中 8 场客向高于主向」及漏列 007 需修正。",
+    "caliber_fix_2": "+1 盘 012/014 的「主/客数值」36.3/38.8 与 38.2/36.9 取自 model_hcap 层，而「差 0.9pp / 2.8pp」对应竞彩让球行去水 P1 层（012 主37.4/客38.3、014 主38.8/客36.1）；两层不可混算，建议统一到 P1 层。方向结论一致：012/014 为 7 场 +1 中让球行三向最接近的两场。",
+    "agreed_plus1": "让球主向减去不让球客向：003 +20.4pp、015 +24.6pp 为受让定价主向显著压过不让球客向的两场，与本产出 (c) 逐场点明一致。",
+    "stance": "以上均属静态格局与结算口径校验，不含指数变化方向或趋势判断。"
+   }
+  },
+  "compliance_disclosures": {
+   "league_mix": "本批 11/16 场为英冠（周二002/005/006/007/008/009/010/011/012/013/015），必须显式披露；其余 澳超1（001）、葡超2（003/016）、英超2（004/014）。",
+   "capability_layer": "capability(min_n=30) 分层联赛 49、画像样本 8639、优势层 10 条覆盖 7398 场（85.6%）、观察层 16、短板层 7 条/1662 场、可挽回 112.9 场；短板层首位英格兰冠军联赛 47.5%（n=891，Wilson 44.2，缺口 -6.5pp，可挽回 58.2 场），与本批 11/16 场英冠直接相关。",
+   "league_backing_corrected": "更正后统一口径：英超有联赛级优势层背书 —— capability.strong 第9条 英格兰超级联赛 54.3%（n=901，Wilson 下界 51.0%，下界超额 +7.9pp，gap_self +0.3pp）；葡超 / 澳超无联赛级背书，且不在 leagues 50 条清单；英冠属短板层首位 47.5%（n=891，缺口 -6.5pp，可挽回 58.2 场），本批 11/16 为英冠。Phase 2 派单中关于英超联赛层归属的表述作废，以本条更正口径为准。",
+   "model_level_caveat": "联赛层证据不下沉为单场模型可信度：本批英超 2 场（周二004、周二014）出场平台模型为 张郃·英超 / 马超·英超，均不在排行榜前10；其 predict_type 与 confidence（4.0~6.0）为平台未校准输出，不因英超联赛层背书而升格为单场结论置信度。平台 KPI 命中率_英超 61.5%（n=135）与 capability.strong 第9条 54.3%（n=901）属不同来源与不同样本口径，不混算、不并列比较。",
+   "leaderboard_caliber": "据 arb-1229 复核：排行榜 platform raw.score 与 Wilson 下界 10/10 完全相等（榜单已按下界收缩排序）；榜前10 settled 29~90（团队口径 30~90）全属小样本、收缩 9.95~17.60pp。故榜位不得作为本批单场方向判读的置信来源。",
+   "kpi_with_baseline": "平台主推命中率 54.0%（n=7341），盲选主胜基准 43.1%；全量 65.8%（n=9590）；英超 61.5%（n=135）；覆盖联赛 103、模型总量 14192、活跃 2382、历史同指数样本 1232376、累计已结算全量 56239。平台历史命中率不等于本地引擎命中率，不得升格本批结论。",
+   "random_baseline": "三向随机基准 33%，本报告不给出任何超出基准表述的结论。",
+   "no_edge_semantics": "全文不提供任何投注或购买建议，不含收益类、资金管理类、无风险价差类语义，不承诺未来，只描述历史与当前数据。",
+   "terminology": "统一使用 欧系指数 / 亚系指数 / 市场指数 / 楼层 / 格局 / 总进球数区间 等平台合规表述，欧系与亚系不混算。"
+  },
+  "key_numbers": {
+   "n_matches": 16,
+   "n_double_board": 16,
+   "hcap_minus1": 9, "hcap_plus1": 7,
+   "n_matches_with_multi_company_3way": 5,
+   "n_matches_without_multi_company_3way": 11,
+   "odds_pool_raw": 400, "odds_pool_dedup": 302, "odds_pool_matches": 33, "odds_pool_companies": 27,
+   "odds_records_for_batch": 59, "companies_for_batch": 24,
+   "same_source_records": 2,
+   "eu_liquidity_move_non_null": 0,
+   "platform_predictions": 22, "single": 12, "double": 10,
+   "label_caliber_pending_codes": 6,
+   "devig_sets": 37, "devig_max_abs_diff": 5e-07,
+   "overround_gap_range": [0.005225, 0.047152],
+   "max_abs_pp_vs_jc_range": [0.41, 3.8]
+  },
+  "bottom_line": "本批无同公司时序迁移、且指数池内含 2 条同源记录，16 场只能给静态格局判读；5 场跨源方向同向属跨源水位/返奖率差异下的方向同向（overround 差 0.005225~0.047152、去水最大差 0.41~3.80pp），不构成独立验证；7 场 +1 让球行低赔为受让方定价；6 场标签口径待核不得升格为背离；双选标签不与本地单选并列比较。16/16 场统计层面观察级，结论不外推未来。"
+ }
+}

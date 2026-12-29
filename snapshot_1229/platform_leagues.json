@@ -1,0 +1,708 @@
+{
+  "ok": true,
+  "count": 50,
+  "leagues": [
+    {
+      "competition_id": 1718,
+      "league_name": "巴西圣保罗州青年联赛",
+      "match_count": 408,
+      "prediction_count": 5,
+      "accuracy": 0.8
+    },
+    {
+      "competition_id": 1940,
+      "league_name": "芬兰丙级联赛",
+      "match_count": 416,
+      "prediction_count": 24,
+      "accuracy": 0.75
+    },
+    {
+      "competition_id": 1819,
+      "league_name": "斯洛伐克丙组",
+      "match_count": 304,
+      "prediction_count": 55,
+      "accuracy": 0.7090909090909091
+    },
+    {
+      "competition_id": 3136,
+      "league_name": "巴青锦标",
+      "match_count": 365,
+      "prediction_count": 19,
+      "accuracy": 0.6842105263157895
+    },
+    {
+      "competition_id": 1708,
+      "league_name": "希腊丙级联赛",
+      "match_count": 346,
+      "prediction_count": 36,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "competition_id": 145,
+      "league_name": "法国全国冠军赛",
+      "match_count": 319,
+      "prediction_count": 33,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "competition_id": 1890,
+      "league_name": "捷克丁组联赛",
+      "match_count": 450,
+      "prediction_count": 86,
+      "accuracy": 0.6395348837209303
+    },
+    {
+      "competition_id": 317,
+      "league_name": "土耳其乙级联赛",
+      "match_count": 308,
+      "prediction_count": 79,
+      "accuracy": 0.6329113924050633
+    },
+    {
+      "competition_id": 1842,
+      "league_name": "泰国乙级联赛",
+      "match_count": 348,
+      "prediction_count": 86,
+      "accuracy": 0.627906976744186
+    },
+    {
+      "competition_id": 34,
+      "league_name": "国际友谊赛",
+      "match_count": 966,
+      "prediction_count": 834,
+      "accuracy": 0.6274752475247525
+    },
+    {
+      "competition_id": 1905,
+      "league_name": "加纳甲",
+      "match_count": 400,
+      "prediction_count": 8,
+      "accuracy": 0.625
+    },
+    {
+      "competition_id": 3008,
+      "league_name": "威尔士冠军联赛",
+      "match_count": 322,
+      "prediction_count": 48,
+      "accuracy": 0.625
+    },
+    {
+      "competition_id": 1663,
+      "league_name": "罗马尼亚丙级联赛",
+      "match_count": 449,
+      "prediction_count": 77,
+      "accuracy": 0.6103896103896104
+    },
+    {
+      "competition_id": 88,
+      "league_name": "英格兰足球议会北部联赛",
+      "match_count": 302,
+      "prediction_count": 29,
+      "accuracy": 0.6071428571428571
+    },
+    {
+      "competition_id": 86,
+      "league_name": "英格兰足球议会全国联赛",
+      "match_count": 312,
+      "prediction_count": 57,
+      "accuracy": 0.6037735849056604
+    },
+    {
+      "competition_id": 6907,
+      "league_name": "德青联H",
+      "match_count": 345,
+      "prediction_count": 15,
+      "accuracy": 0.6
+    },
+    {
+      "competition_id": 2154,
+      "league_name": "西青U19",
+      "match_count": 402,
+      "prediction_count": 119,
+      "accuracy": 0.5981308411214953
+    },
+    {
+      "competition_id": 1749,
+      "league_name": "塞尔维亚U19联赛",
+      "match_count": 311,
+      "prediction_count": 17,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "competition_id": 120,
+      "league_name": "西班牙甲级联赛",
+      "match_count": 2087,
+      "prediction_count": 929,
+      "accuracy": 0.5844155844155844
+    },
+    {
+      "competition_id": 122,
+      "league_name": "西班牙皇家足协乙级联赛",
+      "match_count": 750,
+      "prediction_count": 222,
+      "accuracy": 0.5799086757990868
+    },
+    {
+      "competition_id": 1740,
+      "league_name": "挪丙",
+      "match_count": 622,
+      "prediction_count": 93,
+      "accuracy": 0.5698924731182796
+    },
+    {
+      "competition_id": 1679,
+      "league_name": "西班牙皇家足协丙级联赛",
+      "match_count": 2802,
+      "prediction_count": 324,
+      "accuracy": 0.5679012345679012
+    },
+    {
+      "competition_id": 221,
+      "league_name": "奥地利丙级联赛",
+      "match_count": 487,
+      "prediction_count": 62,
+      "accuracy": 0.5645161290322581
+    },
+    {
+      "competition_id": 1702,
+      "league_name": "匈牙利丙级部联赛",
+      "match_count": 713,
+      "prediction_count": 71,
+      "accuracy": 0.5633802816901409
+    },
+    {
+      "competition_id": 87,
+      "league_name": "英格兰足球议会南部联赛",
+      "match_count": 302,
+      "prediction_count": 49,
+      "accuracy": 0.5625
+    },
+    {
+      "competition_id": 318,
+      "league_name": "土耳其丙级联赛",
+      "match_count": 464,
+      "prediction_count": 9,
+      "accuracy": 0.5555555555555556
+    },
+    {
+      "competition_id": 1776,
+      "league_name": "苏格兰低地联赛",
+      "match_count": 316,
+      "prediction_count": 9,
+      "accuracy": 0.5555555555555556
+    },
+    {
+      "competition_id": 3284,
+      "league_name": "西班牙皇家足协甲组联赛",
+      "match_count": 366,
+      "prediction_count": 121,
+      "accuracy": 0.5537190082644629
+    },
+    {
+      "competition_id": 1733,
+      "league_name": "波兰丁级联赛",
+      "match_count": 1079,
+      "prediction_count": 163,
+      "accuracy": 0.546583850931677
+    },
+    {
+      "competition_id": 82,
+      "league_name": "英格兰超级联赛",
+      "match_count": 2477,
+      "prediction_count": 901,
+      "accuracy": 0.5427251732101617
+    },
+    {
+      "competition_id": 581,
+      "league_name": "韩国职业甲级足球联赛",
+      "match_count": 375,
+      "prediction_count": 316,
+      "accuracy": 0.5411392405063291
+    },
+    {
+      "competition_id": 24,
+      "league_name": "球会友谊赛",
+      "match_count": 6573,
+      "prediction_count": 152,
+      "accuracy": 0.54
+    },
+    {
+      "competition_id": 349,
+      "league_name": "以色列乙级联赛",
+      "match_count": 368,
+      "prediction_count": 89,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "competition_id": 147,
+      "league_name": "法国U19青年联赛",
+      "match_count": 364,
+      "prediction_count": 30,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "competition_id": 1709,
+      "league_name": "意大利丁级联赛",
+      "match_count": 1525,
+      "prediction_count": 237,
+      "accuracy": 0.5296610169491526
+    },
+    {
+      "competition_id": 260,
+      "league_name": "捷克丙组联赛",
+      "match_count": 393,
+      "prediction_count": 103,
+      "accuracy": 0.5196078431372549
+    },
+    {
+      "competition_id": 457,
+      "league_name": "美国职业大联盟联赛",
+      "match_count": 333,
+      "prediction_count": 1268,
+      "accuracy": 0.5189274447949527
+    },
+    {
+      "competition_id": 187,
+      "league_name": "瑞典乙级联赛",
+      "match_count": 537,
+      "prediction_count": 122,
+      "accuracy": 0.5163934426229508
+    },
+    {
+      "competition_id": 430,
+      "league_name": "阿根廷乙级联赛",
+      "match_count": 358,
+      "prediction_count": 137,
+      "accuracy": 0.5036496350364964
+    },
+    {
+      "competition_id": 98,
+      "league_name": "英格兰足总杯赛",
+      "match_count": 800,
+      "prediction_count": 159,
+      "accuracy": 0.48427672955974843
+    },
+    {
+      "competition_id": 83,
+      "league_name": "英格兰冠军联赛",
+      "match_count": 309,
+      "prediction_count": 891,
+      "accuracy": 0.4746760895170789
+    },
+    {
+      "competition_id": 1728,
+      "league_name": "法国全国乙组联赛",
+      "match_count": 442,
+      "prediction_count": 17,
+      "accuracy": 0.47058823529411764
+    },
+    {
+      "competition_id": 1699,
+      "league_name": "阿根廷后备联赛",
+      "match_count": 799,
+      "prediction_count": 159,
+      "accuracy": 0.46710526315789475
+    },
+    {
+      "competition_id": 2104,
+      "league_name": "德国戊级联赛",
+      "match_count": 2185,
+      "prediction_count": 30,
+      "accuracy": 0.4666666666666667
+    },
+    {
+      "competition_id": 110,
+      "league_name": "意大利丙级联赛",
+      "match_count": 634,
+      "prediction_count": 186,
+      "accuracy": 0.45698924731182794
+    },
+    {
+      "competition_id": 197,
+      "league_name": "芬兰乙级联赛",
+      "match_count": 322,
+      "prediction_count": 25,
+      "accuracy": 0.44
+    },
+    {
+      "competition_id": 1764,
+      "league_name": "瑞士足球乙级联赛",
+      "match_count": 368,
+      "prediction_count": 23,
+      "accuracy": 0.43478260869565216
+    },
+    {
+      "competition_id": 132,
+      "league_name": "德国地区联赛",
+      "match_count": 910,
+      "prediction_count": 100,
+      "accuracy": 0.42424242424242425
+    },
+    {
+      "competition_id": 1797,
+      "league_name": "荷兰足球丁级联赛",
+      "match_count": 346,
+      "prediction_count": 15,
+      "accuracy": 0.4
+    },
+    {
+      "competition_id": 3408,
+      "league_name": "美乙2",
+      "match_count": 337,
+      "prediction_count": 0,
+      "accuracy": 0.0
+    }
+  ],
+  "raw": [
+    {
+      "competition_id": 24,
+      "league_name": "球会友谊赛",
+      "match_count": 6573,
+      "prediction_count": 152,
+      "accuracy": 0.54
+    },
+    {
+      "competition_id": 1679,
+      "league_name": "西班牙皇家足协丙级联赛",
+      "match_count": 2802,
+      "prediction_count": 324,
+      "accuracy": 0.5679012345679012
+    },
+    {
+      "competition_id": 82,
+      "league_name": "英格兰超级联赛",
+      "match_count": 2477,
+      "prediction_count": 901,
+      "accuracy": 0.5427251732101617
+    },
+    {
+      "competition_id": 2104,
+      "league_name": "德国戊级联赛",
+      "match_count": 2185,
+      "prediction_count": 30,
+      "accuracy": 0.4666666666666667
+    },
+    {
+      "competition_id": 120,
+      "league_name": "西班牙甲级联赛",
+      "match_count": 2087,
+      "prediction_count": 929,
+      "accuracy": 0.5844155844155844
+    },
+    {
+      "competition_id": 1709,
+      "league_name": "意大利丁级联赛",
+      "match_count": 1525,
+      "prediction_count": 237,
+      "accuracy": 0.5296610169491526
+    },
+    {
+      "competition_id": 1733,
+      "league_name": "波兰丁级联赛",
+      "match_count": 1079,
+      "prediction_count": 163,
+      "accuracy": 0.546583850931677
+    },
+    {
+      "competition_id": 34,
+      "league_name": "国际友谊赛",
+      "match_count": 966,
+      "prediction_count": 834,
+      "accuracy": 0.6274752475247525
+    },
+    {
+      "competition_id": 132,
+      "league_name": "德国地区联赛",
+      "match_count": 910,
+      "prediction_count": 100,
+      "accuracy": 0.42424242424242425
+    },
+    {
+      "competition_id": 98,
+      "league_name": "英格兰足总杯赛",
+      "match_count": 800,
+      "prediction_count": 159,
+      "accuracy": 0.48427672955974843
+    },
+    {
+      "competition_id": 1699,
+      "league_name": "阿根廷后备联赛",
+      "match_count": 799,
+      "prediction_count": 159,
+      "accuracy": 0.46710526315789475
+    },
+    {
+      "competition_id": 122,
+      "league_name": "西班牙皇家足协乙级联赛",
+      "match_count": 750,
+      "prediction_count": 222,
+      "accuracy": 0.5799086757990868
+    },
+    {
+      "competition_id": 1702,
+      "league_name": "匈牙利丙级部联赛",
+      "match_count": 713,
+      "prediction_count": 71,
+      "accuracy": 0.5633802816901409
+    },
+    {
+      "competition_id": 110,
+      "league_name": "意大利丙级联赛",
+      "match_count": 634,
+      "prediction_count": 186,
+      "accuracy": 0.45698924731182794
+    },
+    {
+      "competition_id": 1740,
+      "league_name": "挪丙",
+      "match_count": 622,
+      "prediction_count": 93,
+      "accuracy": 0.5698924731182796
+    },
+    {
+      "competition_id": 187,
+      "league_name": "瑞典乙级联赛",
+      "match_count": 537,
+      "prediction_count": 122,
+      "accuracy": 0.5163934426229508
+    },
+    {
+      "competition_id": 221,
+      "league_name": "奥地利丙级联赛",
+      "match_count": 487,
+      "prediction_count": 62,
+      "accuracy": 0.5645161290322581
+    },
+    {
+      "competition_id": 318,
+      "league_name": "土耳其丙级联赛",
+      "match_count": 464,
+      "prediction_count": 9,
+      "accuracy": 0.5555555555555556
+    },
+    {
+      "competition_id": 1890,
+      "league_name": "捷克丁组联赛",
+      "match_count": 450,
+      "prediction_count": 86,
+      "accuracy": 0.6395348837209303
+    },
+    {
+      "competition_id": 1663,
+      "league_name": "罗马尼亚丙级联赛",
+      "match_count": 449,
+      "prediction_count": 77,
+      "accuracy": 0.6103896103896104
+    },
+    {
+      "competition_id": 1728,
+      "league_name": "法国全国乙组联赛",
+      "match_count": 442,
+      "prediction_count": 17,
+      "accuracy": 0.47058823529411764
+    },
+    {
+      "competition_id": 1940,
+      "league_name": "芬兰丙级联赛",
+      "match_count": 416,
+      "prediction_count": 24,
+      "accuracy": 0.75
+    },
+    {
+      "competition_id": 1718,
+      "league_name": "巴西圣保罗州青年联赛",
+      "match_count": 408,
+      "prediction_count": 5,
+      "accuracy": 0.8
+    },
+    {
+      "competition_id": 2154,
+      "league_name": "西青U19",
+      "match_count": 402,
+      "prediction_count": 119,
+      "accuracy": 0.5981308411214953
+    },
+    {
+      "competition_id": 1905,
+      "league_name": "加纳甲",
+      "match_count": 400,
+      "prediction_count": 8,
+      "accuracy": 0.625
+    },
+    {
+      "competition_id": 260,
+      "league_name": "捷克丙组联赛",
+      "match_count": 393,
+      "prediction_count": 103,
+      "accuracy": 0.5196078431372549
+    },
+    {
+      "competition_id": 581,
+      "league_name": "韩国职业甲级足球联赛",
+      "match_count": 375,
+      "prediction_count": 316,
+      "accuracy": 0.5411392405063291
+    },
+    {
+      "competition_id": 349,
+      "league_name": "以色列乙级联赛",
+      "match_count": 368,
+      "prediction_count": 89,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "competition_id": 1764,
+      "league_name": "瑞士足球乙级联赛",
+      "match_count": 368,
+      "prediction_count": 23,
+      "accuracy": 0.43478260869565216
+    },
+    {
+      "competition_id": 3284,
+      "league_name": "西班牙皇家足协甲组联赛",
+      "match_count": 366,
+      "prediction_count": 121,
+      "accuracy": 0.5537190082644629
+    },
+    {
+      "competition_id": 3136,
+      "league_name": "巴青锦标",
+      "match_count": 365,
+      "prediction_count": 19,
+      "accuracy": 0.6842105263157895
+    },
+    {
+      "competition_id": 147,
+      "league_name": "法国U19青年联赛",
+      "match_count": 364,
+      "prediction_count": 30,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "competition_id": 430,
+      "league_name": "阿根廷乙级联赛",
+      "match_count": 358,
+      "prediction_count": 137,
+      "accuracy": 0.5036496350364964
+    },
+    {
+      "competition_id": 1842,
+      "league_name": "泰国乙级联赛",
+      "match_count": 348,
+      "prediction_count": 86,
+      "accuracy": 0.627906976744186
+    },
+    {
+      "competition_id": 1708,
+      "league_name": "希腊丙级联赛",
+      "match_count": 346,
+      "prediction_count": 36,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "competition_id": 1797,
+      "league_name": "荷兰足球丁级联赛",
+      "match_count": 346,
+      "prediction_count": 15,
+      "accuracy": 0.4
+    },
+    {
+      "competition_id": 6907,
+      "league_name": "德青联H",
+      "match_count": 345,
+      "prediction_count": 15,
+      "accuracy": 0.6
+    },
+    {
+      "competition_id": 3408,
+      "league_name": "美乙2",
+      "match_count": 337,
+      "prediction_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "competition_id": 457,
+      "league_name": "美国职业大联盟联赛",
+      "match_count": 333,
+      "prediction_count": 1268,
+      "accuracy": 0.5189274447949527
+    },
+    {
+      "competition_id": 197,
+      "league_name": "芬兰乙级联赛",
+      "match_count": 322,
+      "prediction_count": 25,
+      "accuracy": 0.44
+    },
+    {
+      "competition_id": 3008,
+      "league_name": "威尔士冠军联赛",
+      "match_count": 322,
+      "prediction_count": 48,
+      "accuracy": 0.625
+    },
+    {
+      "competition_id": 145,
+      "league_name": "法国全国冠军赛",
+      "match_count": 319,
+      "prediction_count": 33,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "competition_id": 1776,
+      "league_name": "苏格兰低地联赛",
+      "match_count": 316,
+      "prediction_count": 9,
+      "accuracy": 0.5555555555555556
+    },
+    {
+      "competition_id": 86,
+      "league_name": "英格兰足球议会全国联赛",
+      "match_count": 312,
+      "prediction_count": 57,
+      "accuracy": 0.6037735849056604
+    },
+    {
+      "competition_id": 1749,
+      "league_name": "塞尔维亚U19联赛",
+      "match_count": 311,
+      "prediction_count": 17,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "competition_id": 83,
+      "league_name": "英格兰冠军联赛",
+      "match_count": 309,
+      "prediction_count": 891,
+      "accuracy": 0.4746760895170789
+    },
+    {
+      "competition_id": 317,
+      "league_name": "土耳其乙级联赛",
+      "match_count": 308,
+      "prediction_count": 79,
+      "accuracy": 0.6329113924050633
+    },
+    {
+      "competition_id": 1819,
+      "league_name": "斯洛伐克丙组",
+      "match_count": 304,
+      "prediction_count": 55,
+      "accuracy": 0.7090909090909091
+    },
+    {
+      "competition_id": 88,
+      "league_name": "英格兰足球议会北部联赛",
+      "match_count": 302,
+      "prediction_count": 29,
+      "accuracy": 0.6071428571428571
+    },
+    {
+      "competition_id": 87,
+      "league_name": "英格兰足球议会南部联赛",
+      "match_count": 302,
+      "prediction_count": 49,
+      "accuracy": 0.5625
+    }
+  ]
+}
