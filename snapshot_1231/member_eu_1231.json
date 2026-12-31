@@ -1,0 +1,431 @@
+{
+ "role": "eu-asia-analyst（欧亚指数分析师）",
+ "generated_at": "2026-12-31T09:28:27",
+ "batch": "2026-12-31 周四001 澳超「中央海岸水手 vs 墨尔本城」赛前研判 · 欧系指数方向复核",
+ "data_basis": [
+  "gh_repo/data/matches_1231.json",
+  "gh_repo/data/preds_1231_result.json",
+  "gh_repo/snapshot_1231/external_anchor_1231.json",
+  "gh_repo/snapshot_1231/platform_odds.json",
+  "gh_repo/snapshot_1231/platform_predictions.json",
+  "gh_repo/engine/goals_engine_v2.py（shin_devig，仅用于独立复算）"
+ ],
+ "reproduce": {
+  "shin_formula": "pi=1/o_i, Q=sum(pi); p_i=(sqrt(z^2+4*(1-z)*pi_i^2/Q)-z)/(2*(1-z)); 二分 z 使 sum(p_i)=1；overround=Q；return_rate=1/Q",
+  "same_source_formula": "strict: all(abs(o_i-jc_p0_i)<1e-9 for i in 0..2); loose_2of3: sum(abs(o_i-jc_p0_i)<1e-9 for i in 0..2)>=2",
+  "delta_pp_formula": "delta_pp_i=(p_to_i-p_from_i)*100；hcap_layer_diff_pp_i=(P1_i-model_hcap_i)*100",
+  "one_line_command": "cd D:/AI/Bu/spaces/2026_12_04_03-00-16 && python -c \"import sys,json,statistics;sys.path.insert(0,'gh_repo/engine');from goals_engine_v2 import shin_devig;a=json.load(open('gh_repo/snapshot_1231/external_anchor_1231.json',encoding='utf-8'))['matches']['周四001'];r=a['eu_records'];jc=[4.3,3.7,1.57];print('strict',[x for x in r if x['odds']==jc]);print('loose',[x for x in r if sum(1 for u,v in zip(x['odds'],jc) if u==v)>=2]);print('eu_fair',shin_devig([4.04,3.71,1.64])[0]);print('jc_fair',shin_devig(jc)[0]);print('move_pp',[(b-a)*100 for a,b in zip(shin_devig([4.5,4.0,1.7])[0],shin_devig([4.75,4.2,1.65])[0])])\""
+ },
+ "same_source_audit": {
+  "jc_p0": [
+   4.3,
+   3.7,
+   1.57
+  ],
+  "marked_in_inputs": {
+   "n_same_as_jc": 1,
+   "n_same_loose_2of3": 2,
+   "same_companies": [
+    "竞*官方"
+   ]
+  },
+  "independent_recount": {
+   "n_eu_records": 55,
+   "n_companies": 28,
+   "n_same_as_jc": 1,
+   "n_same_loose_2of3": 2,
+   "strict_records": [
+    {
+     "company": "竞*官方",
+     "odds": [
+      4.3,
+      3.7,
+      1.57
+     ],
+     "t": "2026-12-31T08:31:16.948587"
+    }
+   ],
+   "loose_2of3_records": [
+    {
+     "company": "数据源G",
+     "odds": [
+      4.3,
+      3.8,
+      1.57
+     ],
+     "matched": [
+      "主",
+      "客"
+     ],
+     "t": "2026-12-31T08:31:16.948587"
+    },
+    {
+     "company": "竞*官方",
+     "odds": [
+      4.3,
+      3.7,
+      1.57
+     ],
+     "matched": [
+      "主",
+      "平",
+      "客"
+     ],
+     "t": "2026-12-31T08:31:16.948587"
+    }
+   ]
+  },
+  "raw_pool_crosscheck": {
+   "platform_odds_for_match_id_26148126": {
+    "n_records": 55,
+    "n_companies": 28,
+    "n_strict": 1,
+    "n_loose_2of3": 2
+   },
+   "pool_800_records_strict_triplet_count": 1
+  },
+  "unique_strict_same_source": true,
+  "verdict": "独立逐条核对与锚文件标记一致：n_same_as_jc=1、n_same_loose_2of3=2；「竞*官方」4.3/3.7/1.57 为本场 55 条 eu_records 及全池 800 条中唯一严格三向同源记录，另有「数据源G」4.3/3.8/1.57 与主、客两项等值的 2/3 邻近记录。准确表述为「非完全独立源」：28 家均为掩码聚合源，池内已检出与竞彩同源记录及邻近影记录，且其余记录无法排除共享上游报价或口径换算，故平台指数不可称完全独立源，仅作方向一致性参考，不构成对本地结论的独立验证。",
+  "sample_tier": "观察级（严格同源 n=1；不外推、不作能力结论）"
+ },
+ "eu_latest_check": {
+  "eu_latest": {
+   "company": "数据源I(英国)",
+   "odds": [
+    4.04,
+    3.71,
+    1.64
+   ],
+   "changed_at": "2026-12-31T09:21:40.913523"
+  },
+  "eu_devig": {
+   "shin_z": 0.064276,
+   "overround": 1.126823,
+   "return_rate": 0.88745,
+   "eu_fair": [
+    0.20914,
+    0.23039,
+    0.56047
+   ],
+   "eu_fair_dir": "客",
+   "anchor_match": true
+  },
+  "jc_no_hcap": {
+   "p0": [
+    4.3,
+    3.7,
+    1.57
+   ],
+   "shin_z": 0.07117,
+   "overround": 1.139771,
+   "return_rate": 0.87737,
+   "P0": [
+    0.1909,
+    0.2271,
+    0.5819
+   ],
+   "P0_precise": [
+    0.19094,
+    0.22714,
+    0.58192
+   ],
+   "P0_dir": "客"
+  },
+  "local_model_no_hcap": {
+   "model_1x2": [
+    0.1949,
+    0.2383,
+    0.5668
+   ],
+   "model_pick": "客"
+  },
+  "direction_comparison": {
+   "eu_vs_P0": "同向（客）",
+   "eu_vs_model_1x2": "同向（客）",
+   "P0_vs_model_1x2": "同向（客）",
+   "eu_minus_model_1x2_pp": [
+    1.42,
+    -0.79,
+    -0.63
+   ],
+   "P0_minus_model_1x2_pp": [
+    -0.4,
+    -1.12,
+    1.51
+   ],
+   "max_abs_eu_vs_P0_pp": 2.1453,
+   "input_max_abs_pp_vs_jc": 2.14,
+   "note_on_2_14": "external_check.max_abs_pp_vs_jc=2.14 对应 eu_latest 去水与竞彩 P0 去水的最大单项差（未取整 2.1453pp，主 1.82 / 平 0.32 / 客 -2.15）；若按全 55 条逐条对 jc_fair 取最大绝对差，则为 2.23pp（数据源I(英国) 06:10:36 [4.21,3.78,1.67]）。",
+   "eu_minus_jc_fair_pp": [
+    1.82,
+    0.32,
+    -2.15
+   ],
+   "eu_minus_jc_fair_basis": "统一采用 Shin 去水精确 jc_fair_1x2=[0.19094,0.22714,0.58192] 作基准，而非 preds_1231_result.json 中 4 位小数的 P0=[0.1909,0.2271,0.5819]；因此三项差值为 [+1.82,+0.32,-2.15]pp，与 max_abs_eu_vs_P0_pp=2.1453 自洽；若按 4 位 P0 相减则为 [+1.82,+0.33,-2.14]pp，属 0.01pp 取整口径差，不影响主向。"
+  },
+  "caliber_discipline": "欧系三向十进制赔率含各自水位（overround 1.126823、等价返奖率 88.75%），竞彩不让球行为含返奖率结算定价（overround 1.139771、返奖率 87.74%）；两者水位/返奖率口径不同，原始赔率（4.04/3.71/1.64 与 4.3/3.7/1.57）不可直接相减当作同概率价差；即便各自 Shin 去水后，eu_fair 与 P0 仍属不同定价口径，差值只作方向与口径差参考，不等于同一概率差。",
+  "sample_tier": "观察级（eu_latest 为单家公司单档快照；方向同向不构成独立验证）"
+ },
+ "company_spread": {
+  "n_records": 55,
+  "n_companies": 28,
+  "method": "每家公司取 max(t) 最新一档得 28 条，逐条 Shin 去水后取 argmax 为主向；另对全 55 条逐条复核",
+  "dir_counts_latest_28": {
+   "主": 0,
+   "平": 0,
+   "客": 28
+  },
+  "dir_counts_all_55": {
+   "主": 0,
+   "平": 0,
+   "客": 55
+  },
+  "dispersion_latest_28": {
+   "主": {
+    "mean": 0.19395,
+    "sd": 0.00691,
+    "min": 0.18016,
+    "max": 0.20977,
+    "range_pp": 2.96
+   },
+   "平": {
+    "mean": 0.22537,
+    "sd": 0.00564,
+    "min": 0.21597,
+    "max": 0.23865,
+    "range_pp": 2.27
+   },
+   "客": {
+    "mean": 0.58068,
+    "sd": 0.0087,
+    "min": 0.56047,
+    "max": 0.60093,
+    "range_pp": 4.05
+   }
+  },
+  "away_lead_over_second_min_pp": 32.53,
+  "away_lead_over_second_max_pp": 38.5,
+  "extremes": {
+   "min_away": {
+    "company": "数据源I(英国)",
+    "odds": [
+     4.04,
+     3.71,
+     1.64
+    ],
+    "away": 0.56047
+   },
+   "max_away": {
+    "company": "数据源G",
+    "odds": [
+     4.5,
+     3.9,
+     1.53
+    ],
+    "away": 0.60093
+   }
+  },
+  "reverse_pricing_companies": 0,
+  "robustness_excluding_same_source_and_liquidity": {
+   "excluded": [
+    "竞*官方",
+    "流动性(英国)"
+   ],
+   "n_companies": 26,
+   "dir_counts": {
+    "主": 0,
+    "平": 0,
+    "客": 26
+   }
+  },
+  "verdict": "28 家公司最新档与全部 55 条记录 Shin 去水后主向均为客（28/28、55/55），无主向或平向的反向定价公司；幅度离散度小（客向极差 4.05pp、标准差 0.00870；主 2.96pp、平 2.27pp），各公司客向领先次高项至少 32.53pp。该描述仅针对本场快照，不作能力结论或外推。"
+ },
+ "move_assessment": {
+  "company": "流动性(英国)",
+  "n_points": 2,
+  "from": "2026-12-31T05:51:40.177979",
+  "to": "2026-12-31T08:31:16.948587",
+  "window_seconds": 9576.77,
+  "odds_from": [
+   4.5,
+   4.0,
+   1.7
+  ],
+  "odds_to": [
+   4.75,
+   4.2,
+   1.65
+  ],
+  "prob_from": [
+   0.20402,
+   0.23135,
+   0.56463
+  ],
+  "prob_to": [
+   0.1942,
+   0.22136,
+   0.58444
+  ],
+  "delta_pp_recomputed": [
+   -0.98,
+   -1.0,
+   1.98
+  ],
+  "delta_pp_unrounded": [
+   -0.9823,
+   -0.9988,
+   1.9811
+  ],
+  "input_delta_pp": [
+   -0.98,
+   -1.0,
+   1.98
+  ],
+  "overround_from": 1.060458,
+  "overround_to": 1.054682,
+  "simple_norm_delta_pp": [
+   -0.99,
+   -1.0,
+   1.99
+  ],
+  "assessment": "独立复算 delta_pp 与锚文件、preds external_check 完全一致；最大绝对位移 1.98pp（客向），同时 overround 由 1.060458 降至 1.054682，去水后客向抬升中夹带少量水位压缩，简单倒数归一校验得 [-0.99,-1.00,+1.99]pp 量级一致。",
+  "boundary": "仅 2 个观测点、单家公司、单区间快照差，信息量为观察级；不得称趋势、升温、降温或临场迁移，不得外推。该窗口终点 08:31:16.948587 早于 eu_latest（数据源I(英国) 09:21:40.913523）约 50.4 分钟且为异公司，不可串联为连续序列。",
+  "trend_claim_allowed": false,
+  "sample_tier": "观察级（n_points=2）"
+ },
+ "hcap_two_layers": {
+  "handicap_marked": 1,
+  "handicap_meaning": "主队中央海岸 +1 受让",
+  "jc_handicap_odds_ph": [
+   2.02,
+   3.42,
+   2.85
+  ],
+  "P1": {
+   "source": "竞彩让球行 ph=[2.02,3.42,2.85] 经 Shin 去水",
+   "shin_z": 0.06944,
+   "overround": 1.13832,
+   "values": [
+    0.4451,
+    0.2492,
+    0.3056
+   ],
+   "dir": "主（主受让胜）",
+   "input_match": true
+  },
+  "model_hcap": {
+   "source": "本地模型让球结果分布（拟合层输出）",
+   "values": [
+    0.4332,
+    0.2512,
+    0.3156
+   ],
+   "dir": "主（主受让胜）"
+  },
+  "itemized_comparison": [
+   {
+    "item": "主（主受让胜）",
+    "P1": 0.4451,
+    "model_hcap": 0.4332,
+    "diff_pp_P1_minus_model": 1.19,
+    "dir_same": true
+   },
+   {
+    "item": "平（主队恰负 1 球）",
+    "P1": 0.2492,
+    "model_hcap": 0.2512,
+    "diff_pp_P1_minus_model": -0.2,
+    "dir_same": true
+   },
+   {
+    "item": "客（客队净胜 ≥2 球）",
+    "P1": 0.3056,
+    "model_hcap": 0.3156,
+    "diff_pp_P1_minus_model": -1.0,
+    "dir_same": true
+   }
+  ],
+  "layer_agreement": "主向一致（均为主受让胜），三项差依次为 +1.19pp / -0.20pp / -1.00pp；P1 四项和因四舍五入为 0.9999，model_hcap 和为 1.0000；逐项差仅表征两层各自数值差异，不可相减当价差或混用。",
+  "no_hcap_vs_hcap_reconciliation": {
+   "P0_no_hcap": [
+    0.1909,
+    0.2271,
+    0.5819
+   ],
+   "P0_dir": "客",
+   "model_1x2_no_hcap": [
+    0.1949,
+    0.2383,
+    0.5668
+   ],
+   "model_1x2_dir": "客",
+   "P1_dir": "主（主受让胜）",
+   "model_hcap_dir": "主（主受让胜）",
+   "why_not_contradictory": "+1 主受让结算行把结果重新划分：让球「主」= 中央海岸 +1 后取胜，即 1x2 的主胜、平局与客队恰胜 1 球之并集；让球「平」= 客队恰胜 1 球；让球「客」= 客队净胜 ≥2 球。故不让球层客向 58.19% / 模型客向 56.68% 与让球层主受让胜 44.51% / 43.32% 描述同一场比赛的不同结算集合，不构成方向矛盾。",
+   "within_model_identity_only": "本地模型两层输出的内部集合映射（同一参数，仅用于说明不矛盾）：model_1x2[主]+model_1x2[平]=0.1949+0.2383=0.4332=model_hcap[主]；model_hcap[平]+model_hcap[客]=0.2512+0.3156=0.5668=model_1x2[客]。此为集合恒等，非跨口径价差。"
+  }
+ },
+ "platform_label_check": {
+  "n": 2,
+  "records": [
+   {
+    "id": 1504498,
+    "model": "澳大利亚超·精英-V6",
+    "predict_type": "away",
+    "confidence": 5.0,
+    "status": "pending",
+    "predicted_at": "2026-12-30 11:03:50.061988"
+   },
+   {
+    "id": 1504499,
+    "model": "澳大利亚超专精-蒙古超·进化V2",
+    "predict_type": "away",
+    "confidence": 5.0,
+    "status": "pending",
+    "predicted_at": "2026-12-30 11:13:30.545794"
+   }
+  ],
+  "types": [
+   "away",
+   "away"
+  ],
+  "selection": "单选",
+  "label_dir": "客",
+  "matches_local_no_hcap_dir": true,
+  "local_no_hcap_dir": "客",
+  "platform_own_three_way": [
+   4.8,
+   3.9,
+   1.63
+  ],
+  "platform_own_three_way_note": "两条模型记录自带三向完全相同（4.8/3.9/1.63），倒数归一为 [0.19322,0.23780,0.56898]，主向为客，与本地不让球主向一致；两条记录共用同一报价三元组，不属两条独立证据。",
+  "confidence_range": [
+   5.0,
+   5.0
+  ],
+  "caliber": "confidence 5.0 为平台未校准输出、status=pending 未结算，无概率含义，不作本地结论置信度；n=2 仅观察级。",
+  "single_vs_double_rule": "平台 predict_type 为单选标签（覆盖 1/3 结果面），与双选标签（覆盖 2/3 结果面）口径不同，不可并列计数或加总；亦不可与本地三向概率、让球行主向并列或加总。本场 2 条均为单选 away，仅作不放大的方向标签比对。",
+  "sample_tier": "观察级（n=2，pending）"
+ },
+ "layer_discipline": {
+  "statement": "三层口径严格分离：(A) 不让球层＝jc p0/P0、eu_latest/eu_fair、model_1x2 与平台单选 away 标签；(B) +1 让球层＝jc ph/P1、model_hcap；(C) 时序迁移层＝流动性(英国) 2 点快照差。层内可比较主向或差值，层间不得混用数值、不得相减当价差、不得把让球行主向读作不让球方向信号。",
+  "water_vs_return_rate": "欧系水位（overround 1.126823）与竞彩返奖率（0.87737）不可相减作为同概率价差；Shin 去水后仍分属不同定价口径。",
+  "sample_rule": "同源严格记录 n=1、平台预测 n=2、迁移点 n=2，均 n<30，一律观察级，不外推、不作能力结论。",
+  "violations": []
+ },
+ "key_findings": [
+  "同源复核：eu_records 55 条/28 家中与竞彩不让球 4.3/3.7/1.57 严格一致 1 条（竞*官方，2026-12-31T08:31:16.948587），放宽到 ≥2/3 等值 2 条（另含数据源G 4.3/3.8/1.57）；全池 800 条严格三元组亦仅此 1 条。结论为「非完全独立源」，不构成对本地结论的独立验证；n=1 观察级。",
+  "eu_latest（数据源I(英国) 4.04/3.71/1.64）Shin 去水得 [0.20914,0.23039,0.56047]，主向客；与竞彩 P0 [0.1909,0.2271,0.5819] 及本地 model_1x2 [0.1949,0.2383,0.5668] 同向（客）。eu-P0 差 [+1.82,+0.32,-2.15]pp，属水位与返奖率跨口径差，不可相减当同概率价差。",
+  "主向一致性：28 家公司最新档 28/28 为客，全部 55 条 55/55 为客，无反向定价公司；客向去水概率 0.56047~0.60093（极差 4.05pp、标准差 0.00870），各公司客向领先次高项 ≥32.53pp；剔除竞*官方与流动性(英国) 后 26 家仍全部客向。",
+  "时序迁移：流动性(英国) 仅 n_points=2（05:51:40.177979→08:31:16.948587，9576.77 秒），独立复算 delta_pp=[-0.98,-1.00,+1.98]，与存档一致；属单区间观察级快照差，不得称趋势。",
+  "让球两层：P1=[0.4451,0.2492,0.3056] 与 model_hcap=[0.4332,0.2512,0.3156] 主向均为「主（主受让胜）」，逐项差 +1.19/-0.20/-1.00pp；不让球 P0、model_1x2 主向为客，与让球层主受让胜因 +1 结算集合重划而不矛盾，两层数值不可混用。",
+  "平台标签：2 条模型预测均为 away（confidence 5.0、pending），与本地不让球主向「客」一致；两条自带三向相同（4.8/3.9/1.63），confidence 未校准，单选标签不可与双选或三向概率并列、加总；n=2 观察级。"
+ ],
+ "caveats": [
+  "平台欧系指数池为 28 家掩码聚合源，含 1 条与竞彩完全一致的「竞*官方」记录与 1 条 2/3 等值邻近记录，故不得称「完全独立源」；其余记录亦不能排除共享上游报价或口径换算。",
+  "欧系水位与竞彩返奖率口径不同，原始赔率差与去水后差值均不等于同一概率的价格差；eu_latest 为单家公司单档快照，不等于市场共识。",
+  "全部时序线索仅 2 个观测点、单家公司、单区间，禁止趋势/升温/降温/临场迁移表述，且迁移窗口终点早于 eu_latest 约 50.4 分钟且为异公司。",
+  "平台 confidence 5.0 未校准、预测状态 pending，不作本地结论置信度；平台历史统计不等于本地引擎表现。",
+  "本文件只做概率与方向口径复核，不含任何交易类操作指引、收益性提示或资金安排建议；n<30 样本一律观察级，不外推、不作能力结论。"
+ ]
+}

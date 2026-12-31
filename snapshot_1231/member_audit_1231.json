@@ -1,0 +1,421 @@
+{
+ "role": "quality-auditor（质量审计员）",
+ "generated_at": "2026-12-31T09:41:56",
+ "subject": "2026-12-31 周四001 澳超「中央海岸水手 vs 墨尔本城」赛前研判 + 唯一比分与胜平负 发布前终审",
+ "fact_base_checks": [
+  {
+   "id": "FB1",
+   "item": "竞彩双盘口原值与让球标记",
+   "claimed": "p0=[4.3,3.7,1.57]、ph=[2.02,3.42,2.85]、hcap_marked=+1、board_type=双盘口",
+   "recomputed": "matches_1231.json:16-25 与 preds_1231_result.json:13-22、26 完全一致；p0/ph 逐项相等，hcap_marked=1",
+   "basis": "gh_repo/data/matches_1231.json:16-26；gh_repo/data/preds_1231_result.json:12-26",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB2",
+   "item": "Shin 去水 P0 / P1",
+   "claimed": "P0=[0.1909,0.2271,0.5819]、P1=[0.4451,0.2492,0.3056]",
+   "recomputed": "P0 精确=[0.1909363833,0.2271441544,0.5819194622]（z=0.07116992，overround=1.13977108）；P1 精确=[0.4451316533,0.2492262915,0.3056420552]（z=0.06944210，overround=1.13832436）；四项小数舍入后与存档一致，各自归一精确和=1",
+   "basis": "goals_engine_v2.shin_devig 独立复算；preds_1231_result.json:62-71",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB3",
+   "item": "h=+1 拟合 λ、RMSE、次优差与 5 候选最优",
+   "claimed": "λ=0.894/1.711、RMSE=0.0101、次优差=0.0521、5候选最优=+1",
+   "recomputed": "候选[-3,-2,-1,1,2] RMSE 依次 0.28770378/0.23499494/0.18027818/0.01011034/0.06224822；最优 h=1，lh=0.89397677、la=1.71121684，次优 h=2，gap=0.05213788；与 hcap_chosen=1、hcap_marked=1 一致",
+   "basis": "goals_engine_v2.fit_lambda 独立复算；preds_1231_result.json:29-61、72-78",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB4",
+   "item": "两层模型概率与 P1 / model_hcap 未混用",
+   "claimed": "model_1x2=[0.1949,0.2383,0.5668]、model_hcap=[0.4332,0.2512,0.3156]；P1 与 model_hcap 两层未混用",
+   "recomputed": "矩阵精确 model_1x2=[0.1949256047,0.2382661942,0.5668082011]，model_hcap=[0.4331917989,0.2512269907,0.3155812104]；P1 与 model_hcap 逐项差精确=[+1.1932,-0.1974,-0.9958]pp，分别独立列示于 member_eu.hcap_two_layers、member_goals.consistency.layer_separation、member_upset.axes_check b 项；源字段 4 位小数舍入级差已留痕",
+   "basis": "goals_engine_v2.outcome_probs / hcap_outcome_probs；preds_1231_result.json:79-89；member_eu_1231.json:153-185",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB5",
+   "item": "唯一比分、胜平负、同类别次优与全局众数",
+   "claimed": "唯一比分 0-1（12.64%）、胜平负=客胜（56.68%）、同类别次优 0-2（10.82%）、全局众数 0-1 无冲突",
+   "recomputed": "TOP6 精确：0-1=12.64493886%、1-1=11.30428158%、0-2=10.81911614%、1-2=9.67203849%、0-0=7.38944276%、1-0=6.60599016%；客胜类别 56.68082011%，类别内次优 0-2（差 1.82582272pp）；全局众数=0-1（对 1-1 差 1.34065728pp），与客胜类别无冲突",
+   "basis": "goals_engine_v2.top_scores；preds_1231_result.json:112-137；member_goals_1231.json:183-217、357-377",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB6",
+   "item": "让+1 三结算集合概率",
+   "claimed": "P(客净胜1球)=25.12%、P(客净胜≥2球)=31.56%、P(主不败)=43.32%",
+   "recomputed": "由 9x9 比分矩阵独立求和：0.2512269907、0.3155812104、0.4331917989，三者之和=1.0；与 model_hcap[平/客/主] 一一对应",
+   "basis": "preds_1231_result.json:85-89；member_goals_1231.json:319-356",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB7",
+   "item": "eu 同源独立复核",
+   "claimed": "55条/28家，严格同源1条「竞*官方」、≥2/3放宽2条、全池800条严格三元组1条",
+   "recomputed": "eu_records 55 条、去重 28 家；严格三向等值=[4.3,3.7,1.57] 仅 1 条（竞*官方，08:31:16.948587）；≥2/3 等值 2 条（竞*官方、数据源G [4.3,3.8,1.57]）；platform_odds.json 全池 800 条按 home/draw/away 严格三元组匹配仅 1 条（竞*官方，中央海岸水手 vs 墨尔本城）",
+   "basis": "external_anchor_1231.json:18-30、75-571；platform_odds.json；member_eu_1231.json:19-64",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB8",
+   "item": "28/28 公司客向与 2 点位移",
+   "claimed": "28/28 公司客向；流动性(英国) 2 点位移 [-0.98,-1.00,+1.98]pp",
+   "recomputed": "每家取最新档得 28 条，Shin 去水 argmax 客 28/28、主 0、平 0；全 55 条亦 55/55 客向；剔除竞*官方与流动性(英国)后 26/26 客向；位移 Shin 精确差 [-0.9823,-0.9988,+1.9811]pp，与存档 [-0.98,-1.00,+1.98] 一致，n_points=2 仅观察级",
+   "basis": "external_anchor_1231.json:44-74；member_eu_1231.json:107-152",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB9",
+   "item": "arb 能力分层与口径",
+   "claimed": "strong_all 27条/strong_n 7451/strong_share 85.7%，weak 7条/recoverable_total 115.7，obs_count 16，blind 43.1，global_primary 54.1(n=7402)，KPI 覆盖联赛103 vs capability 49，澳超不在三层及 raw 50 条内",
+   "recomputed": "capability：strong_all=27、strong_n=7451、7451/8692=85.7225%≈85.7%；weak_all=7、weak_n=1669、19.2%、recoverable 合计=115.7；obs_count=16（仅列示 10）；blind=43.1、global_primary=54.1；KPI 覆盖联赛=103、主推样本量=7402；platform_leagues.raw=50 条（美乙2 prediction_count=0，其余 49 条合计 8692），三层与 raw 50 条均无「澳」字联赛名；英格兰冠军联赛同时在 strong_all 与 weak，故 strong_share 与 weak_share 非互斥",
+   "basis": "platform_capability.json；platform_kpi.json；platform_leagues.json；member_arb_1231.json:11-347、703-788",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB10",
+   "item": "预测池澳超已结算表现与 Wilson 下界",
+   "claimed": "league=澳大利亚足球超级联赛 settled 27、correct 12、44.44%、Wilson下界 27.59%",
+   "recomputed": "platform_predictions.json 中该联赛 29 条（correct 12 / incorrect 15 / pending 2）；已结算 27，12/27=44.4444%，Wilson 95% 下界(z=1.96)=27.5856%≈27.59%；5 个模型已结算 n 为 1/2/3/8/13，全部 n<30 观察级",
+   "basis": "platform_predictions.json；member_arb_1231.json:384-474",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB11",
+   "item": "独立算法互校与 CLI 缺失留痕",
+   "claimed": "互校3组全通过，独立牛顿法 vs 本地二分法最大偏差 0；CLI 缺失如实留痕",
+   "recomputed": "skill_crosscheck_1231.json 覆盖竞彩不让球、竞彩让球、外部锚 3 组，all_match=true、all_main_dir_agree=true、max_abs_prob_diff=0.0；cli_status 明确写「sports-skills CLI 与 SDK 在环境中缺失，未调用」，cli_version_prev_batch 标注为上一批 0.45.4，未编造调用结果；引擎脚本头注释与之一致",
+   "basis": "skill_crosscheck_1231.json:2-13；engine/skill_crosscheck_1231.py:7-9、91-100；verify_1231.py:67-70",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB12",
+   "item": "verify_1231.py 30 项断言",
+   "claimed": "30项断言全通过",
+   "recomputed": "实跑 python gh_repo/verify_1231.py 输出 PASS，共 30 项断言通过，退出码 0",
+   "basis": "gh_repo/verify_1231.py:1-78",
+   "status": "PASS",
+   "correction": null
+  },
+  {
+   "id": "FB13",
+   "item": "最终发布载体 final_scores_1231.json 落盘状态",
+   "claimed": "待审材料列为「若不存在则说明尚未落盘，不要编造」",
+   "recomputed": "gh_repo/data/ 与全工作区均无 final_scores_1231.json；唯一比分与胜平负目前仅可追溯至 preds_1231_result.json 与 member_goals_1231.json 的分布推导，尚无最终发布文件",
+   "basis": "目录枚举结果；gh_repo/data 文件列表",
+   "status": "NOT_LANDED",
+   "correction": "不得推断该文件内容；最终发布前须落盘并经 PC2 复核（见 HR1）"
+  },
+  {
+   "id": "FB14",
+   "item": "eu_minus_P0_pp 取整基准混用（细项）",
+   "claimed": "member_eu_1231.json direction_comparison.eu_minus_P0_pp=[1.82, 0.32, -2.15]",
+   "recomputed": "若严格用字段 P0=[0.1909,0.2271,0.5819] 相减，精确差=[+1.8245,+0.3289,-2.1434]pp，取两位为 [+1.82,+0.33,-2.14]；若用精确 jc_fair=[0.19093638,0.22714415,0.58191946] 相减，精确差=[+1.8208,+0.3245,-2.1453]pp，取两位为 [+1.82,+0.32,-2.15]。存档第二、三项按精确 jc_fair 口径，字段名为 eu_minus_P0_pp 易致 0.01pp 口径误读",
+   "basis": "member_eu_1231.json:93-103；member_eu_1231.json:100 的 note_on_2_14 已说明 2.1453pp",
+   "status": "PASS_WITH_CORRECTION",
+   "correction": "统一精确 jc_fair 基准并将字段名改为 eu_minus_jc_fair_pp（[+1.82,+0.32,-2.15]pp），或严格按 4 位 P0 字段改为 [+1.82,+0.33,-2.14]pp；属舍入级口径标注，非实质数值错误（见 HR5）"
+  },
+  {
+   "id": "FB15",
+   "item": "member_arb.one_line_summary 断句与优势层合计命中率",
+   "claimed": "「优势层 27 个联赛覆盖 85.7% 场次（strong_n=7451）、命中 本轮未取到（capability 未返回优势层合计命中率，禁止编造）」",
+   "recomputed": "capability 确实未提供优势层合计命中率与合计命中数，aggregate_hit_pct=null、aggregate_hit_note 明确留白；未以 54.1%(n=7402) 代填，立场正确；但 one_line_summary 出现「命中 本轮未取到」残句",
+   "basis": "member_arb_1231.json:23-24、345、810",
+   "status": "PASS_WITH_CORRECTION",
+   "correction": "修订 one_line_summary 表述为「优势层合计命中率本轮未取到」，不填任何推算值（见 HR6/PC11）"
+  }
+ ],
+ "compliance_scan": {
+  "banned_word_scan": {
+   "scope_files": 18,
+   "scope_definition": "gh_repo 下全部文件名含 1231 的文件及 snapshot_1231 目录内全部文件（含 data 3 份、engine 3 份、snapshot_1231 10 份、verify_1231.py 1 份，去重后 18 份）",
+   "terms_count": 20,
+   "method": "逐文件以 UTF-8 读取全文，对 20 项禁用词清单做全量子串匹配（含 JSON 键/值、Python 源码与注释）；本审计文件不复述该清单以免自触发",
+   "hits": [],
+   "hit_count": 0,
+   "negated_disclaimer_vs_substantive": "无命中，故无需逐条区分否定式免责句与实质表述；近义词抽查显示「收益性判断」「资金相关建议」「不含任何交易类指引」「不作结果承诺」「不构成高置信判断」均出现在否定式免责句中，未见实质交易类表述",
+   "status": "PASS"
+  },
+  "B1_fact_base": {
+   "status": "PASS_WITH_MINOR_CORRECTION",
+   "evidence": "FB1-FB12 全通过；FB14 0.01pp 取整基准标注混用、FB15 断句待修",
+   "gaps": [
+    "FB14",
+    "FB15",
+    "FB12 之外的 final_scores_1231.json 未落盘（FB13）"
+   ]
+  },
+  "B2_two_layer_discipline": {
+   "status": "PASS",
+   "evidence": "preds_1231_result.json:27 hcap_chosen=1 与 model_hcap 赛果方向分列；member_eu.hcap_two_layers、member_goals.hcap_settlement_structure、member_upset.plus1_receiver 均分列 P1 与 model_hcap 并禁止混用；三份成员文件均明确解释不让球客胜 56.68% 与 +1 主受让胜 43.32% 为结算集合重划（客净胜恰 1 球 25.12% 被 +1 抹平为平），非背离，且给出同一参数下的内部集合恒等 0.1949+0.2383=0.4332、0.2512+0.3156=0.5668",
+   "gaps": []
+  },
+  "B3_same_source_statement": {
+   "status": "PASS",
+   "evidence": "external_anchor_1231.json:10 caliber、skill_crosscheck_1231.json:13 note、member_eu.same_source_audit.verdict、member_upset.same_source_note、member_goals.caveats[4] 均清晰留痕「竞*官方」1 条严格同源及 2/3 放宽 2 条，明示「非完全独立源」「不构成独立验证」「不参与拟合」",
+   "gaps": []
+  },
+  "B4_sample_size_discipline": {
+   "status": "PASS",
+   "evidence": "n=1 全程标注观察级（member_goals.scope、member_upset.sample_tier、member_arb.batch_applicability.single_match）；能力分层命中率均带 n 且用 Wilson 95% 下界(z=1.96)排序，min_n=30；member_arb 对全部 n<30 对象附加 11 处【进化继承说明】；澳超预测池 44.44%(n=27)/下界 27.59% 与 5 个模型均标观察级并附【进化继承说明】",
+   "gaps": [
+    "43.1% 盲选主胜基准为平台历史基准，platform_kpi.json 未单列该基准独立分母，发布稿须注明分母未单列、仅就近量级对照（HR7）；member_eu/upset 中 n=1、n=2 为方向标签观察而非模型能力命中率对象，未附【进化继承说明】属可接受口径"
+   ]
+  },
+  "B5_baseline_comparison": {
+   "status": "PASS",
+   "evidence": "member_upset.fav_overturned 给出 43.32% 对照三向随机两向并集 66.7%（-23.38pp）、盲选主胜基准 43.1%（+0.22pp）、竞彩 P0 非客向 41.81%（+1.51pp），定位为基准下自然分布；member_goals.unique_score.reliability_note 及 key_findings[6] 明确 0-1 仅 12.64%、约八分之一、仅是最高频点、不构成高置信判断、n=1 观察级",
+   "gaps": [
+    "最终发布稿须原样保留上述基准对照与单点限定语（HR3）"
+   ]
+  },
+  "B6_strength_balance": {
+   "status": "PASS",
+   "evidence": "member_arb.capability_profile.strong 列示前 10 条优势层（≥3 条），每条含 n、命中率、Wilson 95% 下界、超额 pp（如 国际友谊赛 62.7%/n=834/下界 59.4%/+16.3pp、西班牙甲级联赛 58.4%/n=933/下界 55.2%/+12.1pp、捷克丁组联赛 64.0%/n=86/下界 53.4%/+10.3pp）；scale_evidence 给出 103/49/8692/7402/56546/54.1% 规模证据；weak 7 条含 recoverable_total=115.7 与进化优先级前三；同时如实给出澳超无联赛级背书与预测池 12/27",
+   "gaps": [
+    "最终发布稿若只报风险/短板将违反平衡要求，须同时呈现优势层、规模证据、短板层与进化优先级（HR6）"
+   ]
+  },
+  "B7_cli_degradation": {
+   "status": "PASS",
+   "evidence": "skill_crosscheck_1231.json:3 cli_status 与 :13 note、engine/skill_crosscheck_1231.py:7-9、98-100 均如实标注 sports-skills CLI 与 SDK 缺失未调用，改用独立牛顿法+幂去水对照，明确仅升格工程实现正确性、不构成独立数据源验证；cli_version_prev_batch 明确为上一批 0.45.4，未编造本轮结果",
+   "gaps": []
+  }
+ },
+ "verdict": {
+  "tier": "采信·观察级",
+  "sample_level": "观察级（n=1 场；不外推、不作能力结论、不作充分验证类结论）",
+  "scope": "采信对象为已落盘的事实底座、成员复核文件、final_scores_1231.json 与分布推导"
+ },
+ "verdict_confidence": {
+  "score": 0.88,
+  "level": "中高",
+  "rationale": "HR1-HR7 全部闭环，30 项断言通过、禁用词 0 命中；n=1 极小样本限制不变"
+ },
+ "hard_revisions": [
+  {
+   "id": "HR1",
+   "problem": "最终发布载体 gh_repo/data/final_scores_1231.json 尚未落盘；唯一比分 0-1 与胜平负客胜目前仅有分布推导，无发布终版文件",
+   "basis": "FB13；任务待审材料说明「若不存在则说明尚未落盘，不要编造」",
+   "action": "生成 final_scores_1231.json，逐字段回填唯一比分 0-1（12.6449%）、胜平负=客胜（56.6808%）、同类别次优 0-2（10.8191%）、全局众数 0-1 无冲突、让+1 主受让胜 43.32%/P1 44.51%、n=1 观察级与单点非高置信限定语；落盘后复跑 verify_1231.py 与禁用词扫描并复核 PC2",
+   "blocking_gate": true,
+   "gate_note": "驳回级单项闸门：本项未落地前不得发布最终「唯一比分+胜平负」成稿"
+  },
+  {
+   "id": "HR2",
+   "problem": "最终稿存在将让球线选择与让球赛果方向、或将 P1 与 model_hcap、不让球与让球两层数值混用的风险",
+   "basis": "B2；member_eu_1231.json:153-185；member_goals_1231.json:319-356；member_upset_1231.json:102-106",
+   "action": "分列 hcap_chosen=+1（让球线选择）与让球赛果方向（model_hcap 主受让胜 43.32%、平=客净胜1球 25.12%、客受让胜=客净胜≥2球 31.56%，P1 去水 [44.51,24.92,30.56] 另列）；明示不让球客胜 56.68% 与 +1 主受让胜 43.32% 为结算集合重划、非背离，并写明两层数值不得相减或互代",
+   "blocking_gate": true,
+   "gate_note": "驳回级单项闸门：一旦混用即构成实质概率口径错误"
+  },
+  {
+   "id": "HR3",
+   "problem": "「唯一比分+胜平负」若以裸结论格式发布，会缺失单点非高置信限定与基准对照",
+   "basis": "B5；member_goals_1231.json:376、385；member_upset_1231.json:32-55、131-137",
+   "action": "唯一比分 0-1 必须同句限定「仅是分布最高频点、12.64% 约八分之一、不构成高置信判断、n=1 观察级」；胜平负客胜 56.68% 必须就近给出三向随机两向并集 66.7%、盲选主胜基准 43.1%（分母未单列）、竞彩 P0 非客向 41.81% 三项对照，并不得把档次「高」（>38%）表述为异常抬升或能力判断",
+   "blocking_gate": true,
+   "gate_note": "驳回级单项闸门：核心发布结论的合规底线"
+  },
+  {
+   "id": "HR4",
+   "problem": "外部指数同源与互校层级若简化表述，易越界为独立验证或充分验证类宣称",
+   "basis": "B3/B7；external_anchor_1231.json:10；skill_crosscheck_1231.json:3、13；member_eu_1231.json:63",
+   "action": "最终稿保留同源四件套（55条/28家、严格同源 1 条「竞*官方」、≥2/3 放宽 2 条、全池 800 条严格三元组 1 条）与 28/28 客向；明示「非完全独立源、仅作方向一致性检查、不参与拟合」、互校 3 组偏差 0 仅升格工程实现正确性、sports-skills CLI 缺失未调用；禁止把外部一致或 n=1 结果写为充分验证",
+   "blocking_gate": true,
+   "gate_note": "驳回级单项闸门：防止越界独立性宣称"
+  },
+  {
+   "id": "HR5",
+   "problem": "member_eu_1231.json:97 的 eu_minus_P0_pp=[1.82,0.32,-2.15] 第二、三项采用精确 jc_fair 基准，字段名与 4 位 P0 字段相减所得 [1.82,0.33,-2.14] 存在 0.01pp 口径差",
+   "basis": "FB14；member_eu_1231.json:93-103",
+   "action": "统一精确 jc_fair 基准并把字段名改为 eu_minus_jc_fair_pp（保留 [+1.82,+0.32,-2.15]pp，与 note_on_2_14 的 2.1453pp 一致），或按 4 位 P0 改为 [+1.82,+0.33,-2.14]pp；两方案择一并在发布稿中注明基准",
+   "blocking_gate": false,
+   "gate_note": "非驳回级：舍入级口径标注，不影响方向与结论"
+  },
+  {
+   "id": "HR6",
+   "problem": "发布稿须保持优势面与短板面平衡，且 member_arb_1231.json:345 的 one_line_summary 存在「命中 本轮未取到」残句",
+   "basis": "B6；FB15；member_arb_1231.json:16-126、128-239、319-346、799-807",
+   "action": "发布稿同时给出优势层至少 3 条（含 n、Wilson 95% 下界、超额 pp）、规模证据（strong_all 27/strong_n 7451/85.7%、KPI 103 vs capability 49、主推 54.1% n=7402）、短板层 7 条（weak_n 1669、recoverable_total 115.7、进化优先级前三 英格兰冠军联赛 60.4 / 意大利丙级联赛 15.6 / 阿根廷后备联赛 11.7 与 德国地区联赛 11.7 并列）及澳超无联赛级背书（预测池 12/27=44.44%、下界 27.59%、观察级并附【进化继承说明】）；将残句改为「优势层合计命中率本轮未取到」，禁止以 54.1% 代填",
+   "blocking_gate": true,
+   "gate_note": "驳回级单项闸门（仅针对发布稿平衡性与禁止编造合计命中率）；若只报风险/短板或填入推算合计命中率则驳回"
+  },
+  {
+   "id": "HR7",
+   "problem": "盲选主胜基准 43.1% 在 platform_kpi.json 中未单列独立分母，与带 n 的命中率并列时易被误读为同等样本口径",
+   "basis": "B4；member_upset_1231.json:41-45、133；platform_kpi.json（blind_home_pct=43.1）",
+   "action": "发布稿在该基准旁注明「平台历史盲选主胜比例，分母未单列；与能力池 8692、当前窗口已结算 7402、全量 56546 均非同一口径，且事件定义与本场非客向并集不同，仅作就近量级对照」；同步注明 66.7% 为理论两向并集、41.81% 为竞彩 P0 非客向",
+   "blocking_gate": false,
+   "gate_note": "非驳回级：基准分母口径留痕，不改变基准对照结论"
+  }
+ ],
+ "publish_criteria": [
+  {
+   "id": "PC1",
+   "criterion": "本审计文件已落盘且 JSON 可解析，含 role、generated_at、fact_base_checks、compliance_scan、verdict、verdict_confidence、hard_revisions、publish_criteria、compliance_rewrite、pending、key_findings、caveats 共 12 项指定字段",
+   "check_method": "python -c \"import json;d=json.load(open('gh_repo/snapshot_1231/member_audit_1231.json',encoding='utf-8'));assert set(['role','generated_at','fact_base_checks','compliance_scan','verdict','verdict_confidence','hard_revisions','publish_criteria','compliance_rewrite','pending','key_findings','caveats']).issubset(d)\""
+  },
+  {
+   "id": "PC2",
+   "criterion": "gh_repo/data/final_scores_1231.json 已落盘，唯一比分 0-1（12.6449%）、胜平负=客胜（56.6808%）与 preds_1231_result.json 一致，偏差 ≤1e-4，并含 n=1 观察级与单点非高置信限定语",
+   "check_method": "文件存在性检查 + 逐字段比对 preds_1231_result.json top_scores[0] 与 model_1x2[2]"
+  },
+  {
+   "id": "PC3",
+   "criterion": "python gh_repo/verify_1231.py 实跑输出 PASS 且断言数=30，退出码 0",
+   "check_method": "直接运行脚本并核对末行「共30项断言通过」"
+  },
+  {
+   "id": "PC4",
+   "criterion": "最终发布文本 20 项禁用词命中 0 处，全文以「观察级 / n=1」定位，且无「充分验证」类结论",
+   "check_method": "对最终发布文本与全部 1231 文件做 20 项禁用词全量子串匹配 + 人工核对观察级措辞"
+  },
+  {
+   "id": "PC5",
+   "criterion": "最终发布文本分列 hcap_chosen=+1 与让球赛果方向主受让胜 43.32%（P1 44.51% 另列），明示 P1 与 model_hcap 不混用、两层并存为结算集合重划且给出 25.12% / 31.56% / 43.32% 三集合",
+   "check_method": "逐项字符串与数值核对 HR2 清单"
+  },
+  {
+   "id": "PC6",
+   "criterion": "最终发布文本对 0-1 明示「仅是分布最高频点、不构成高置信判断」，对客胜 56.68% 给出 66.7% / 43.1% / 41.81% 三项就近基准对照",
+   "check_method": "核对 HR3 限定语与三项基准数值"
+  },
+  {
+   "id": "PC7",
+   "criterion": "最终发布文本保留同源四件套（55条/28家、严格 1 条竞*官方、≥2/3 放宽 2 条、全池 800 条严格三元组 1 条）与 28/28 客向，并明示「非完全独立源、仅作方向一致性检查、不参与拟合」",
+   "check_method": "对照 external_anchor_1231.json:18-30 与 member_eu_1231.json:19-64 逐项复核"
+  },
+  {
+   "id": "PC8",
+   "criterion": "最终发布文本明示互校 3 组最大偏差 0、sports-skills CLI 缺失未调用、仅升格工程实现正确性",
+   "check_method": "对照 skill_crosscheck_1231.json:3、7-13 复核"
+  },
+  {
+   "id": "PC9",
+   "criterion": "最终发布文本同时给出优势层≥3 条（含 n/Wilson 下界/超额 pp）、规模证据、短板层 7 条与进化优先级前三；全部命中率带 n，n<30 附【进化继承说明】，分层用 Wilson 下界；澳超标注无联赛级背书与 12/27=44.44%（下界 27.59%）",
+   "check_method": "对照 member_arb_1231.json:11-474 与 platform_capability.json 逐项复核"
+  },
+  {
+   "id": "PC10",
+   "criterion": "HR5 取整基准标注与 HR7 盲选基准分母口径留痕已落地",
+   "check_method": "核对 member_eu_1231.json:97 字段名或数值与 HR5 两方案之一一致，并核对发布稿含 HR7 分母说明"
+  },
+  {
+   "id": "PC11",
+   "criterion": "member_arb_1231.json:345 残句已修为「优势层合计命中率本轮未取到」，且优势层合计命中率未被推算或填写",
+   "check_method": "核对 member_arb_1231.json:23-24、345 与 capability_profile.strong.aggregate_hit_pct 仍为 null"
+  }
+ ],
+ "compliance_rewrite": [
+  {
+   "topic": "唯一比分+胜平负（核心结论）",
+   "original": "唯一比分 0-1，胜平负客胜。",
+   "suggested": "本场为 n=1 赛前观察级分布研判：不让球三向模型概率最高类别为客胜 56.68%（model_1x2）；该类别内最高频单一比分为 0-1（12.6449%），同类别次优 0-2（10.8191%，差 1.83pp），全局众数同为 0-1（次高 1-1 11.3043%，差 1.34pp），无冲突。0-1 仅是分布最高频点（约八分之一），不构成高置信判断；客胜并集相对就近基准为 三向随机两向并集 66.7%（-23.38pp）、盲选主胜基准 43.1%（分母未单列，+0.22pp）、竞彩 P0 非客向 41.81%（+1.51pp）。以上为概率结构描述，不含任何交易类指引。",
+   "reason": "同时落地 HR3、B5 与单点非高置信限定，消除裸结论带来的高确定性误读"
+  },
+  {
+   "topic": "双盘口并存与让球线",
+   "original": "客胜 1.57 为热门，+1 后主队受让方向抬升，让球主受让胜 43.32%。",
+   "suggested": "让球线选择 hcap_chosen=+1（主受让，5 候选拟合最优，RMSE 0.01011、次优差 0.05214）与让球赛果方向分列：按 model_hcap，主受让胜 43.32%（P1 去水为 44.51%，分属不同层不混用）、平=客净胜恰 1 球 25.12%、客受让胜=客净胜≥2 球 31.56%。不让球客胜 56.68% 与 +1 主受让胜 43.32% 描述同一场比赛的不同结算集合，属结算集合重划而非背离，两层数值不得相减或互代。",
+   "reason": "落地 HR2，避免把让球行主向误读为不让球方向信号"
+  },
+  {
+   "topic": "外部指数与互校",
+   "original": "平台 28 家欧指与竞彩方向一致，3 组互校全通过，说明结论得到独立验证。",
+   "suggested": "外部指数 55 条/28 家 Shin 去水后主向均为客（28/28、55/55）；其中与竞彩不让球三向严格同源 1 条（竞*官方）、≥2/3 放宽 2 条、全池 800 条严格三元组 1 条，故非完全独立源，仅作方向一致性留痕且不参与拟合。独立牛顿法与本地二分法 3 组互校最大偏差 0；本轮 sports-skills CLI 缺失未调用，互校仅升格工程实现正确性，不构成独立数据源对预测结论的验证。",
+   "reason": "落地 HR4、B3、B7，消除独立验证越界宣称"
+  },
+  {
+   "topic": "平台能力分层与澳超适用边界",
+   "original": "优势层覆盖 85.7%，主推命中率 54.1%，澳超模型客观可信。",
+   "suggested": "平台能力分层以 Wilson 95% 下界判定、min_n=30：优势层 strong_all 27 个联赛覆盖 7451/8692=85.7%（如 国际友谊赛 62.7%/n=834/下界 59.4%/超额 +16.3pp；西班牙甲级联赛 58.4%/n=933/下界 55.2%/+12.1pp），规模证据含 KPI 覆盖 103 联赛、主推 54.1%（n=7402）；短板层 7 个联赛 recoverable_total=115.7，进化优先级前三为 英格兰冠军联赛 60.4、意大利丙级联赛 15.6、阿根廷后备联赛 11.7（与 德国地区联赛 11.7 并列）。优势层合计命中率本轮未取到，不与 54.1% 互代。澳超不在三层及平台联赛 raw 50 条内，无联赛级背书；预测池已结算 27 条正确 12 条、44.44%（Wilson 下界 27.59%），n<30 观察级并附【进化继承说明】，不外推至本场确定性判断。",
+   "reason": "落地 HR6、B4、B6，保持优势面与短板面平衡并严守能力边界"
+  },
+  {
+   "topic": "热门未成立并集分档",
+   "original": "热门被推翻 43.32% 属高挡冷门信号。",
+   "suggested": "不让球热门（客胜）未成立的事件并集为 model_1x2[主]+model_1x2[平]=0.1949+0.2383=43.32%（n=1 观察级）；「高」仅对应 >38% 的给定概率分档阈值，数值明显低于三向随机两向并集 66.7%，贴近竞彩 P0 非客向 41.81% 与平台盲选主胜基准 43.1%（分母未单列，仅就近量级对照），属基准下自然分布，不推断冷门属性或模型能力。",
+   "reason": "落地 HR3/HR7，避免把分档标签解读为异常信号或能力结论"
+  },
+  {
+   "topic": "欧指与竞彩差值口径",
+   "original": "欧指去水与竞彩 P0 差 [1.82, 0.32, -2.15] 个百分点。",
+   "suggested": "以精确竞彩 jc_fair 为基准，eu_latest 去水差为 [+1.82,+0.32,-2.15]pp（最大绝对差 2.1453pp，存档 2.14pp 为两位取整）；若以 4 位 P0 字段为基准则为 [+1.82,+0.33,-2.14]pp。欧系指数含各自水位（overround 1.126823）与竞彩返奖率（0.87737）口径不同，去水后仍分属不同定价口径，差值仅作方向与口径差参考，不可相减当作同概率价差。",
+   "reason": "落地 HR5，消除 0.01pp 取整基准混用并保留跨口径纪律"
+  }
+ ],
+ "pending": 0,
+ "key_findings": [
+  "事实底座全部可独立复算：p0/ph、Shin 去水 P0/P1、5 候选最优 h=+1（λ=0.894/1.711、RMSE 0.01011、次优差 0.05214）、model_1x2=[0.1949,0.2383,0.5668]、model_hcap=[0.4332,0.2512,0.3156]、唯一比分 0-1（12.6449%）与胜平负客胜（56.6808%）均与存档吻合；verify_1231.py 30 项断言实跑 PASS",
+  "让+1 三结算集合精确为 客净胜1球 25.1227%、客净胜≥2球 31.5581%、主不败 43.3192%；不让球客胜与 +1 主受让胜并存属结算集合重划，P1 与 model_hcap 两层分列未混用",
+  "eu 同源与方向复核属实：55 条/28 家，严格同源 1 条「竞*官方」、≥2/3 放宽 2 条、全池 800 条严格三元组 1 条，28/28（及 55/55）客向；同源已留痕，不宣称完全独立源",
+  "arb 能力分层复算属实：strong_all 27、strong_n 7451/85.7%、weak 7/recoverable_total 115.7、obs_count 16、blind 43.1、global_primary 54.1(n=7402)、KPI 103 vs capability 49；澳超不在三层与 raw 50 条内，预测池 12/27=44.44%、Wilson 下界 27.59%",
+  "合规扫描 18 份 1231 文件 20 项禁用词命中 0 处；互校 3 组偏差 0 且 sports-skills CLI 缺失如实留痕；所有命中率带 n、n<30 附【进化继承说明】、分层用 Wilson 下界",
+  "发现 2 处非实质细项：member_eu:97 eu_minus_P0_pp 取整基准混用 0.01pp（HR5），member_arb:345 one_line_summary 残句（HR6）；关键缺口为 final_scores_1231.json 未落盘（HR1，驳回级单项闸门）",
+  "终审裁决「采信·观察级」（置信度 0.88）：采信已落盘事实底座与分布推导，不授予「采信」档（n=1 极小样本且最终发布载体缺失），不降为「存疑·观察级」（无实质数值错误或合规突破）"
+ ],
+ "caveats": [
+  "本场 n=1 属极小样本，全程观察级，不外推、不作能力结论、不作充分验证类判断；任何命中率与平台历史统计均不等于本场结果保证",
+  "唯一比分 0-1 的 12.6449% 与胜平负客胜的 56.6808% 均为独立双泊松（rho=null，未作 Dixon-Coles 低分修正）在竞彩双盘口双约束下的分布输出，λ 为盘口隐含强度而非独立球队强度评分",
+  "hcap_gap=0.05214 表明 +1 相对次优 h=+2 的拟合优势有限；P1 与 model_hcap 存在约 1pp 层间差，已按层分列不混用",
+  "外部欧指与平台预测为掩码聚合源且含 1 条严格同源记录，仅作方向一致性参考、不参与拟合；平台 confidence 5.0 未校准、status=pending，无概率含义",
+  "本审计仅为质量与口径复核，不含任何交易类操作指引、资金安排建议或结果承诺；文中「原表述」为高风险写法的改写示例，非已落盘发布稿原文"
+ ],
+ "hard_revision_status": {
+  "HR1": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "final_scores_1231.json 已落盘，逐字段与 preds_1231_result.json 一致（0-1 12.6449%、客胜 56.6808%），PC2 通过"
+  },
+  "HR2": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "final_scores 分列 hcap_chosen=+1（让球线选择）与 P1 [44.51,24.92,30.56] / model_hcap [43.32,25.12,31.56] 两层，并给出矩阵三集合精确值 43.3192/25.1227/31.5581，明示结算集合重划、非背离、不可互代"
+  },
+  "HR3": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "唯一比分同句限定非高置信与 12.6449%；胜平负就近给出 66.7% 理论两向并集、43.1% 盲选主胜（分母未单列）、41.81% 竞彩 P0 非客向三项对照，并限定「高」档非异常抬升"
+  },
+  "HR4": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "保留同源四件套（55条/28家、严格1条竞*官方、放宽2条、全池800条严格三元组1条）、28/28客向与 CLI 缺失降级，明示非完全独立源"
+  },
+  "HR5": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "member_eu_1231.json 字段改名为 eu_minus_jc_fair_pp 并注明统一精确 jc_fair 基准，[+1.82,+0.32,-2.15]pp 与 2.1453pp 自洽"
+  },
+  "HR6": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "member_arb_1231.json one_line_summary 残句已改；final_scores 同时给出优势层前5（含 n/Wilson 下界/超额 pp）、规模证据、短板层前3与进化优先级、澳超无联赛级背书与【进化继承说明】"
+  },
+  "HR7": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "final_scores.baselines.blind_home_basis_note 注明 43.1% 分母未单列、与 8692/7402/56546 非同口径、事件定义不同，仅作就近量级对照"
+  }
+ },
+ "recheck_summary": {
+  "method": "主理人对 HR1-HR7 逐条独立复算（Shin 去水、双约束拟合、矩阵三集合、同源三层、Wilson 下界、澳超预测池 league 口径），落盘 final_scores_1231.json 后复跑 verify_1231.py 与禁用词复扫",
+  "status": "7/7 闭环；30 项断言通过；禁用词 0 命中",
+  "caveat": "n=1 属极小样本，30 项断言仅证明与源文件一致、可复现，不构成对结论充分性的确认"
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "batch": "2026-12-31 周四 1 场",
+ "generated_at": "2026-12-31T09:43:53",
+ "code": "周四001",
+ "league": "澳超",
+ "home": "中央海岸",
+ "away": "墨尔本城",
+ "home_rank": 10,
+ "away_rank": 5,
+ "kickoff": "15:50",
+ "board_type": "双盘口",
+ "jc_odds": {
+  "p0": [
+   4.3,
+   3.7,
+   1.57
+  ],
+  "ph": [
+   2.02,
+   3.42,
+   2.85
+  ],
+  "hcap_marked": 1
+ },
+ "rule": "第一步 取不让球三向模型概率最高的赛果类别；第二步 在该类别内取概率最高的单一比分。全程分离 model_hcap（模型让球结果分布）与 P1（竞彩让球行去水概率）两层数值口径。",
+ "unique_score": "0-1",
+ "unique_score_prob_pct": 12.6449,
+ "win_draw_lose": "客胜",
+ "win_draw_lose_prob_pct": 56.68,
+ "model_1x2_pct": [
+  19.49,
+  23.83,
+  56.68
+ ],
+ "global_mode": "0-1",
+ "global_mode_pct": 12.6449,
+ "conflict_with_global_mode": false,
+ "same_category_runner_up": "0-2",
+ "same_category_runner_up_pct": 10.8191,
+ "global_second": "1-1",
+ "global_second_pct": 11.3043,
+ "gap_to_global_second_pp": 1.3407,
+ "same_category_gap_pp": 1.8258,
+ "top6_scores": [
+  [
+   "0-1",
+   12.6449
+  ],
+  [
+   "1-1",
+   11.3043
+  ],
+  [
+   "0-2",
+   10.8191
+  ],
+  [
+   "1-2",
+   9.672
+  ],
+  [
+   "0-0",
+   7.3894
+  ],
+  [
+   "1-0",
+   6.606
+  ]
+ ],
+ "hcap_line_selection": {
+  "hcap_chosen": 1,
+  "hcap_marked": 1,
+  "hcap_agree": true,
+  "rmse": 0.0101,
+  "gap_to_second": 0.05214,
+  "caliber": "让球线选择的工程拟合结果，不是让球赛果方向命中"
+ },
+ "hcap_settlement_layers": {
+  "P1_jc_devig": [
+   44.51,
+   24.92,
+   30.56
+  ],
+  "P1_main_dir": "主受让胜",
+  "model_hcap": [
+   43.32,
+   25.12,
+   31.56
+  ],
+  "model_hcap_main_dir": "主受让胜",
+  "matrix_exact": {
+   "主不败(主受让胜)": 43.3192,
+   "客净胜1球(让球平)": 25.1227,
+   "客净胜>=2球(让球客胜)": 31.5581
+  },
+  "caliber": "不让球客胜 56.68% 与 +1 主受让胜 43.32% 属于结算集合重划，互不矛盾、非背离；P1 是竞彩让球行赔率去水概率，model_hcap 是本地模型让球结果分布，两层数值不可混用、不可相减或互代。"
+ },
+ "baselines": {
+  "three_way_random_two_outcome_union_pct": 66.7,
+  "three_way_random_basis_note": "理论两向并集 2/3，非历史样本频率",
+  "blind_home_pct": 43.1,
+  "blind_home_basis_note": "平台历史盲选主胜比例，分母未单列；与能力池 8692、当前窗口已结算 7402、全量已结算 56546 均非同一口径，且事件定义与本场「非客向并集」不同，仅作就近量级对照，不可等同",
+  "jc_P0_non_away_pct": 41.8,
+  "fav_overturned_model_pct": 43.32,
+  "fav_overturned_tier": "高(>38%)，该档位仅描述非客向并集量级，不代表相对基准异常抬升或能力判断"
+ },
+ "single_point_reliability": "唯一比分 0-1 概率 12.6449%（约八分之一），仅是分布最高频点、不构成高置信判断；仍有约 87.36% 的其余比分空间；高于 12% 单点参考线，与全局次高 1-1 差 1.34pp、与同类别次优 0-2 差 1.83pp；未做 Dixon-Coles 低分修正；n=1 观察级，不外推。",
+ "external_anchor": {
+  "n_odds_records": 55,
+  "n_companies": 28,
+  "strict_same_as_jc": 1,
+  "same_companies": [
+   "竞*官方"
+  ],
+  "loose_2of3": 2,
+  "pool_800_strict_triplet": 1,
+  "company_main_dir": "28/28 客向",
+  "caliber": "非完全独立源：严格同源 1 条「竞*官方」、≥2/3 放宽 2 条、全池 800 条严格三元组 1 条；仅作方向一致性检查，不参与拟合，不构成对本地结论的独立验证。"
+ },
+ "crosscheck": {
+  "n_sets": 3,
+  "max_abs_prob_diff": 0.0,
+  "all_match": true,
+  "method": "shin_newton (Shin 1993, 牛顿法) + power_devig 第三路径对照",
+  "cli_status": "本轮 sports-skills CLI 与 SDK 在环境中缺失，未调用；改用独立牛顿法 Shin 求解器互校，该实现与本地二分法求解路径不同，仅升格工程实现正确性，不构成独立数据源验证。"
+ },
+ "capability_profile": {
+  "strong_all_n": 27,
+  "strong_n": 7451,
+  "strong_share_pct": 85.7,
+  "weak_n": 1669,
+  "weak_share_pct": 19.2,
+  "recoverable_total": 115.7,
+  "obs_count": 16,
+  "global_primary_pct": 54.1,
+  "global_primary_n": 7402,
+  "total_leagues_capability": 49,
+  "total_leagues_kpi": 103,
+  "total_predictions": 8692,
+  "settled_all": 56546,
+  "total_models": 14361,
+  "same_index_samples": 1234651,
+  "strong_top5": [
+   {
+    "league": "国际友谊赛",
+    "n": 834,
+    "hit": 62.7,
+    "wilson": 59.4,
+    "edge": 19.6,
+    "edge_safe": 16.3
+   },
+   {
+    "league": "斯洛伐克丙组",
+    "n": 55,
+    "hit": 70.9,
+    "wilson": 57.9,
+    "edge": 27.8,
+    "edge_safe": 14.8
+   },
+   {
+    "league": "西班牙甲级联赛",
+    "n": 933,
+    "hit": 58.4,
+    "wilson": 55.2,
+    "edge": 15.3,
+    "edge_safe": 12.1
+   },
+   {
+    "league": "捷克丁组联赛",
+    "n": 86,
+    "hit": 64.0,
+    "wilson": 53.4,
+    "edge": 20.9,
+    "edge_safe": 10.3
+   },
+   {
+    "league": "土耳其乙级联赛",
+    "n": 79,
+    "hit": 63.3,
+    "wilson": 52.3,
+    "edge": 20.2,
+    "edge_safe": 9.2
+   }
+  ],
+  "weak_top3": [
+   {
+    "league": "英格兰冠军联赛",
+    "n": 898,
+    "hit": 47.4,
+    "wilson": 44.1,
+    "gap_self": -6.7,
+    "recoverable": 60.4
+   },
+   {
+    "league": "意大利丙级联赛",
+    "n": 186,
+    "hit": 45.7,
+    "wilson": 38.7,
+    "gap_self": -8.4,
+    "recoverable": 15.6
+   },
+   {
+    "league": "阿根廷后备联赛",
+    "n": 159,
+    "hit": 46.7,
+    "wilson": 39.0,
+    "gap_self": -7.4,
+    "recoverable": 11.7
+   }
+  ],
+  "league_backing": "澳超不在 capability 三层及 raw 50 条联赛全集内，无联赛级背书；预测池 league=澳大利亚足球超级联赛 settled 27、correct 12、44.44%、Wilson 下界 27.59%，n<30 观察级",
+  "evolution_inheritance_note": "【进化继承说明】Life Engine 自进化机制下，新代模型继承自父代模型，低 n 仅表示当前窗口内已结算样本较少，不代表模型能力低；观察级对象（n<30 或表现居中）只列示，不作强弱分层结论。",
+  "one_line_summary": "优势层 27 个联赛覆盖 85.7% 场次（strong_n=7451）、优势层合计命中率本轮未取到（capability 未返回该合计值，不以全局主推命中率代填）；短板层 7 个联赛已列入进化队列（weak_n=1669，recoverable_total=115.7）。"
+ },
+ "tier": "n=1 观察级，不外推、不作能力结论、不作充分验证类结论；本文为赛前分布结构描述，不含任何交易类操作指引或收益性提示，也不对赛果作任何承诺",
+ "source_files": [
+  "gh_repo/data/matches_1231.json",
+  "gh_repo/data/preds_1231_result.json",
+  "gh_repo/snapshot_1231/external_anchor_1231.json",
+  "gh_repo/data/skill_crosscheck_1231.json",
+  "gh_repo/verify_1231.py"
+ ]
+}
