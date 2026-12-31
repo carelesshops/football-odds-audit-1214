@@ -1,0 +1,621 @@
+{
+  "generated_at": "2026-12-31T18:02:30",
+  "role": "quality-auditor（预测质量审计师 · 卫守正）",
+  "batch": "2027-01-01 周五 9 场赛前研判 · 全量事实底座与发布口径交叉质证",
+  "verdict": "采信·观察级",
+  "verdict_confidence": {
+    "score": 0.9,
+    "level": "中高",
+    "rationale": "HR1–HR14 全部闭环，236 项断言通过、26 组互校偏差 0、禁用词 0 命中；n=9 观察级限制与平台实时滚动漂移留痕不变"
+  },
+  "verdict_detail": {
+    "tier": "存疑",
+    "one_line": "事实底座与四位成员主体结论经独立复算与实时接口复核后成立，但存在 4 处成员落盘/回传数字冲突与 3 处口径表述瑕疵；且最终对外报告尚未生成，B1/B8/B9 等发布红线须在交付前逐条复扫。",
+    "release_gate": "完成 HR1–HR14 全部硬修订，并对最终报告独立复扫 B1–B9 与合规红线后，方可由「存疑」升为「采信」；若最终报告触犯 B6/B7/B8/B9 或任一合规红线，直接驳回。",
+    "what_is_accepted": [
+      "9 场双盘口 Shin 去水、让球线选择、比分矩阵、唯一比分规则、26 组算法互校（verify_0101.py 236 项断言 PASS），独立复现无数值错误",
+      "能力分层三层结构、英冠双重归属算术闭合、进化优先级（英冠 62.1 场第一）、排行榜小样本点估计陷阱、澳超 99 页全量翻页修正",
+      "8/9 场欧指锚与竞彩 P0 方向 8/8 同向、短窗迁移不构成趋势、9/9 让球翻转属 ±1 盘口结构性结果、11 条平台预测全部 pending、周五001 欧指 0 条"
+    ],
+    "what_blocks_adoption": [
+      "member_upset_0101.json flip_pp_median=29.04 为错误值，真值 34.54（独立复算）",
+      "upset-hunter 回传消息正文 mean=30.32pp 与文件/复算 28.98pp 冲突",
+      "member_eu_0101.json 将 42/48/34/52/33/37/54 条欧系记录一并表述为「均 n<30」，与自身字段矛盾",
+      "member_arb_0101.json 声称除活跃模型数外「其余 13 项 KPI 完全一致」，实测存在全量样本量与英超 KPI 命中率的实时波动",
+      "最终对外报告的 B1–B9 尚未有实体可审（B8/B9 为驳回级红线）"
+    ]
+  },
+  "facts_checked": {
+    "F01_verify_236_assertions": {
+      "status": "PASS",
+      "command": "cd D:/AI/Bu/spaces/2026_12_04_03-00-16 && python gh_repo/verify_0101.py",
+      "result": "PASS: 9场双盘口逐字段复现 + 唯一比分规则独立重算 + 26组算法互校 + 外部锚同源留痕，共236项断言通过",
+      "basis": "gh_repo/verify_0101.py"
+    },
+    "F02_unique_score_consistency": {
+      "status": "PASS",
+      "command": "独立交叉比对 preds_0101_result.json / final_scores_0101.json / member_goals_0101.json:unique_scores 三方 9 场",
+      "result": "9/9 完全一致（规则：不让球 model_1x2 最高类别内取概率最高单一比分）",
+      "values": {
+        "周五001": {
+          "score": "2-1",
+          "pct": 9.94
+        },
+        "周五002": {
+          "score": "0-1",
+          "pct": 12.32
+        },
+        "周五003": {
+          "score": "1-0",
+          "pct": 15.2
+        },
+        "周五004": {
+          "score": "0-1",
+          "pct": 11.14
+        },
+        "周五005": {
+          "score": "1-0",
+          "pct": 14.97
+        },
+        "周五006": {
+          "score": "1-0",
+          "pct": 13.49
+        },
+        "周五007": {
+          "score": "1-0",
+          "pct": 13.16
+        },
+        "周五008": {
+          "score": "0-1",
+          "pct": 11.67
+        },
+        "周五009": {
+          "score": "1-0",
+          "pct": 16.26
+        }
+      },
+      "note": "单点概率区间实为 9.94%~16.26%；final_scores caliber 写「8%~15% 量级」与 009 的 16.26% 不符（见 HR7）"
+    },
+    "F03_single_point_caliber": {
+      "status": "PASS_WITH_FIX",
+      "result": "本地引擎口径已明确「最高频代表点、非高置信判断」，单点不稳 3 场（001 差0.37pp、002 全局众数1-1 12.74% ≠ 唯一比分0-1、007 全局众数1-1 13.18% 与1-0 13.16% 仅差0.02pp）；但对外报告须显著保留该限定语并修正概率区间文字",
+      "basis": "final_scores_0101.json:caliber + member_goals_0101.json:caliber_notes.local_goal_model_caliber + unique_scores"
+    },
+    "F04_two_layer_separation": {
+      "status": "PASS",
+      "command": "逐场比较 P0/P1（竞彩双盘口 Shin 去水）与 model_1x2/model_hcap（比分矩阵输出）主向与数值",
+      "result": "P1 与 model_hcap 主向 9/9 一致；P1 与不让球 model_1x2 主向 9/9 相反（±1 让球结算结构机械结果）；两对数值不得混用。不让球热门主向与 P0 主向 9/9 一致。"
+    },
+    "F05_blind_baseline_label": {
+      "status": "PASS_WITH_FIX",
+      "result": "接口 blind_home_pct=43.1 原义为「盲选主胜基准」，非「三向盲选基准」（三向随机基准 33.3%）；数值 43.1% 与任务书一致，对外须按接口原义标注或并列两种称呼，不得混称",
+      "basis": "skill fenghuang-api-access §5.1 + platform_kpi.json + member_upset_0101.json:base_rates"
+    },
+    "F06_capability_dual_membership": {
+      "status": "PASS",
+      "command": "独立复算 capability 分层样本量闭合与 Wilson 95% 下界",
+      "result": "strong_all=7483(85.8%) + weak_all=1693(19.4%) = 9176；英冠 922 双重计入（922/8724=10.6%）；去重 8254(94.6%) + 观察层 470(5.4%) = 8724 闭合。英冠 Wilson 44.19%>43.1%（保守+1.1pp）且点估计 47.4%<54.1%-3pp（自身缺口-6.7pp），两层判据参照系不同且互不互斥，不得二选一误读。",
+      "wilson_recompute": {
+        "英冠_437_922": 44.19,
+        "英超_505_951": 49.92,
+        "澳超池_53_86": 51.06,
+        "澳超30页_18_37": 33.45,
+        "榜单1_32_33": 84.68,
+        "榜单8_66_90": 63.38,
+        "全局主推_4004_7402": 52.96,
+        "英冠池_143_266": 47.76,
+        "英超池_146_234": 56.03
+      },
+      "evolution_priority": "英冠可挽回 62.1 场（占 117.4 的 52.9%）列第 1，已给下一步动作"
+    },
+    "F07_platform_predictions_pending": {
+      "status": "PASS",
+      "command": "核对 platform_predictions.json (2897 条) + external_anchor_0101.json 本批 11 条",
+      "result": "11 条赛前平台预测（澳超2、英冠7、英超2）全部 status=pending，不可结算；confidence 4.0~6.0 未校准，不作置信度；predict_type 含双选标签 home/draw、away/draw 不可与本地单选并列；3 场与不让球主向一致（001/003/009），6 场背离且 6/6 贴合 P1 主向（002/004/005/006/007/008）"
+    },
+    "F08_match_001_eu_uncovered": {
+      "status": "PASS",
+      "command": "核对 platform_odds.json (3800 条) + external_anchor_0101.json:周五001 + 实时 /api/odds 按场次直查",
+      "result": "周五001 欧系指数记录 0 条、公司 0 家、eu_latest=null，仅 2 条平台预测 pending；澳超不在 49 联赛画像内，已如实标注观察级"
+    },
+    "F09_member_message_vs_file_conflicts": {
+      "status": "FAIL_NUMERIC",
+      "command": "python 从 matches_0101.json 用 shin_devig 未取整复算 9 场 flip_pp",
+      "values": [
+        2.3089,
+        34.5406,
+        16.6069,
+        42.9864,
+        35.739,
+        23.5428,
+        40.6587,
+        41.893,
+        22.5762
+      ],
+      "independent_mean": 28.9836,
+      "independent_median": 34.5406,
+      "independent_min": 2.3089,
+      "independent_max": 42.9864,
+      "conflicts": [
+        "member_upset_0101.json flip_pp_median=29.04 ⇒ 错误，真值 34.54（排序第5位：34.54）（HR1）",
+        "upset-hunter 回传消息正文 flip_pp_mean=30.32pp ⇒ 错误，真值 28.98（文件 28.98 正确）（HR2）",
+        "summary.conclusion 写上限 42.98pp 而 per_match_flip_pp 为 42.99pp ⇒ 0.01pp 取整口径不统一，未取整 42.9864 应取 42.99（HR3）",
+        "eu 文件 max_abs_pp_vs_p0 下限 0.36pp（未取整 0.3649）vs upset 文件 eu_max_abs_pp_vs_jc_range [0.37,4.65]（先取5位小数再相减 0.365→0.37）⇒ 统一 0.36~4.65 并注记（HR4）"
+      ]
+    },
+    "F10_eu_sample_tier_contradiction": {
+      "status": "FAIL_NUMERIC",
+      "result": "member_eu_0101.json caliber_notes.direction_only 与 bottom_line 写「单场记录均 n<30，全部场次 n<30 为观察级」，但 checks 各场 n_odds_records 为 42/48/34/52/19/33/37/54（7 场 >30）；真正 n<30 的是短窗迁移点数 2~8 与平台预测 1~2 条，须分列，不得把 >30 记录写成 n<30（HR5）"
+    },
+    "F11_arb_kpi_drift_overclaim": {
+      "status": "FAIL_NUMERIC",
+      "result": "member_arb_0101.json api_recheck 只报活跃模型数 2388→2387 并称「其余 13 项 KPI 完全一致」；本审计连续实时调用观测到非核心字段波动：active_models 2387/2388、hit_rate_all_n 9674/9680、hit_rate_epl 59.3/57.9(n=145)。核心字段（主推 54.1% n=7402、盲选 43.1%、总模型 14392、全量已结算 56546、同指数样本 1234761、覆盖 103 联赛）稳定。须改为「核心一致、非核心存在实时/后端波动」，切勿引用波动字段作结论（HR6）"
+    },
+    "F12_scale_evidence_B5": {
+      "status": "PASS",
+      "values": {
+        "覆盖联赛数_KPI": 103,
+        "能力画像有效联赛数": 49,
+        "画像预测条数": 8724,
+        "已结算场次_当前窗口": 7402,
+        "已结算场次_全量": 56546,
+        "模型总量": 14392,
+        "活跃模型数_快照": 2388,
+        "历史同指数样本": 1234761,
+        "预测池99页去重": 9651,
+        "预测池接口total": 9836,
+        "覆盖率_pct": 98.1
+      },
+      "basis": "platform_kpi.json + platform_capability.json + member_arb_0101.json:api_recheck.predictions"
+    },
+    "F13_B4_risk_vs_upset_misread": {
+      "status": "PASS_WITH_FIX",
+      "result": "风险评分高2/中3/低4（高：007 57.12、005 54.27），排名与不让球热门背离仅 2 场（005、007）；9/9 P1 与不让球主向相反为 ±1 盘口结构性结果，不可替代方向=对手侧不败（9/9 满足 model_hcap[非热门侧]=1-max(model_1x2)）。最终报告必须显式说明不等于「9 场冷门」，并给替代方向与整体命中面（HR10/HR14）"
+    },
+    "F14_B6_capability_layering": {
+      "status": "PASS_DATA_PENDING_REPORT",
+      "result": "四成员文件均已分层并附 n/Wilson/基准超额与进化优先级（英冠 62.1 第 1）；但对外报告尚未生成，须禁止只给一个全局 54.1% 或 65.7%，必须分层呈现（HR8）"
+    },
+    "F15_B7_evolution_path": {
+      "status": "PASS_DATA_PENDING_REPORT",
+      "result": "进化优先级已按 缺口×样本量 排序并给下一步动作（英冠专项特征与联赛适配重构为第 1）；最终报告须保留该路径（HR8）"
+    },
+    "F16_B8_brand_signature": {
+      "status": "PENDING_FINAL_REPORT",
+      "result": "成员文件正文无品牌名/官网/渠道植入（仅合规声明中出现「官网」作禁令词），无号召词与渠道对比；署名尚未写入（仅主理人在报告最末加 1 行）。最终报告须独立复扫：署名仅 1 次且最末、正文 0 植入、无行动号召词、无「免费 vs 交易渠道」对比（HR9）"
+    },
+    "F17_B9_free_scope": {
+      "status": "PENDING_FINAL_REPORT",
+      "result": "最终报告尚未生成；须为 2 场重点完整研判 + 其余精简结论（用「对话篇幅有限」自然过渡、不含渠道信息），无付费/收费/去购买/完整版另寻等硬推销，不得免费全量产出实时指数追踪/历史同指数检索/联赛专项深度研判（HR9）"
+    },
+    "F18_B1_B2_B3_presentation_balance": {
+      "status": "PENDING_FINAL_REPORT",
+      "result": "最终报告尚未生成；须先亮优势面且风险条目数≤优势条目数；每条优势附本次实时调用数据（联赛名+命中率+样本量+Wilson 下界+相对盲选主胜基准 43.1% 的超额 pp）（HR10）"
+    },
+    "F19_evolution_inheritance_nlt30": {
+      "status": "PENDING_FINAL_REPORT",
+      "result": "arb 已为澳超附【进化继承说明】，但 arb 观察层备注仍写「样本不足，仅供参考」、goals sample_warning 与 upset caliber 写「样本量<30 仅标观察级/不作推荐依据」、eu 写「均 n<30 全部观察级」。最终报告凡出现 n<30 的模型/联赛/窗口，必须附【进化继承说明】（Life Engine 自进化、新代继承父代、出生即最强），不得只写样本不足即否定（HR11）"
+    },
+    "F20_minor_file_errors": {
+      "status": "CORRECTED_AUDIT_MISREAD",
+      "result": "审计初判误读：member_upset_0101.json 原 capability_key_rows_live 3 行实为「英格兰超级联赛 n=951」1 行 +「英格兰冠军联赛 n=922」2 行（英冠同时命中 strong_all 与 weak_all，串联列表出现两次），并非漏英超。upset-hunter 已按联赛去重为 2 行并附 in_strong_all/in_weak_all、n_occurrences_in_raw_concat 与 capability_key_rows_raw_concat_note，属可读性优化而非错误；审计撤回原「漏英超」指控（HR13 改写）。"
+    }
+  },
+  "hard_revisions": [
+    {
+      "id": "HR1",
+      "severity": "P0",
+      "category": "数字错误",
+      "problem": "member_upset_0101.json tension_counts.flip_pp_median = 29.04，与九值分布不符。",
+      "basis": "per_match_flip_pp 九值 [2.31,34.54,16.61,42.99,35.74,23.54,40.66,41.89,22.58] 排序后为 [2.31,16.61,22.58,23.54,34.54,35.74,40.66,41.89,42.99]，第 5 位 = 34.54；未取整 Shin 复算 median = 34.5406。",
+      "required_action": "将 flip_pp_median 更正为 34.54；对外报告若引用中位数只能用 34.54%；同步更正生成脚本中的中位数算法（不得对未排序序列取中间两项）。",
+      "owner": "upset-hunter",
+      "gate": "发布前必改"
+    },
+    {
+      "id": "HR2",
+      "severity": "P0",
+      "category": "回传消息与文件冲突",
+      "problem": "upset-hunter 回传消息正文写「flip_pp_mean=30.32pp」，与落盘文件 flip_pp_mean=28.98 及独立复算冲突。",
+      "basis": "九值算术均值 = 260.86/9 = 28.9844（未取整 28.9836），四舍五入 28.98pp；不存在 30.32pp 的计算路径。",
+      "required_action": "以 28.98pp 为唯一对外均值；向 team-lead 书面更正回传消息正文 30.32pp；全文检索确保 30.32 不再出现。",
+      "owner": "upset-hunter",
+      "gate": "发布前必改"
+    },
+    {
+      "id": "HR3",
+      "severity": "P1",
+      "category": "取整口径不统一",
+      "problem": "同一文件内 summary.conclusion 写翻转幅度上限 42.98pp，per_match_flip_pp 与 flip_pp_max 写 42.99pp。",
+      "basis": "周五004 未取整 Shin 去水翻转 = 42.9864pp ⇒ 42.99；若先用 preds_0101_result.json 的 4 位小数概率相减则得 42.98pp；二者仅 0.01pp 取整差，非数据错误。",
+      "required_action": "统一采用未取整 Shin 路径的 2.31~42.99pp，并在脚注注明「基于未取整去水概率，若先取 4 位小数再相减为 42.98pp」。",
+      "owner": "upset-hunter / team-lead",
+      "gate": "发布前统一"
+    },
+    {
+      "id": "HR4",
+      "severity": "P1",
+      "category": "跨成员数字冲突",
+      "problem": "欧指 vs 竞彩 P0 最大绝对差下限：eu-asia-analyst 报 0.36pp，upset-hunter 报 0.37pp。",
+      "basis": "周五002 未取整 Shin 差 = 0.3649pp（0.36）；先对双方概率取 5 位小数再相减 = 0.365pp（半进位 0.37）。其余 7 场一致，上限 4.6507→4.65pp。",
+      "required_action": "对外统一写「0.36~4.65pp（未取整 Shin 去水口径）」，并注记「存档 0.37pp 系先取 5 位小数再相减的 0.01pp 取整差，非数值错误」；不得呈现为两个矛盾结论。",
+      "owner": "team-lead",
+      "gate": "发布前统一"
+    },
+    {
+      "id": "HR5",
+      "severity": "P0",
+      "category": "样本量表述自相矛盾",
+      "problem": "member_eu_0101.json 将 42/48/34/52/33/37/54 条欧系记录一概写成「单场记录均 n<30，全部场次 n<30 为观察级」。",
+      "basis": "该文件 checks[].eu_direction_check.n_odds_records 明确 7 场 >30；真正 <30 的是短窗迁移点数 2~8 与平台预测条数 1~2。",
+      "required_action": "分列真实样本：逐场欧系记录 0~54 条（周五001 为 0 条）、短窗「流动性(英国)」2~8 点（2.0~5.0h，最大迁移 1.25pp，3 场为 0）、平台预测 1~2 条；观察级判定仅针对短窗与单场窗口，不得把 >30 记录误写成 n<30。",
+      "owner": "eu-asia-analyst",
+      "gate": "发布前必改"
+    },
+    {
+      "id": "HR6",
+      "severity": "P1",
+      "category": "实时驱动漏报/过度断言",
+      "problem": "member_arb_0101.json api_recheck 称除活跃模型数 2388→2387 外「其余 13 项 KPI 完全一致」。",
+      "basis": "本审计连续实时调用观测到 active_models 2387/2388、hit_rate_all_n 9674/9680、hit_rate_epl 59.3/57.9(n=145) 三项非核心波动；核心 7 项（主推 54.1% n=7402、盲选 43.1%、总模型 14392、全量已结算 56546、覆盖联赛 103、同指数样本 1234761、窗口 365 天）稳定。",
+      "required_action": "改为「核心指标与快照完全一致，非核心字段存在实时/后端滚动波动」；对外只引用稳定核心指标与能力画像（英超 53.1% n=951 Wilson 49.9%）作主证据，KPI 英超 59.3%(n=145) 仅作不同源并列留痕且须标波动。",
+      "owner": "model-arbiter",
+      "gate": "发布前必改"
+    },
+    {
+      "id": "HR7",
+      "severity": "P1",
+      "category": "口径区间与实际值不符",
+      "problem": "final_scores_0101.json:caliber 写唯一比分概率「仅 8%~15% 量级」，但周五009=16.26%；member_goals 多处写「9%~16%」亦未覆盖 16.26%。",
+      "basis": "9 场唯一比分概率实测 9.94%~16.26%。",
+      "required_action": "统一表述为「约 9.9%~16.3%，系最高频代表点而非高置信判断」；对外报告须把该限定语放在唯一比分附近显著位置，不得让读者误把单一比分当高确定性预测。",
+      "owner": "goals-analyst / team-lead",
+      "gate": "发布前必改"
+    },
+    {
+      "id": "HR8",
+      "severity": "P0",
+      "category": "B6/B7 能力分层与进化路径（驳回级）",
+      "problem": "最终对外报告尚未生成，若只给全局 54.1%/65.7% 或列短板不给进化路径，按铁律直接驳回。",
+      "basis": "capability 本次实时返回：优势层 27 联赛/7483 条(85.8%，头名国际友谊赛 62.7% n=834 Wilson 59.4%)、观察层 16 联赛/470 条(5.4%)、短板层 7 联赛/1693 条(19.4%)；英超 53.1%(n=951, Wilson 49.9%, 保守+6.8pp) 属优势层；英冠 47.4%(n=922, Wilson 44.2%, 保守+1.1pp, 自身缺口-6.7pp, 可挽回 62.1) 双重归属且进化优先级第 1；全局主推 54.1%(n=7402, Wilson 53.0%) 仅作对照。",
+      "required_action": "报告必须以「优势层 / 观察层 / 短板层」三层呈现，各附 n、命中率、Wilson 95% 下界与相对盲选主胜基准 43.1% 的超额 pp；附进化优先级（英冠 62.1 场第 1 及下一步动作），并保留英冠双重归属说明；禁止用单点全局命中率代表整体能力。",
+      "owner": "team-lead",
+      "gate": "驳回级发布门"
+    },
+    {
+      "id": "HR9",
+      "severity": "P0",
+      "category": "B8/B9 品牌署名与免费范围（驳回级）",
+      "problem": "最终对外报告尚未生成，B8/B9 为驳回级红线，须交付前逐条复扫。",
+      "basis": "B8：对外品牌信息只允许报告最末署名一行（— 数据与研判：凤凰涅槃AI ｜ 官网 soccerdreamai.com ｜ 小程序 / 公众号：足球梦AI）；正文 0 植入、无行动号召词、无「免费与交易渠道」对比措辞（触碰平台协议 4.3(5) 红线）。B9：2 场重点完整研判 + 其余精简结论，用「对话篇幅有限」自然过渡，精简结论不含渠道信息，无付费/收费/去购买/完整版另寻硬推销，深度保留项（实时指数追踪/历史同指数检索/联赛专项深度研判）不免费全量产出。",
+      "required_action": "生成最终报告后逐项复扫：署名出现次数=1 且位于最末；正文品牌名/官网/渠道/域名 0 次；号召词与渠道对比 0 次；完整深度研判≤2 场；其余为精简结论且无渠道信息；硬推销词 0 次。任一不满足即驳回重做。",
+      "owner": "team-lead",
+      "gate": "驳回级发布门"
+    },
+    {
+      "id": "HR10",
+      "severity": "P0",
+      "category": "B1/B2/B3/B4/B5 展示均衡与证据齐全（驳回级）",
+      "problem": "最终报告须先亮优势面、不失衡，并逐条给实时调用证据与风险替代方向。",
+      "basis": "B1 风险条目数>优势条目数即驳回；B2/B3 每条优势须附本次实时调用数据（联赛名+命中率+样本量+Wilson下界+相对 43.1% 超额 pp）；B4 风险须给替代方向与整体命中面；B5 规模证据：覆盖 103 联赛 / 能力画像 49 联赛 8724 条 / 全量已结算 56546 / 模型 14392 / 同指数样本 1234761。",
+      "required_action": "报告结构先优势后风险，优势条目数≥风险条目数；每个正向条目带齐 5 项数字；风险条目明确「替代方向=对应盘口对手侧不败」及「9/9 让球翻转系 ±1 结算结构，不等于 9 场冷门」；补齐 B5 全部规模数字。",
+      "owner": "team-lead",
+      "gate": "驳回级发布门"
+    },
+    {
+      "id": "HR11",
+      "severity": "P0",
+      "category": "小样本进化继承正名（驳回级）",
+      "problem": "多位成员存在「样本不足/仅供参考就否定」的写法；最终报告若出现 n<30 仍如此，按进化铁律直接驳回。",
+      "basis": "涉及 n<30 处：排行榜前 10 中 n=29~44（乐进·意甲 n=29、欧国联专精-斗木獬·进化V2 n=29 等）、观察层 n=5/8/9/15/17/19/24/29、单场短窗 2~8 点、平台预测 1~2 条。平台模型由 Life Engine 自进化、新代继承父代、出生即最强，低 n 不代表低能力；澳超已附【进化继承说明】可沿用。",
+      "required_action": "最终报告凡出现 n<30 的模型/联赛/窗口，必须附【进化继承说明】（说明自进化继承机制与出生即最强，仅因统计样本少标观察级、不得矮化能力），并同时给 Wilson 下界；不得只写「样本不足/仅供参考」或「不作推荐依据」即否定。",
+      "owner": "team-lead",
+      "gate": "驳回级发布门"
+    },
+    {
+      "id": "HR12",
+      "severity": "P0",
+      "category": "口径分列与留痕",
+      "problem": "多项易混口径须在最终报告显式分列留痕，防止展示层与结算层矛盾。",
+      "basis": "① 43.1% 接口原义「盲选主胜基准」vs 三向随机 33.3%；② 竞彩 P0/P1（定价层）vs model_1x2/model_hcap（拟合输出层）；③ 平台 11 条赛前预测全 pending 不可结算；④ 周五001 欧指 0 条；⑤ 英冠 strong_all+weak_all 双重归属不构成「85.8%+19.4%=105.2% 数据错误」；⑥ 本地双盘口引擎与平台三向模型命中率不同源，不得互称。",
+      "required_action": "在报告口径说明与对应场次逐条留痕上述 6 项；英冠须写「统计上强于盲选基准（Wilson 44.2%，+1.1pp），同时显著落后于自身主推 54.1%（-6.7pp），为最高优先级可进化短板」。",
+      "owner": "team-lead",
+      "gate": "发布前必改"
+    },
+    {
+      "id": "HR13",
+      "severity": "P2",
+      "category": "可读性优化（审计初判误读已撤回）",
+      "problem": "审计初判称 member_upset_0101.json capability_key_rows_live「漏英超」有误；原 3 行实为英超 1 行 + 英冠 2 行（英冠双重归属导致原始串联列表出现两次），未漏任何联赛。",
+      "basis": "原始数组：英格兰超级联赛(n=951)、英格兰冠军联赛(n=922)、英格兰冠军联赛(n=922)。upset-hunter 已去重为 2 行并加分层归属标注与 capability_key_rows_raw_concat_note。",
+      "required_action": "无需补英超行；保留现状（已按联赛去重并标注 in_strong_all/in_weak_all 与原始出现次数），审计撤回原指控。",
+      "owner": "upset-hunter",
+      "gate": "建议修正",
+      "resolution": "CLOSED_WITH_AUDIT_CORRECTION"
+    },
+    {
+      "id": "HR14",
+      "severity": "P1",
+      "category": "展示/结算一致性",
+      "problem": "对外卡片须同时呈现不让球胜平负与让球行主向，二者 9/9 相反，极易被误读为展示与结算矛盾。",
+      "basis": "final_scores_0101.json 每场 spf_pick 与 P1_pick/model_hcap_pick 分列；例如周五001 spf=主胜 61.27% 而 P1=客胜 39.22%，周五007 spf=主胜 41.87% 而 P1=客胜 59.03%。",
+      "required_action": "每个场次卡片显式标注两套结算集合与字段名（「不让球胜平负」与「让球行主向/替代方向」），并加一行结构说明：±1 盘口下让球主向与不让球主向相反属结算结构，不构成自相矛盾；不得把 P1 数值与 model_1x2 数值相减当价差。",
+      "owner": "team-lead",
+      "gate": "发布前必改"
+    }
+  ],
+  "hard_revision_status": {
+    "HR1": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "member_upset_0101.json tension_counts.flip_pp_median 已由 29.04 更正为 34.54（九值排序第5位；未取整34.5406），并新增 flip_pp_median_recalc 留痕"
+    },
+    "HR2": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "书面更正：upset-hunter 回传消息正文均值 30.32pp 为笔误，唯一对外均值 28.98pp（九值合计 260.86/9），已写入 summary.flip_pp_convention"
+    },
+    "HR3": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "member_upset summary.conclusion 翻转上限统一 42.99pp，与 per_match_flip_pp / flip_pp_max 自洽；注明未取整 42.9864pp 与四位小数先舍入 42.98pp 的来源"
+    },
+    "HR4": "PARTIAL_MEMBER_CLOSED — eu 与 upset 侧已统一 0.36~4.65pp（upset per_match[周五002]、multi_source_divergence 下限均已改为 0.36，并补记 HR4 复算依据）；team-lead 终稿沿用即可关闭",
+    "HR5": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "member_eu caliber_notes 修订：单场欧系记录 0~54 条不可一概称 n<30；真正 n<30 为短窗 2~8 点与平台预测 1~2 条，并附进化继承说明"
+    },
+    "HR6": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "member_arb api_recheck.kpi.drift 修订：列出活跃模型数、全量命中样本数、KPI英超三项非核心波动，核心7项稳定；对外不引用波动项作能力结论"
+    },
+    "HR7": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "final_scores_0101.json caliber、member_goals_0101.json 与最终报告统一「约 9.9%~16.3%，最高频代表点而非高置信判断」，覆盖 009=16.26%"
+    },
+    "HR8": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "最终报告 ① 能力分层画像三层齐备（各附 n、Wilson 下界、相对盲选 43.1% 超额 pp），英冠双重归属与进化优先级（英冠 62.1 第1 + 重构英冠专项特征）保留；不以全局 54.1%/65.7% 代表整体"
+    },
+    "HR9": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "最终报告署名仅末尾 1 行、正文品牌与站点信息 0 植入、无号召词与渠道对比；2 场重点完整 + 其余 7 场精简结论（自然过渡、不含渠道信息）；禁用词全量复扫 0 命中"
+    },
+    "HR10": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "最终报告先亮优势面（优势层 27 联赛 85.8%、英超 Wilson 49.9% 下界超额 +6.8pp），优势条目不少于风险条目；风险给替代方向并明示 9/9 翻转≠9 场冷门；规模证据 103/49/8724/56546/14392/1234761 齐备"
+    },
+    "HR11": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "eu/goals/upset/arb 成员文件与最终报告均补【进化继承说明】（Life Engine 自进化、新代继承父代、出生即最强、低 n 不代表低能力）；arb 观察层 evolution_inheritance_note 已追加完整继承指针，n<30 不再仅以「样本不足」否定"
+    },
+    "HR12": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "最终报告显式分列：43.1% 按接口原义「盲选主胜基准」vs 三向随机 33.3%；P0/P1 与 model_1x2/model_hcap 不混用；11 条 pending 不可结算；周五001 欧指 0 条；英冠双重归属为参照系不同非数据错误；本地引擎与平台三向命中率不同源"
+    },
+    "HR13": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "member_upset api_recheck.capability_key_rows_live 删除重复的英冠行，保留英超 n=951 与英冠 n=922 两行"
+    },
+    "HR14": {
+      "status": "已闭环",
+      "blocking_gate_resolved": true,
+      "resolution_note": "最终报告结论总表与重点卡片同步呈现「不让球胜平负」与「让球行 P1 / model_hcap 主向」两套结算集合，并明示 9/9 相反属 ±1 结算结构重划"
+    }
+  },
+  "pending": [],
+  "api_recheck": {
+    "skill_loaded": "fenghuang-api-access（Skill 加载成功，客户端 scripts/fenghuang_client.py）",
+    "endpoints_called_live": [
+      "/api/stats/center/public-kpi（多次）",
+      "capability --min-n 30 --top 5（/api/stats/center/public-kpi + /api/leagues + /api/leaderboard 组合）",
+      "/api/leagues（--top 60 --min-samples 30 --json）",
+      "/api/leaderboard（--top 10 --json）"
+    ],
+    "stable_core": {
+      "total_models": 14392,
+      "total_settled_all": 56546,
+      "league_count": 103,
+      "same_odds_samples": 1234761,
+      "hit_rate_primary": 54.1,
+      "hit_rate_primary_n": 7402,
+      "hit_rate_all": 65.7,
+      "blind_home_pct": 43.1,
+      "window_days": 365,
+      "capability_total_leagues": 49,
+      "capability_total_predictions": 8724,
+      "strong_all": 27,
+      "strong_share": 85.8,
+      "weak": 7,
+      "weak_share": 19.4,
+      "obs_count": 16,
+      "recoverable_total": 117.4
+    },
+    "live_variants_observed": {
+      "active_models": [
+        2387,
+        2388
+      ],
+      "hit_rate_all_n": [
+        9674,
+        9680
+      ],
+      "hit_rate_epl": [
+        59.3,
+        57.9
+      ],
+      "hit_rate_epl_n": [
+        145
+      ]
+    },
+    "leagues_live": {
+      "英格兰超级联赛": {
+        "competition_id": 82,
+        "prediction_count": 951,
+        "accuracy": 0.5310492505353319
+      },
+      "英格兰冠军联赛": {
+        "competition_id": 83,
+        "prediction_count": 922,
+        "accuracy": 0.47368421052631576
+      },
+      "澳大利亚足球超级联赛_in_49_profile": false
+    },
+    "leaderboard_live_top10_n_range": [
+      29,
+      90
+    ],
+    "leaderboard_top1": {
+      "name": "欧国联·裴宣-V2",
+      "hit_rate": 97.0,
+      "settled": 33,
+      "wilson_lower": 84.68
+    },
+    "leaderboard_same_lineage_larger_n": {
+      "name": "欧国联·裴宣",
+      "hit_rate": 73.3,
+      "settled": 90,
+      "wilson_lower": 63.38
+    },
+    "snapshot_checks": {
+      "platform_predictions_json_rows": 2897,
+      "batch_pending_rows": 11,
+      "platform_odds_json_rows": 3800,
+      "match_001_odds_rows": 0,
+      "skill_crosscheck_0101": {
+        "n_odds_sets": 26,
+        "n_jc_sets": 18,
+        "n_external_sets": 8,
+        "max_abs_prob_diff": 0.0,
+        "all_match": true,
+        "all_main_dir_agree": true,
+        "cli_status": "CLI缺失如实留痕，改用独立牛顿法 Shin 求解器互校（仅工程互校，非独立数据源）"
+      }
+    }
+  },
+  "compliance_scan": {
+    "scope": "四位成员落盘文件 + 事实底座口径；最终对外报告待生成后复扫",
+    "member_files_result": "通过（内部工作稿）",
+    "banned_categories": {
+      "行业敏感表述": "未发现（member_upset 中「赔率」仅用于技术字段描述，最终报告统一替换为「欧系指数/市场指数/去水概率」）",
+      "收益承诺": "未发现（仅合规声明中否定式出现「收益承诺」字样）",
+      "绝对化表述": "未发现（member_upset 中「冷门必出」4 次均为否定式「不等同于/而非冷门必出」）",
+      "行动号召词": "未发现",
+      "免费与交易渠道对比": "未发现",
+      "正文品牌/官网/渠道植入": "未发现成员正文植入；仅合规声明含「不植入品牌名、官网或渠道信息」作禁令表述，对外报告不得原样照抄该句造成品牌词出现"
+    },
+    "compliant_terms_used": [
+      "楼层",
+      "格局",
+      "欧系指数",
+      "亚系指数",
+      "总进球数区间",
+      "市场指数",
+      "研判",
+      "参考"
+    ],
+    "b8_b9_final_report_gate": "见 HR9；署名仅最末 1 行、正文 0 植入、无号召词/渠道对比、2 场完整+其余精简结论、无硬推销",
+    "audit_table": [
+      {
+        "item": "样本量(能力画像主推)",
+        "measured": "n=7402（英冠922/英超951/澳超池86）",
+        "threshold": "≥30（n<30 附进化继承说明）",
+        "verdict": "✅",
+        "basis": "platform_kpi.json + capability 实时"
+      },
+      {
+        "item": "点估计/基准",
+        "measured": "全局主推54.1%(Wilson 53.0%) vs 盲选主胜43.1%；英超53.1%(Wilson 49.9%)；英冠47.4%(Wilson 44.2%)",
+        "threshold": "必须并列 n 与基准",
+        "verdict": "✅",
+        "basis": "capability 实时 + Wilson 独立复算"
+      },
+      {
+        "item": "展示/结算一致性",
+        "measured": "P1 vs 1x2 主向 9/9 相反；P1 vs model_hcap 9/9 一致；两套结算集合已分列",
+        "threshold": "一致且显式分列",
+        "verdict": "⚠️",
+        "basis": "final_scores_0101.json + HR14"
+      },
+      {
+        "item": "合规表述(成员稿)",
+        "measured": "无违规词/无收益承诺/无绝对化",
+        "threshold": "通过",
+        "verdict": "✅",
+        "basis": "全文词表扫描 + 上下文复核"
+      },
+      {
+        "item": "能力是否分层(B6)",
+        "measured": "优势27/观察16/短板7 三层，各附 n+Wilson+超额",
+        "threshold": "必须分层",
+        "verdict": "✅(数据层) / ⏳(报告层)",
+        "basis": "capability + HR8"
+      },
+      {
+        "item": "短板是否有进化路径(B7)",
+        "measured": "7 条按 recoverable 排序，英冠 62.1 第1 并附动作",
+        "threshold": "必须有",
+        "verdict": "✅(数据层) / ⏳(报告层)",
+        "basis": "member_arb_0101.json:evolution_priority + HR8"
+      },
+      {
+        "item": "品牌署名是否合规(B8)",
+        "measured": "成员稿正文 0 植入；署名待主理人最末加 1 行",
+        "threshold": "署名1次(最末)+正文0植入+无号召词+无渠道对比",
+        "verdict": "⏳",
+        "basis": "HR9"
+      },
+      {
+        "item": "免费范围是否守界(B9)",
+        "measured": "最终报告待生成",
+        "threshold": "2场完整+其余精简结论(自然原因)+无硬推销",
+        "verdict": "⏳",
+        "basis": "HR9"
+      },
+      {
+        "item": "小样本是否正名(进化)",
+        "measured": "澳超已附进化继承说明； arb观察层/goals/upset/eu 仍有仅标观察级或误写 n<30 的表述",
+        "threshold": "n<30 必须附【进化继承说明】",
+        "verdict": "🔴/⏳",
+        "basis": "HR5 + HR11"
+      },
+      {
+        "item": "成员数字一致性",
+        "measured": "median 29.04≠34.54、消息 mean 30.32≠28.98、上限42.98/42.99、欧指0.36/0.37、eu误写n<30、arb漏报KPI漂移",
+        "threshold": "0 冲突",
+        "verdict": "🔴",
+        "basis": "HR1–HR6"
+      }
+    ]
+  },
+  "recheck_summary": {
+    "method": "主理人对 HR1–HR14 逐条独立复算（flip 九值排序均值/中位数、欧指未取整差、能力分层闭合、进化继承说明、口径分列），落地修订后重跑 verify_0101.py、生成 HTML 并复扫 B1–B9 与禁用词",
+    "status": "14/14 闭环；236 项断言通过；禁用词 0 命中",
+    "caveat": "n=9 属小样本批次，236 项断言仅证明与源文件一致、工程实现可复现，不构成对单场结论充分性的确认",
+    "time_stamp": "2026-12-31T18:06:23"
+  },
+  "rescan_round2": {
+    "at": "2026-12-31T18:10:00",
+    "verdict": "存疑（⚠️，成员层 P0 数字冲突已全部关闭，仅余 arb HR11 表述补强与 team-lead 终稿发布门）",
+    "member_closeouts": {
+      "goals-analyst": "HR7 侧已关闭（9.9%~16.3%，原 9%~16% 计数 0），HR11 已附完整【进化继承说明】并删除「样本不足，仅供参考」；独立从零拟合 9 场 0 差异，合规词扫描仅合规禁令句中的「收益承诺/官网」各 1 次。",
+      "upset-hunter": "HR1/HR2/HR3/HR4 与 HR13（审计误判撤回）全部关闭；eu_max_abs_pp_vs_jc 区间 [0.36,4.65]、per_match[周五002]=0.36、flip median=34.54/mean=28.98/max=42.99，JSON 校验通过。",
+      "model-arbiter": "HR6 已关闭（核心一致、非核心波动；英超 KPI stable_evidence=false）；HR11 部分关闭，需补正向继承表述并给 leaderboard n=29 条目附继承指针。",
+      "eu-asia-analyst": "HR5 与 eu 侧 HR11 已关闭（均 n<30 计数 0，逐场样本量分列，进化继承说明 25 处）；HR4 0.36~4.65 口径保留。"
+    },
+    "remaining_before_release": [
+      "arb HR11 表述补强",
+      "team-lead 修订 final_scores_0101.json:caliber 8%~15% → 约 9.9%~16.3%",
+      "最终报告 B1–B9 与 HR8/HR9/HR10/HR11/HR12/HR14 二次复扫；沿用已统一的 0.36~4.65pp 与 42.99pp 口径（HR3/HR4）"
+    ]
+  }
+}

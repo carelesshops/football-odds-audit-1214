@@ -1,0 +1,1434 @@
+{
+ "generated_at": "2026-12-31T18:05:03",
+ "scope": "2027-01-01 周五 9 场竞彩赛前研判：冷门风险、多源背离与让球张力复核",
+ "summary": {
+  "n_matches": 9,
+  "risk_tier_counts": {
+   "高": 2,
+   "中": 3,
+   "低": 4
+  },
+  "risk_tier_codes": {
+   "高": [
+    "周五005",
+    "周五007"
+   ],
+   "中": [
+    "周五002",
+    "周五004",
+    "周五008"
+   ],
+   "低": [
+    "周五001",
+    "周五003",
+    "周五006",
+    "周五009"
+   ]
+  },
+  "risk_ranking_desc": [
+   {
+    "rank": 1,
+    "code": "周五007",
+    "risk_score": 57.12,
+    "risk_tier": "高"
+   },
+   {
+    "rank": 2,
+    "code": "周五005",
+    "risk_score": 54.27,
+    "risk_tier": "高"
+   },
+   {
+    "rank": 3,
+    "code": "周五004",
+    "risk_score": 48.49,
+    "risk_tier": "中"
+   },
+   {
+    "rank": 4,
+    "code": "周五008",
+    "risk_score": 47.97,
+    "risk_tier": "中"
+   },
+   {
+    "rank": 5,
+    "code": "周五002",
+    "risk_score": 44.01,
+    "risk_tier": "中"
+   },
+   {
+    "rank": 6,
+    "code": "周五006",
+    "risk_score": 38.02,
+    "risk_tier": "低"
+   },
+   {
+    "rank": 7,
+    "code": "周五009",
+    "risk_score": 36.21,
+    "risk_tier": "低"
+   },
+   {
+    "rank": 8,
+    "code": "周五003",
+    "risk_score": 34.31,
+    "risk_tier": "低"
+   },
+   {
+    "rank": 9,
+    "code": "周五001",
+    "risk_score": 28.48,
+    "risk_tier": "低"
+   }
+  ],
+  "rank_vs_favorite_divergence_count": 2,
+  "rank_vs_favorite_divergence_codes": [
+   "周五005",
+   "周五007"
+  ],
+  "favorite_prob_gt_50_count": 4,
+  "favorite_prob_le_46_count": 5,
+  "conclusion": "9 场中让球行 P1 主向与不让球模型主向 9/9 相反（±1 双盘口结构性结果），但翻转幅度跨度 2.31–42.99pp；高风险 2 场（周五007、周五005，均叠加排名背离与高翻转幅度），中风险 3 场（周五004、周五008、周五002，热门概率≤45.03%、替代侧不败占比更高），低风险 4 场（周五006、周五009、周五003、周五001，其中周五001 为观察级）。8 场有欧指锚的场次去水主向 8/8 与竞彩 P0 一致，未见指数与不让球主向直接反向；主要背离来自盘口层级与平台 predict_type（6/9 与不让球主向背离且全部贴合 P1 主向）。英冠历史命中 47.4%（Wilson 44.2%，n=922）意味着高风险判断应理解为概率抬升，而非冷门必出。",
+  "flip_pp_convention": "HR3 统一：翻转幅度区间 2.31–42.99pp（未取整 42.9864pp，四位小数先舍入后为 42.98pp，对外统一用 42.99pp 与 per_match_flip_pp / flip_pp_max 自洽）；均值 28.98pp、中位数 34.54pp。HR2 书面更正：回传消息正文「均值 30.32pp」为笔误，唯一对外均值 28.98pp。HR4 统一：欧指 vs 竞彩 P0 最大绝对差 0.36–4.65pp（未取整），0.37pp 系先取 5 位小数再相减的 0.01pp 取整差。"
+ },
+ "caliber_notes": [
+  "本报告仅作数据分析与赛前研判口径，不构成任何交易建议、结果承诺或确定性判断；正文不植入渠道与站点信息。",
+  "「不让球热门方概率」采用 fit 模型 model_1x2 最大值（同时列竞彩 P0 Shin 去水最大值），「热门被推翻概率」= 1 - max(model_1x2)，与任务书定义一致。",
+  "「让球行 P1」为竞彩让球赔率 Shin 去水层，「model_hcap」为拟合比分矩阵的让球结算概率；两者主向 9/9 一致但不得混用数值。",
+  "「翻转幅度（pp）」定义为 P1[新主向] - P1[不让球主向]（恒成立为 -1 行 P1[客]-P1[主]、+1 行 P1[主]-P1[客]），并同时列出 P1[主] - model_1x2[主] 的主向概率位移。",
+  "风险评分（0–100，仅用于相对排序，非概率）：0.50×热门被推翻概率 + 0.25×让球翻转幅度(pp) + 0.15×联赛未命中率(100-命中%) + 0.10×排名背离标志(100/0)；高≥50、中 40–50、低<40。澳超无≥30场基率，以盲选基准 43.1% 中性占位并标观察级。",
+  "铁律：无基率不谈冷门；背离仅是概率抬升与结构张力信号，不等同冷门必出；若背离与基率方向冲突以基率为准。样本量 <30 仅标观察级，不作推荐依据。",
+  "平台 confidence 为未校准输出，不作置信度；欧指与竞彩存在 7 场严格同源记录及各自水位，仅作方向一致性检查，不宣称独立数据源验证。"
+ ],
+ "base_rates": {
+  "blind_baseline_pct": 43.1,
+  "blind_baseline_label": "盲选主胜基准（接口字段 blind_home_pct；任务书称「盲选三向基准」，数值同为 43.1%，按接口原义标注，不额外推断）",
+  "global_primary": {
+   "hit_pct": 54.1,
+   "n": 7402
+  },
+  "global_all": {
+   "hit_pct": 65.7,
+   "n": 9674
+  },
+  "league_rows": {
+   "英格兰冠军联赛": {
+    "league": "英格兰冠军联赛",
+    "n": 922,
+    "hit_pct": 47.4,
+    "wilson_lower_95_pct": 44.2,
+    "edge_vs_blind_pp": 4.3,
+    "edge_vs_blind_safe_pp": 1.1,
+    "gap_self_pp": -6.7,
+    "recoverable_matches": 62.1,
+    "in_strong_all": true,
+    "in_weak_all": true,
+    "source": "platform_capability.json（实时复核一致）"
+   },
+   "英格兰超级联赛": {
+    "league": "英格兰超级联赛",
+    "n": 951,
+    "hit_pct": 53.1,
+    "wilson_lower_95_pct": 49.9,
+    "edge_vs_blind_pp": 10.0,
+    "edge_vs_blind_safe_pp": 6.8,
+    "gap_self_pp": -1.0,
+    "recoverable_matches": 9.5,
+    "in_strong_all": true,
+    "in_weak_all": false,
+    "source": "platform_capability.json（实时复核一致）"
+   },
+   "澳超": {
+    "league": "澳超",
+    "n": null,
+    "hit_pct": null,
+    "wilson_lower_95_pct": null,
+    "in_strong_all": false,
+    "in_weak_all": false,
+    "status": "观察级：能力分层 49 联赛中无澳超≥30场记录，无联赛基率，不作推荐依据；评分中用盲选基准 43.1% 作中性占位并单独标注"
+   }
+  },
+  "caliber": "高风险判断以联赛历史命中基率与 Wilson 95% 下界作参照：英冠 n=922 命中 47.4%（Wilson 44.2%，相对盲选基准保守超额 +1.1pp，但相对自身全局 54.1% 缺口 -6.7pp，同时进入 strong_all 与 weak_all），即英冠主推未命中本身约 52.6% 属常态；英超 n=951 命中 53.1%（Wilson 49.9%，相对基准超额 +10.0pp/保守 +6.8pp，gap_self -1.0pp）。背离只代表概率抬升与结构张力，绝不等同于冷门必出。样本量 < 30 仅标注观察级。"
+ },
+ "tension_counts": {
+  "n_matches": 9,
+  "P1_main_vs_1x2_main_opposite_count": 9,
+  "P1_main_vs_1x2_main_opposite_codes": [
+   "周五001",
+   "周五002",
+   "周五003",
+   "周五004",
+   "周五005",
+   "周五006",
+   "周五007",
+   "周五008",
+   "周五009"
+  ],
+  "P1_main_vs_model_hcap_main_agree_count": 9,
+  "P1_main_vs_model_hcap_main_agree_codes": [
+   "周五001",
+   "周五002",
+   "周五003",
+   "周五004",
+   "周五005",
+   "周五006",
+   "周五007",
+   "周五008",
+   "周五009"
+  ],
+  "per_match_flip_pp": {
+   "周五001": 2.31,
+   "周五002": 34.54,
+   "周五003": 16.61,
+   "周五004": 42.99,
+   "周五005": 35.74,
+   "周五006": 23.54,
+   "周五007": 40.66,
+   "周五008": 41.89,
+   "周五009": 22.58
+  },
+  "per_match_P1_home_shift_pp": {
+   "周五001": -24.36,
+   "周五002": 27.97,
+   "周五003": -26.63,
+   "周五004": 28.49,
+   "周五005": -24.89,
+   "周五006": -25.6,
+   "周五007": -23.5,
+   "周五008": 28.49,
+   "周五009": -27.43
+  },
+  "flip_pp_min": 2.31,
+  "flip_pp_max": 42.99,
+  "flip_pp_mean": 28.98,
+  "flip_pp_median": 34.54,
+  "home_shift_sign_by_line": {
+   "hcap_-1": {
+    "n": 6,
+    "all_negative": true,
+    "range_pp": [
+     -27.43,
+     -23.5
+    ]
+   },
+   "hcap_+1": {
+    "n": 3,
+    "all_positive": true,
+    "range_pp": [
+     27.97,
+     28.49
+    ]
+   },
+   "note": "主向 9/9 相反是 ±1 双盘口的结构性结果；真正区分张力强弱的是翻转幅度（pp），而非是否翻转。"
+  },
+  "structural_identity": "所有 ±1 场次满足 model_hcap[非热门侧] = 1 - max(model_1x2) = 热门被推翻概率 = 对手侧不败概率（9/9 复算一致），P1 与 model_hcap 主向 9/9 一致但数值存在小幅差。",
+  "case_001_vs_007": {
+   "周五001": {
+    "league": "澳超",
+    "home_rank": 2,
+    "away_rank": 4,
+    "main_dir_1x2": "主胜",
+    "favorite_prob_model_pct": 61.27,
+    "P1": [
+     0.3691,
+     0.2388,
+     0.3922
+    ],
+    "P1_main_dir": "客胜",
+    "P1_away_lead_over_home_pp": 2.31,
+    "hcap_flip_amplitude_pp": 2.31,
+    "model_hcap": [
+     0.3783,
+     0.2344,
+     0.3873
+    ],
+    "P1_vs_model_hcap_main_agree": true,
+    "rank_vs_favorite_divergence": false,
+    "eu_anchor": "无覆盖",
+    "character": "不让球主胜 61.27% 为全场最明确热门；-1 让球客胜 39.22% 仅领先主胜 36.91% 2.31pp，属临界/浅层翻转，张力弱，且无欧指锚与联赛基率（观察级）。"
+   },
+   "周五007": {
+    "league": "英冠",
+    "home_rank": 21,
+    "away_rank": 14,
+    "main_dir_1x2": "主胜",
+    "favorite_prob_model_pct": 41.87,
+    "P1": [
+     0.1837,
+     0.226,
+     0.5903
+    ],
+    "P1_main_dir": "客胜",
+    "P1_away_lead_over_home_pp": 40.66,
+    "hcap_flip_amplitude_pp": 40.66,
+    "model_hcap": [
+     0.1859,
+     0.2328,
+     0.5813
+    ],
+    "P1_vs_model_hcap_main_agree": true,
+    "rank_vs_favorite_divergence": true,
+    "eu_anchor": "有覆盖，最新去水主向仍为主胜 40.63%，与 P0 一致但主胜概率不足半数",
+    "character": "不让球主胜 41.87% 偏薄，且主队排名 21 落后客队 14（排名背离）；-1 让球客胜 59.03% 大幅领先主胜 18.37% 达 40.66pp，属深层结构性翻转，张力强。"
+   },
+   "flip_amplitude_diff_pp": 38.35,
+   "favorite_prob_diff_pp": 19.4,
+   "P1_away_prob_diff_pp": 19.81,
+   "conclusion": "两场同为「不让球主胜 → -1 让球客胜」主向翻转，但 007 的翻转幅度比 001 大 38.35pp，同时叠加排名背离与更薄的不让球主向；001 是临界张力、007 是结构张力，不可等量齐观。"
+  },
+  "flip_pp_median_recalc": {
+   "sorted_pp": [
+    2.31,
+    16.61,
+    22.58,
+    23.54,
+    34.54,
+    35.74,
+    40.66,
+    41.89,
+    42.99
+   ],
+   "value": 34.54,
+   "note": "HR1 独立复算：九值排序第 5 位=34.54pp；原 29.04 错误；未取整 34.5406pp。"
+  }
+ },
+ "multi_source_divergence": {
+  "eu_anchor_coverage": {
+   "n_with_anchor": 8,
+   "n_total": 9,
+   "uncovered_codes": [
+    "周五001"
+   ]
+  },
+  "eu_devig_method": "Shin 1993（独立按最新三向欧指去水复算，与本地 eu_latest_fair 逐场一致，max|Δ|<2e-4）",
+  "eu_vs_P0_main_dir_agree_count": 8,
+  "eu_vs_P0_main_dir_diverge_count": 0,
+  "eu_vs_P0_main_dir_agree_codes": [
+   "周五002",
+   "周五003",
+   "周五004",
+   "周五005",
+   "周五006",
+   "周五007",
+   "周五008",
+   "周五009"
+  ],
+  "eu_max_abs_pp_vs_jc_range": [
+   0.36,
+   4.65
+  ],
+  "eu_liquidity_move_max_abs_pp": 1.25,
+  "eu_liquidity_move_n_points_max": 8,
+  "eu_liquidity_note": "短窗（12:31–17:31）最多 8 个报价点、单场最大概率迁移 ≤1.25pp（周五003），不构成趋势性异动；欧指口径含各自水位且 7 场检出与竞彩三向同源记录，仅作方向一致性检查，不宣称独立验证。",
+  "platform_predict_type": {
+   "n_records": 11,
+   "model_distribution": {
+    "英冠·九头驸马-V4": 7,
+    "澳超专精相关模型": 2,
+    "英超相关模型": 2
+   },
+   "confidence_calibrated": false,
+   "confidence_note": "confidence 为平台未校准输出（本次记录取值 4.0–6.0），不作置信度或命中率解释。",
+   "agree_with_1x2_main_count": 3,
+   "agree_with_1x2_main_codes": [
+    "周五001",
+    "周五003",
+    "周五009"
+   ],
+   "diverge_from_1x2_main_count": 6,
+   "diverge_from_1x2_main_codes": [
+    "周五002",
+    "周五004",
+    "周五005",
+    "周五006",
+    "周五007",
+    "周五008"
+   ],
+   "diverge_codes_matching_P1_main": [
+    "周五002",
+    "周五004",
+    "周五005",
+    "周五006",
+    "周五007",
+    "周五008"
+   ],
+   "structural_finding": "平台 predict_type 与本地不让球主向一致 3 场（001/003/009，均为不让球热门 ≥52.94% 的场次），背离 6 场（002/004/005/006/007/008）；该 6 场 predict_type 与让球行 P1 主向 6/6 一致，说明平台模型方向在热门偏薄场次更贴近让球行主向，而非不让球主向。"
+  },
+  "周五001_special": {
+   "n_odds_records": 0,
+   "n_companies": 0,
+   "eu_latest": null,
+   "n_platform_predictions": 2,
+   "platform_predict_types": [
+    "home",
+    "home"
+   ],
+   "platform_models": [
+    "澳大利亚超·精英-V6",
+    "澳大利亚超专精-蒙古超·进化V2"
+   ],
+   "note": "指数池未覆盖该场，仅 2 条平台预测（均为 home，与本地不让球主向一致）；无欧指去水锚、无澳超≥30场能力基率，属观察级，不作为推荐依据。"
+  },
+  "overall_caliber": "多源结论：8/8 有锚场次欧指去水主向与竞彩 P0 主向一致，未见市场指数与竞彩不让球主向的直接反向背离；主要背离集中在「不让球主向 vs 让球行 P1 主向」（9/9）以及「不让球主向 vs 平台模型 predict_type」（6/9），应解读为盘口层级与热门脆弱度差异，而非冷门必出信号。"
+ },
+ "per_match": [
+  {
+   "no": 1,
+   "code": "周五001",
+   "league": "澳超",
+   "home": "西悉尼",
+   "away": "麦克阿瑟",
+   "home_rank": 2,
+   "away_rank": 4,
+   "rank_gap": 2,
+   "hcap_marked": -1,
+   "jc_p0_odds": [
+    1.47,
+    4.27,
+    4.45
+   ],
+   "jc_ph_odds": [
+    2.4,
+    3.55,
+    2.27
+   ],
+   "P0": [
+    0.6241,
+    0.1925,
+    0.1834
+   ],
+   "P1": [
+    0.3691,
+    0.2388,
+    0.3922
+   ],
+   "P0_overround": 1.1392,
+   "P1_overround": 1.1389,
+   "model_1x2": [
+    0.6127,
+    0.2058,
+    0.1815
+   ],
+   "model_hcap": [
+    0.3783,
+    0.2344,
+    0.3873
+   ],
+   "main_dir_1x2": "主胜",
+   "favorite_prob_model_pct": 61.27,
+   "favorite_prob_p0_pct": 62.41,
+   "upset_prob_pct": 38.73,
+   "rank_favorite_side": "主胜",
+   "rank_vs_favorite_divergence": false,
+   "P1_main_dir": "客胜",
+   "model_hcap_main_dir": "客胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": -24.36,
+   "hcap_flip_amplitude_pp": 2.31,
+   "eu_latest": null,
+   "eu_latest_fair": null,
+   "eu_latest_overround": null,
+   "eu_main_dir": null,
+   "eu_vs_P0_main_dir_agree": null,
+   "eu_max_abs_pp_vs_jc": null,
+   "n_odds_records": 0,
+   "n_companies": 0,
+   "n_same_as_jc": 0,
+   "platform_predict_types": [
+    "home",
+    "home"
+   ],
+   "platform_predict_agree_with_1x2_main": true,
+   "platform_predict_agree_with_P1_main": false,
+   "platform_predict_n_models": 2,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": null,
+    "hit_pct": null,
+    "wilson_lower_95_pct": null,
+    "miss_pct": 56.9,
+    "source": "观察级：无≥30场联赛基率，以盲选基准 43.1% 中性占位",
+    "observation_only": true
+   },
+   "risk_components": {
+    "upset_prob_pct": 38.73,
+    "hcap_flip_amplitude_pp": 2.31,
+    "league_miss_pct": 56.9,
+    "rank_divergence_100": 0,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 28.48,
+   "alternative_direction_and_structure": "替代方向/结构：客队不败（客胜+平局） 38.73%（客胜 18.15% / 平局 20.58% / 主胜 61.27%）；让球行 P1 客胜 39.22%、model_hcap 客胜 38.73%；平台模型 predict_type=['home', 'home']",
+   "overall_hit_surface": "整体命中面：不让球热门 主胜 61.27%（竞彩 P0 62.41%），替代侧不败 38.73%，平局分流 20.58%；联赛主推基率 观察级（Wilson —）",
+   "risk_note": "指数池未覆盖，仅 2 条平台模型预测，且无联赛≥30场基率：观察级，不作推荐依据；让球行客胜仅领先主胜 2.31pp，属临界翻转。",
+   "risk_rank": 9,
+   "risk_tier": "低"
+  },
+  {
+   "no": 2,
+   "code": "周五002",
+   "league": "英冠",
+   "home": "米尔沃尔",
+   "away": "伍尔弗",
+   "home_rank": 16,
+   "away_rank": 3,
+   "rank_gap": 13,
+   "hcap_marked": 1,
+   "jc_p0_odds": [
+    3.15,
+    3.2,
+    1.97
+   ],
+   "jc_ph_odds": [
+    1.63,
+    3.72,
+    3.9
+   ],
+   "P0": [
+    0.2736,
+    0.2688,
+    0.4576
+   ],
+   "P1": [
+    0.5596,
+    0.2262,
+    0.2142
+   ],
+   "P0_overround": 1.1376,
+   "P1_overround": 1.1387,
+   "model_1x2": [
+    0.2799,
+    0.2698,
+    0.4503
+   ],
+   "model_hcap": [
+    0.5497,
+    0.2355,
+    0.2148
+   ],
+   "main_dir_1x2": "客胜",
+   "favorite_prob_model_pct": 45.03,
+   "favorite_prob_p0_pct": 45.76,
+   "upset_prob_pct": 54.97,
+   "rank_favorite_side": "客胜",
+   "rank_vs_favorite_divergence": false,
+   "P1_main_dir": "主胜",
+   "model_hcap_main_dir": "主胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": 27.97,
+   "hcap_flip_amplitude_pp": 34.54,
+   "eu_latest": {
+    "company": "数据源D(英国)",
+    "home": 3.4,
+    "draw": 3.4,
+    "away": 2.05,
+    "changed_at": "2026-12-31T17:01:17.924430"
+   },
+   "eu_latest_fair": [
+    0.26996,
+    0.26996,
+    0.46008
+   ],
+   "eu_latest_overround": 1.076,
+   "eu_main_dir": "客胜",
+   "eu_vs_P0_main_dir_agree": true,
+   "eu_max_abs_pp_vs_jc": 0.36,
+   "n_odds_records": 42,
+   "n_companies": 25,
+   "n_same_as_jc": 1,
+   "platform_predict_types": [
+    "home/draw"
+   ],
+   "platform_predict_agree_with_1x2_main": false,
+   "platform_predict_agree_with_P1_main": true,
+   "platform_predict_n_models": 1,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": 922,
+    "hit_pct": 47.4,
+    "wilson_lower_95_pct": 44.2,
+    "miss_pct": 52.6,
+    "source": "英格兰冠军联赛 n=922（strong_all & weak_all）",
+    "observation_only": false
+   },
+   "risk_components": {
+    "upset_prob_pct": 54.97,
+    "hcap_flip_amplitude_pp": 34.54,
+    "league_miss_pct": 52.6,
+    "rank_divergence_100": 0,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 44.01,
+   "alternative_direction_and_structure": "替代方向/结构：主队不败（主胜+平局） 54.97%（客胜 45.03% / 平局 26.98% / 主胜 27.99%）；让球行 P1 主胜 55.96%、model_hcap 主胜 54.97%；平台模型 predict_type=['home/draw']",
+   "overall_hit_surface": "整体命中面：不让球热门 客胜 45.03%（竞彩 P0 45.76%），替代侧不败 54.97%，平局分流 26.98%；联赛主推基率 47.4%（Wilson 44.2%）",
+   "risk_note": "不让球热门本身偏薄（≤45.1%），主向命中面不过半，替代侧不败结构占比更高。",
+   "risk_rank": 5,
+   "risk_tier": "中"
+  },
+  {
+   "no": 3,
+   "code": "周五003",
+   "league": "英冠",
+   "home": "伯明翰",
+   "away": "朴次茅斯",
+   "home_rank": 5,
+   "away_rank": 17,
+   "rank_gap": 12,
+   "hcap_marked": -1,
+   "jc_p0_odds": [
+    1.62,
+    3.36,
+    4.45
+   ],
+   "jc_ph_odds": [
+    3.0,
+    3.32,
+    1.98
+   ],
+   "P0": [
+    0.5629,
+    0.2536,
+    0.1835
+   ],
+   "P1": [
+    0.2883,
+    0.2573,
+    0.4544
+   ],
+   "P0_overround": 1.1396,
+   "P1_overround": 1.1396,
+   "model_1x2": [
+    0.5546,
+    0.257,
+    0.1884
+   ],
+   "model_hcap": [
+    0.2919,
+    0.2628,
+    0.4454
+   ],
+   "main_dir_1x2": "主胜",
+   "favorite_prob_model_pct": 55.46,
+   "favorite_prob_p0_pct": 56.29,
+   "upset_prob_pct": 44.54,
+   "rank_favorite_side": "主胜",
+   "rank_vs_favorite_divergence": false,
+   "P1_main_dir": "客胜",
+   "model_hcap_main_dir": "客胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": -26.63,
+   "hcap_flip_amplitude_pp": 16.61,
+   "eu_latest": {
+    "company": "数据源D(英国)",
+    "home": 1.75,
+    "draw": 3.5,
+    "away": 4.4,
+    "changed_at": "2026-12-31T17:31:19.637073"
+   },
+   "eu_latest_fair": [
+    0.53902,
+    0.25906,
+    0.20193
+   ],
+   "eu_latest_overround": 1.0844,
+   "eu_main_dir": "主胜",
+   "eu_vs_P0_main_dir_agree": true,
+   "eu_max_abs_pp_vs_jc": 2.39,
+   "n_odds_records": 48,
+   "n_companies": 26,
+   "n_same_as_jc": 1,
+   "platform_predict_types": [
+    "home"
+   ],
+   "platform_predict_agree_with_1x2_main": true,
+   "platform_predict_agree_with_P1_main": false,
+   "platform_predict_n_models": 1,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": 922,
+    "hit_pct": 47.4,
+    "wilson_lower_95_pct": 44.2,
+    "miss_pct": 52.6,
+    "source": "英格兰冠军联赛 n=922（strong_all & weak_all）",
+    "observation_only": false
+   },
+   "risk_components": {
+    "upset_prob_pct": 44.54,
+    "hcap_flip_amplitude_pp": 16.61,
+    "league_miss_pct": 52.6,
+    "rank_divergence_100": 0,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 34.31,
+   "alternative_direction_and_structure": "替代方向/结构：客队不败（客胜+平局） 44.54%（客胜 18.84% / 平局 25.70% / 主胜 55.46%）；让球行 P1 客胜 45.44%、model_hcap 客胜 44.54%；平台模型 predict_type=['home']",
+   "overall_hit_surface": "整体命中面：不让球热门 主胜 55.46%（竞彩 P0 56.29%），替代侧不败 44.54%，平局分流 25.70%；联赛主推基率 47.4%（Wilson 44.2%）",
+   "risk_note": "不让球热门>50%，但让球行与平台预测方向存在结构性张力。",
+   "risk_rank": 8,
+   "risk_tier": "低"
+  },
+  {
+   "no": 4,
+   "code": "周五004",
+   "league": "英冠",
+   "home": "沃特福德",
+   "away": "女王巡游",
+   "home_rank": 19,
+   "away_rank": 12,
+   "rank_gap": 7,
+   "hcap_marked": 1,
+   "jc_p0_odds": [
+    2.75,
+    3.2,
+    2.16
+   ],
+   "jc_ph_odds": [
+    1.5,
+    4.0,
+    4.5
+   ],
+   "P0": [
+    0.3178,
+    0.2684,
+    0.4138
+   ],
+   "P1": [
+    0.611,
+    0.2078,
+    0.1812
+   ],
+   "P0_overround": 1.1391,
+   "P1_overround": 1.1389,
+   "model_1x2": [
+    0.3261,
+    0.271,
+    0.4029
+   ],
+   "model_hcap": [
+    0.5971,
+    0.2201,
+    0.1828
+   ],
+   "main_dir_1x2": "客胜",
+   "favorite_prob_model_pct": 40.29,
+   "favorite_prob_p0_pct": 41.38,
+   "upset_prob_pct": 59.71,
+   "rank_favorite_side": "客胜",
+   "rank_vs_favorite_divergence": false,
+   "P1_main_dir": "主胜",
+   "model_hcap_main_dir": "主胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": 28.49,
+   "hcap_flip_amplitude_pp": 42.99,
+   "eu_latest": {
+    "company": "数据源N(直布罗陀)",
+    "home": 2.8,
+    "draw": 3.6,
+    "away": 2.3,
+    "changed_at": "2026-12-31T17:00:32.919218"
+   },
+   "eu_latest_fair": [
+    0.33388,
+    0.2559,
+    0.41021
+   ],
+   "eu_latest_overround": 1.0697,
+   "eu_main_dir": "客胜",
+   "eu_vs_P0_main_dir_agree": true,
+   "eu_max_abs_pp_vs_jc": 1.61,
+   "n_odds_records": 34,
+   "n_companies": 24,
+   "n_same_as_jc": 1,
+   "platform_predict_types": [
+    "home/draw"
+   ],
+   "platform_predict_agree_with_1x2_main": false,
+   "platform_predict_agree_with_P1_main": true,
+   "platform_predict_n_models": 1,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": 922,
+    "hit_pct": 47.4,
+    "wilson_lower_95_pct": 44.2,
+    "miss_pct": 52.6,
+    "source": "英格兰冠军联赛 n=922（strong_all & weak_all）",
+    "observation_only": false
+   },
+   "risk_components": {
+    "upset_prob_pct": 59.71,
+    "hcap_flip_amplitude_pp": 42.99,
+    "league_miss_pct": 52.6,
+    "rank_divergence_100": 0,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 48.49,
+   "alternative_direction_and_structure": "替代方向/结构：主队不败（主胜+平局） 59.71%（客胜 40.29% / 平局 27.10% / 主胜 32.61%）；让球行 P1 主胜 61.10%、model_hcap 主胜 59.71%；平台模型 predict_type=['home/draw']",
+   "overall_hit_surface": "整体命中面：不让球热门 客胜 40.29%（竞彩 P0 41.38%），替代侧不败 59.71%，平局分流 27.10%；联赛主推基率 47.4%（Wilson 44.2%）",
+   "risk_note": "不让球热门本身偏薄（≤45.1%），主向命中面不过半，替代侧不败结构占比更高。",
+   "risk_rank": 3,
+   "risk_tier": "中"
+  },
+  {
+   "no": 5,
+   "code": "周五005",
+   "league": "英冠",
+   "home": "西布罗姆",
+   "away": "斯托克城",
+   "home_rank": 4,
+   "away_rank": 2,
+   "rank_gap": 2,
+   "hcap_marked": -1,
+   "jc_p0_odds": [
+    1.96,
+    3.0,
+    3.38
+   ],
+   "jc_ph_odds": [
+    4.1,
+    3.55,
+    1.63
+   ],
+   "P0": [
+    0.4594,
+    0.2884,
+    0.2522
+   ],
+   "P1": [
+    0.2021,
+    0.2384,
+    0.5595
+   ],
+   "P0_overround": 1.1394,
+   "P1_overround": 1.1391,
+   "model_1x2": [
+    0.451,
+    0.2904,
+    0.2586
+   ],
+   "model_hcap": [
+    0.2034,
+    0.2476,
+    0.549
+   ],
+   "main_dir_1x2": "主胜",
+   "favorite_prob_model_pct": 45.1,
+   "favorite_prob_p0_pct": 45.94,
+   "upset_prob_pct": 54.9,
+   "rank_favorite_side": "客胜",
+   "rank_vs_favorite_divergence": true,
+   "P1_main_dir": "客胜",
+   "model_hcap_main_dir": "客胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": -24.89,
+   "hcap_flip_amplitude_pp": 35.74,
+   "eu_latest": {
+    "company": "数据源D(英国)",
+    "home": 2.2,
+    "draw": 3.2,
+    "away": 3.25,
+    "changed_at": "2026-12-31T17:01:19.373163"
+   },
+   "eu_latest_fair": [
+    0.42788,
+    0.28842,
+    0.2837
+   ],
+   "eu_latest_overround": 1.0747,
+   "eu_main_dir": "主胜",
+   "eu_vs_P0_main_dir_agree": true,
+   "eu_max_abs_pp_vs_jc": 3.15,
+   "n_odds_records": 52,
+   "n_companies": 26,
+   "n_same_as_jc": 1,
+   "platform_predict_types": [
+    "away/draw"
+   ],
+   "platform_predict_agree_with_1x2_main": false,
+   "platform_predict_agree_with_P1_main": true,
+   "platform_predict_n_models": 1,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": 922,
+    "hit_pct": 47.4,
+    "wilson_lower_95_pct": 44.2,
+    "miss_pct": 52.6,
+    "source": "英格兰冠军联赛 n=922（strong_all & weak_all）",
+    "observation_only": false
+   },
+   "risk_components": {
+    "upset_prob_pct": 54.9,
+    "hcap_flip_amplitude_pp": 35.74,
+    "league_miss_pct": 52.6,
+    "rank_divergence_100": 100,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 54.27,
+   "alternative_direction_and_structure": "替代方向/结构：客队不败（客胜+平局） 54.90%（客胜 25.86% / 平局 29.04% / 主胜 45.10%）；让球行 P1 客胜 55.95%、model_hcap 客胜 54.90%；平台模型 predict_type=['away/draw']",
+   "overall_hit_surface": "整体命中面：不让球热门 主胜 45.10%（竞彩 P0 45.94%），替代侧不败 54.90%，平局分流 29.04%；联赛主推基率 47.4%（Wilson 44.2%）",
+   "risk_note": "排名与不让球热门方向背离（排名靠前一方为客队，但模型主推主胜），且让球行大幅倒向客侧。",
+   "risk_rank": 2,
+   "risk_tier": "高"
+  },
+  {
+   "no": 6,
+   "code": "周五006",
+   "league": "英冠",
+   "home": "雷克斯",
+   "away": "博尔顿",
+   "home_rank": 11,
+   "away_rank": 13,
+   "rank_gap": 2,
+   "hcap_marked": -1,
+   "jc_p0_odds": [
+    1.73,
+    3.35,
+    3.8
+   ],
+   "jc_ph_odds": [
+    3.3,
+    3.45,
+    1.83
+   ],
+   "P0": [
+    0.5249,
+    0.2545,
+    0.2205
+   ],
+   "P1": [
+    0.2591,
+    0.2464,
+    0.4945
+   ],
+   "P0_overround": 1.1397,
+   "P1_overround": 1.1393,
+   "model_1x2": [
+    0.5151,
+    0.2597,
+    0.2252
+   ],
+   "model_hcap": [
+    0.2643,
+    0.2508,
+    0.4849
+   ],
+   "main_dir_1x2": "主胜",
+   "favorite_prob_model_pct": 51.51,
+   "favorite_prob_p0_pct": 52.49,
+   "upset_prob_pct": 48.49,
+   "rank_favorite_side": "主胜",
+   "rank_vs_favorite_divergence": false,
+   "P1_main_dir": "客胜",
+   "model_hcap_main_dir": "客胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": -25.6,
+   "hcap_flip_amplitude_pp": 23.54,
+   "eu_latest": {
+    "company": "数据源B",
+    "home": 1.97,
+    "draw": 3.5,
+    "away": 3.5,
+    "changed_at": "2026-12-31T15:50:45.180995"
+   },
+   "eu_latest_fair": [
+    0.47844,
+    0.26078,
+    0.26078
+   ],
+   "eu_latest_overround": 1.079,
+   "eu_main_dir": "主胜",
+   "eu_vs_P0_main_dir_agree": true,
+   "eu_max_abs_pp_vs_jc": 4.65,
+   "n_odds_records": 19,
+   "n_companies": 14,
+   "n_same_as_jc": 0,
+   "platform_predict_types": [
+    "away/draw"
+   ],
+   "platform_predict_agree_with_1x2_main": false,
+   "platform_predict_agree_with_P1_main": true,
+   "platform_predict_n_models": 1,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": 922,
+    "hit_pct": 47.4,
+    "wilson_lower_95_pct": 44.2,
+    "miss_pct": 52.6,
+    "source": "英格兰冠军联赛 n=922（strong_all & weak_all）",
+    "observation_only": false
+   },
+   "risk_components": {
+    "upset_prob_pct": 48.49,
+    "hcap_flip_amplitude_pp": 23.54,
+    "league_miss_pct": 52.6,
+    "rank_divergence_100": 0,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 38.02,
+   "alternative_direction_and_structure": "替代方向/结构：客队不败（客胜+平局） 48.49%（客胜 22.52% / 平局 25.97% / 主胜 51.51%）；让球行 P1 客胜 49.45%、model_hcap 客胜 48.49%；平台模型 predict_type=['away/draw']",
+   "overall_hit_surface": "整体命中面：不让球热门 主胜 51.51%（竞彩 P0 52.49%），替代侧不败 48.49%，平局分流 25.97%；联赛主推基率 47.4%（Wilson 44.2%）",
+   "risk_note": "不让球热门>50%，但让球行与平台预测方向存在结构性张力。",
+   "risk_rank": 6,
+   "risk_tier": "低"
+  },
+  {
+   "no": 7,
+   "code": "周五007",
+   "league": "英冠",
+   "home": "德比郡",
+   "away": "布莱克本",
+   "home_rank": 21,
+   "away_rank": 14,
+   "rank_gap": 7,
+   "hcap_marked": -1,
+   "jc_p0_odds": [
+    2.1,
+    3.06,
+    2.97
+   ],
+   "jc_ph_odds": [
+    4.45,
+    3.72,
+    1.55
+   ],
+   "P0": [
+    0.4264,
+    0.282,
+    0.2916
+   ],
+   "P1": [
+    0.1837,
+    0.226,
+    0.5903
+   ],
+   "P0_overround": 1.1397,
+   "P1_overround": 1.1387,
+   "model_1x2": [
+    0.4187,
+    0.2847,
+    0.2966
+   ],
+   "model_hcap": [
+    0.1859,
+    0.2328,
+    0.5813
+   ],
+   "main_dir_1x2": "主胜",
+   "favorite_prob_model_pct": 41.87,
+   "favorite_prob_p0_pct": 42.64,
+   "upset_prob_pct": 58.13,
+   "rank_favorite_side": "客胜",
+   "rank_vs_favorite_divergence": true,
+   "P1_main_dir": "客胜",
+   "model_hcap_main_dir": "客胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": -23.5,
+   "hcap_flip_amplitude_pp": 40.66,
+   "eu_latest": {
+    "company": "流动性(英国)",
+    "home": 2.44,
+    "draw": 3.6,
+    "away": 3.1,
+    "changed_at": "2026-12-31T17:00:32.878704"
+   },
+   "eu_latest_fair": [
+    0.40625,
+    0.27453,
+    0.31922
+   ],
+   "eu_latest_overround": 1.0102,
+   "eu_main_dir": "主胜",
+   "eu_vs_P0_main_dir_agree": true,
+   "eu_max_abs_pp_vs_jc": 2.77,
+   "n_odds_records": 33,
+   "n_companies": 24,
+   "n_same_as_jc": 1,
+   "platform_predict_types": [
+    "away/draw"
+   ],
+   "platform_predict_agree_with_1x2_main": false,
+   "platform_predict_agree_with_P1_main": true,
+   "platform_predict_n_models": 1,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": 922,
+    "hit_pct": 47.4,
+    "wilson_lower_95_pct": 44.2,
+    "miss_pct": 52.6,
+    "source": "英格兰冠军联赛 n=922（strong_all & weak_all）",
+    "observation_only": false
+   },
+   "risk_components": {
+    "upset_prob_pct": 58.13,
+    "hcap_flip_amplitude_pp": 40.66,
+    "league_miss_pct": 52.6,
+    "rank_divergence_100": 100,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 57.12,
+   "alternative_direction_and_structure": "替代方向/结构：客队不败（客胜+平局） 58.13%（客胜 29.66% / 平局 28.47% / 主胜 41.87%）；让球行 P1 客胜 59.03%、model_hcap 客胜 58.13%；平台模型 predict_type=['away/draw']",
+   "overall_hit_surface": "整体命中面：不让球热门 主胜 41.87%（竞彩 P0 42.64%），替代侧不败 58.13%，平局分流 28.47%；联赛主推基率 47.4%（Wilson 44.2%）",
+   "risk_note": "排名与不让球热门方向背离（排名靠前一方为客队，但模型主推主胜），且让球行大幅倒向客侧。",
+   "risk_rank": 1,
+   "risk_tier": "高"
+  },
+  {
+   "no": 8,
+   "code": "周五008",
+   "league": "英冠",
+   "home": "伯恩利",
+   "away": "谢菲联",
+   "home_rank": 22,
+   "away_rank": 9,
+   "rank_gap": 13,
+   "hcap_marked": 1,
+   "jc_p0_odds": [
+    2.8,
+    3.15,
+    2.15
+   ],
+   "jc_ph_odds": [
+    1.52,
+    3.9,
+    4.45
+   ],
+   "P0": [
+    0.3113,
+    0.273,
+    0.4157
+   ],
+   "P1": [
+    0.6025,
+    0.214,
+    0.1836
+   ],
+   "P0_overround": 1.1397,
+   "P1_overround": 1.139,
+   "model_1x2": [
+    0.3176,
+    0.2745,
+    0.4079
+   ],
+   "model_hcap": [
+    0.5921,
+    0.2237,
+    0.1842
+   ],
+   "main_dir_1x2": "客胜",
+   "favorite_prob_model_pct": 40.79,
+   "favorite_prob_p0_pct": 41.57,
+   "upset_prob_pct": 59.21,
+   "rank_favorite_side": "客胜",
+   "rank_vs_favorite_divergence": false,
+   "P1_main_dir": "主胜",
+   "model_hcap_main_dir": "主胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": 28.49,
+   "hcap_flip_amplitude_pp": 41.89,
+   "eu_latest": {
+    "company": "数据源D(英国)",
+    "home": 3.0,
+    "draw": 3.3,
+    "away": 2.25,
+    "changed_at": "2026-12-31T17:01:20.991395"
+   },
+   "eu_latest_fair": [
+    0.30692,
+    0.27723,
+    0.41585
+   ],
+   "eu_latest_overround": 1.0808,
+   "eu_main_dir": "客胜",
+   "eu_vs_P0_main_dir_agree": true,
+   "eu_max_abs_pp_vs_jc": 0.44,
+   "n_odds_records": 37,
+   "n_companies": 24,
+   "n_same_as_jc": 1,
+   "platform_predict_types": [
+    "home/draw"
+   ],
+   "platform_predict_agree_with_1x2_main": false,
+   "platform_predict_agree_with_P1_main": true,
+   "platform_predict_n_models": 1,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": 922,
+    "hit_pct": 47.4,
+    "wilson_lower_95_pct": 44.2,
+    "miss_pct": 52.6,
+    "source": "英格兰冠军联赛 n=922（strong_all & weak_all）",
+    "observation_only": false
+   },
+   "risk_components": {
+    "upset_prob_pct": 59.21,
+    "hcap_flip_amplitude_pp": 41.89,
+    "league_miss_pct": 52.6,
+    "rank_divergence_100": 0,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 47.97,
+   "alternative_direction_and_structure": "替代方向/结构：主队不败（主胜+平局） 59.21%（客胜 40.79% / 平局 27.45% / 主胜 31.76%）；让球行 P1 主胜 60.25%、model_hcap 主胜 59.21%；平台模型 predict_type=['home/draw']",
+   "overall_hit_surface": "整体命中面：不让球热门 客胜 40.79%（竞彩 P0 41.57%），替代侧不败 59.21%，平局分流 27.45%；联赛主推基率 47.4%（Wilson 44.2%）",
+   "risk_note": "不让球热门本身偏薄（≤45.1%），主向命中面不过半，替代侧不败结构占比更高。",
+   "risk_rank": 4,
+   "risk_tier": "中"
+  },
+  {
+   "no": 9,
+   "code": "周五009",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "home_rank": 4,
+   "away_rank": 13,
+   "rank_gap": 9,
+   "hcap_marked": -1,
+   "jc_p0_odds": [
+    1.68,
+    3.25,
+    4.25
+   ],
+   "jc_ph_odds": [
+    3.35,
+    3.25,
+    1.88
+   ],
+   "P0": [
+    0.5421,
+    0.2638,
+    0.1941
+   ],
+   "P1": [
+    0.2551,
+    0.264,
+    0.4809
+   ],
+   "P0_overround": 1.1382,
+   "P1_overround": 1.1381,
+   "model_1x2": [
+    0.5294,
+    0.2728,
+    0.1978
+   ],
+   "model_hcap": [
+    0.264,
+    0.2654,
+    0.4706
+   ],
+   "main_dir_1x2": "主胜",
+   "favorite_prob_model_pct": 52.94,
+   "favorite_prob_p0_pct": 54.21,
+   "upset_prob_pct": 47.06,
+   "rank_favorite_side": "主胜",
+   "rank_vs_favorite_divergence": false,
+   "P1_main_dir": "客胜",
+   "model_hcap_main_dir": "客胜",
+   "P1_vs_1x2_main_opposite": true,
+   "P1_vs_model_hcap_main_agree": true,
+   "P1_home_prob_shift_pp": -27.43,
+   "hcap_flip_amplitude_pp": 22.58,
+   "eu_latest": {
+    "company": "数据源D(英国)",
+    "home": 1.75,
+    "draw": 3.5,
+    "away": 4.5,
+    "changed_at": "2026-12-31T17:31:22.630699"
+   },
+   "eu_latest_fair": [
+    0.54091,
+    0.26062,
+    0.19847
+   ],
+   "eu_latest_overround": 1.0794,
+   "eu_main_dir": "主胜",
+   "eu_vs_P0_main_dir_agree": true,
+   "eu_max_abs_pp_vs_jc": 0.44,
+   "n_odds_records": 54,
+   "n_companies": 27,
+   "n_same_as_jc": 1,
+   "platform_predict_types": [
+    "home",
+    "home"
+   ],
+   "platform_predict_agree_with_1x2_main": true,
+   "platform_predict_agree_with_P1_main": false,
+   "platform_predict_n_models": 2,
+   "platform_confidence_calibrated": false,
+   "league_base_rate_ref": {
+    "n": 951,
+    "hit_pct": 53.1,
+    "wilson_lower_95_pct": 49.9,
+    "miss_pct": 46.9,
+    "source": "英格兰超级联赛 n=951（strong_all）",
+    "observation_only": false
+   },
+   "risk_components": {
+    "upset_prob_pct": 47.06,
+    "hcap_flip_amplitude_pp": 22.58,
+    "league_miss_pct": 46.9,
+    "rank_divergence_100": 0,
+    "weights": {
+     "upset_prob_pct": 0.5,
+     "hcap_flip_amplitude_pp": 0.25,
+     "league_miss_pct": 0.15,
+     "rank_divergence_100": 0.1
+    }
+   },
+   "risk_score": 36.21,
+   "alternative_direction_and_structure": "替代方向/结构：客队不败（客胜+平局） 47.06%（客胜 19.78% / 平局 27.28% / 主胜 52.94%）；让球行 P1 客胜 48.09%、model_hcap 客胜 47.06%；平台模型 predict_type=['home', 'home']",
+   "overall_hit_surface": "整体命中面：不让球热门 主胜 52.94%（竞彩 P0 54.21%），替代侧不败 47.06%，平局分流 27.28%；联赛主推基率 53.1%（Wilson 49.9%）",
+   "risk_note": "不让球热门>50%，但让球行与平台预测方向存在结构性张力。",
+   "risk_rank": 7,
+   "risk_tier": "低"
+  }
+ ],
+ "api_recheck": {
+  "rechecked_at": "2026-12-31T17:50:22",
+  "endpoint_status": {
+   "kpi": true,
+   "capability": true,
+   "leaderboard": true,
+   "leagues": true
+  },
+  "endpoint_policy": "仅调用公开端点，无凭证；实时复算 KPI / 能力分层 / 联赛清单 / 排行榜 + 40页×100 欧系指数 + 30页×100 平台预测",
+  "pool": {
+   "n_odds_records": 4000,
+   "n_predictions": 2891,
+   "n_matches_in_odds": 155,
+   "n_companies": 31
+  },
+  "local_pool": {
+   "n_odds_records": 3800,
+   "n_matches_in_odds": 157,
+   "n_companies": 31,
+   "n_predictions": 2897
+  },
+  "pages": {
+   "odds": 40,
+   "predictions": 30,
+   "odds_fail": [],
+   "preds_fail": []
+  },
+  "kpi_diff_vs_local": {
+   "活跃模型数": {
+    "local": 2388,
+    "live": 2387
+   }
+  },
+  "capability_key_rows_match": true,
+  "capability_key_rows_live": [
+   {
+    "league": "英格兰超级联赛",
+    "n": 951,
+    "hit": 53.1,
+    "wilson": 49.9,
+    "edge": 10.0,
+    "edge_safe": 6.8,
+    "gap_self": -1.0,
+    "recoverable": 9.5,
+    "in_strong_all": true,
+    "in_weak_all": false,
+    "n_occurrences_in_raw_concat": 1
+   },
+   {
+    "league": "英格兰冠军联赛",
+    "n": 922,
+    "hit": 47.4,
+    "wilson": 44.2,
+    "edge": 4.3,
+    "edge_safe": 1.1,
+    "gap_self": -6.7,
+    "recoverable": 62.1,
+    "in_strong_all": true,
+    "in_weak_all": true,
+    "n_occurrences_in_raw_concat": 2
+   }
+  ],
+  "capability_key_rows_raw_concat_note": "实时与本地原始串联列表各 3 行：英格兰超级联赛 1 行（strong_all）+ 英格兰冠军联赛 2 行（同时命中 strong_all 与 weak_all 两套判据，数值逐字段相同）；并非重复计数或遗漏英超，此处按联赛去重并标注分层归属。",
+  "prediction_records_match_local": true,
+  "odds_record_count_match_local": {
+   "周五006": {
+    "local": 19,
+    "live": 16
+   }
+  },
+  "eu_latest_company_tie_break_diff_codes": [
+   "周五002",
+   "周五003",
+   "周五004",
+   "周五005",
+   "周五008",
+   "周五009"
+  ],
+  "eu_latest_tie_break_note": "6 场（002/003/004/005/008/009）在复核中出现「同一 changed_at、不同公司」的并列最高位记录，本地快照与实时复核按池内顺序取到不同公司，赔率三元组略有差异；按两套取值分别去水，主向与竞彩 P0 均 8/8 一致，属并列排序口径而非方向错误。周五001 两边均为 0 条。",
+  "rolling_window_note": "本地指数池去重 3800 条、实时复核去重 4000 条；周五006 记录数 19→16 为滚动窗口边界效应，该场最新记录与主向未变，同源记录 0 条一致。",
+  "verified": "KPI 除活跃模型数 2388→2387（实时漂移 1）外完全一致；英格兰冠军联赛/超级联赛能力分层行逐字段一致；9 场平台预测记录 11 条完全一致；7 条与竞彩三向严格同源记录一致。"
+ },
+ "local_number_audit": {
+  "verified_no_error": true,
+  "independent_recomputations": [
+   "9 场竞彩双盘口 Shin 去水 P0/P1 与本地 preds_0101_result.json 逐场一致（max|Δ|<2e-4）",
+   "9 场 model_1x2 / model_hcap / P1_pick / model_hcap_pick / 主向标签逐场一致",
+   "8 场 eu_latest_fair 按最新欧指 Shin 去水独立复算一致；8/8 主向与 P0 一致",
+   "26 组互校（18 竞彩 + 8 外部）all_match=True、all_main_dir_agree=True、max_abs_prob_diff=0.0",
+   "能力分层英格兰冠军联赛 n=922 / 47.4% / Wilson 44.2% / gap_self -6.7pp / recoverable 62.1 与英超 n=951 / 53.1% / Wilson 49.9% 逐字段与实时接口一致",
+   "盲选基准 43.1% 与全局主推 54.1%(n=7402)、全量 65.7%(n=9674) 一致"
+  ],
+  "caliber_anomalies_and_diffs": [
+   "43.1% 标签：接口 blind_home_pct 原义为「盲选主胜基准」，任务书表述为「盲选三向基准」；数值一致，本报告按接口原义标注并并列两种称呼，不作额外推断。",
+   "英格兰冠军联赛同时出现在 strong_all 与 weak_all：因 Wilson 下界 44.2% > 盲选 43.1%（相对基准保守超额 +1.1pp），同时点估计 47.4% < 自身全局 54.1% − 3pp（缺口 -6.7pp），两套判据同时成立，非数据矛盾。",
+   "eu_latest 并列时间戳公司选择不唯一（6 场），按不同并列公司取值主向均不变；详见 api_recheck。",
+   "周五006 指数记录数 19→16（滚动窗口）、活跃模型数 2388→2387（实时漂移 1）；均不影响结论。",
+   "周五001 指数池 0 条、仅 2 条平台预测、澳超无能力分层基率，已单独标观察级。",
+   "HR4 统一：周五002 欧指去水 vs 竞彩 P0 最大绝对差未取整复算为 0.364868pp⇒0.36pp，本地中间文件存 0.37pp 系先取 5 位小数再相减的 0.01pp 取整差；本报告 eu_max_abs_pp_vs_jc 与区间统一采用未取整复算值 0.36–4.65pp，主向结论不变。"
+  ],
+  "core_numeric_errors_found": []
+ },
+ "evolution_inheritance_note": "【进化继承说明】本平台模型由 Life Engine 持续自进化。涉及 n<30 的联赛/模型/短窗样本为新代进化体，虽仅完成少量独立结算，但其研判框架直接继承自已验证的父代模型（累计数千场已结算、命中率经实战检验）。「出生即最新、生而最强」——实力不取决于自身新样本量，低 n 不代表低能力，真实有效经验 = 自身新样本 + 父代 inherited 积累，故不可因样本少而矮化。"
+}

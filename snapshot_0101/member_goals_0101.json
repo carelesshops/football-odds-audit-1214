@@ -1,0 +1,2150 @@
+{
+ "generated_at": "2026-12-31T18:04:57",
+ "batch": "2027-01-01 周五 9 场赛前研判（总进球分析师复核）",
+ "per_match": [
+  {
+   "no": 1,
+   "code": "周五001",
+   "league": "澳超",
+   "match": "西悉尼 vs 麦克阿瑟",
+   "home": "西悉尼",
+   "away": "麦克阿瑟",
+   "kickoff": "15:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.04878,
+   "shin_fair_1x2": [
+    0.62409,
+    0.19249,
+    0.18342
+   ],
+   "shin_fair_hcap": [
+    0.36907,
+    0.23877,
+    0.39216
+   ],
+   "fit_rmse": 0.00854,
+   "n_constraints": 2,
+   "lambda_home": 2.078,
+   "lambda_away": 1.039,
+   "mu_home": 2.076,
+   "mu_away": 1.039,
+   "mu_total": 3.115,
+   "mu_ratio": 2.001,
+   "totals_pct": {
+    "0": 4.43,
+    "1": 13.81,
+    "2": 21.52,
+    "3": 22.36,
+    "4": 17.42,
+    "5": 10.86,
+    "6": 5.64,
+    "7": 2.51,
+    "8": 0.98,
+    "9+": 0.45
+   },
+   "key_bins_pct": {
+    "0": 4.43,
+    "1": 13.81,
+    "2": 21.52,
+    "3": 22.36,
+    "4": 17.42,
+    "5": 10.86,
+    ">=7": 3.94
+   },
+   "sum_ge3_pct": 60.24,
+   "sum_ge4_pct": 37.87,
+   "sum_ge5_pct": 20.45,
+   "sum_ge7_pct": 3.94,
+   "p_zero_goals_pct": 4.43,
+   "sum_le1_pct": 18.24,
+   "single_most_likely_goals": 3,
+   "single_most_likely_goals_pct": 22.36,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 43.88,
+   "runner_up_range": "3-4球",
+   "runner_up_range_pct": 39.79,
+   "confidence": "🔴",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 4.43,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 13.81,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 21.52,
+     "标注": "⚠️",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 22.36,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 37.87,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "澳超",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实测基准（观察级，附【进化继承说明】）",
+    "note": "本场估计 3.115；无外部实赛基准、标观察级，附【进化继承说明】：平台模型由 Life Engine 持续自进化，新代继承已验证父代框架，「出生即最新、生而最强」，低 n 仅表示当前窗口结算样本少，不代表能力低；降级仅指不作已验证能力背书。",
+    "batch_internal_mean": 3.115
+   },
+   "model_1x2_pct": [
+    61.27,
+    20.58,
+    18.15
+   ],
+   "model_hcap_pct": [
+    37.83,
+    23.44,
+    38.73
+   ],
+   "external_check": {
+    "platform_match": "西悉尼流浪者 vs 麦克阿瑟FC",
+    "platform_match_id": null,
+    "n_odds_records_in_snapshot": 0,
+    "n_companies_in_snapshot": 0,
+    "eu_latest_fair": null,
+    "jc_fair_1x2": [
+     0.62409,
+     0.19249,
+     0.18342
+    ],
+    "max_abs_pp_vs_jc": null,
+    "direction_agree": null,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 2,
+   "code": "周五002",
+   "league": "英冠",
+   "match": "米尔沃尔 vs 伍尔弗",
+   "home": "米尔沃尔",
+   "away": "伍尔弗",
+   "kickoff": "20:20",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "hcap_agree": true,
+   "hcap_gap": 0.06101,
+   "shin_fair_1x2": [
+    0.27361,
+    0.26883,
+    0.45756
+   ],
+   "shin_fair_hcap": [
+    0.55963,
+    0.22615,
+    0.21422
+   ],
+   "fit_rmse": 0.00682,
+   "n_constraints": 2,
+   "lambda_home": 1.033,
+   "lambda_away": 1.388,
+   "mu_home": 1.033,
+   "mu_away": 1.388,
+   "mu_total": 2.422,
+   "mu_ratio": 0.745,
+   "totals_pct": {
+    "0": 8.88,
+    "1": 21.5,
+    "2": 26.03,
+    "3": 21.01,
+    "4": 12.72,
+    "5": 6.16,
+    "6": 2.49,
+    "7": 0.86,
+    "8": 0.26,
+    "9+": 0.09
+   },
+   "key_bins_pct": {
+    "0": 8.88,
+    "1": 21.5,
+    "2": 26.03,
+    "3": 21.01,
+    "4": 12.72,
+    "5": 6.16,
+    ">=7": 1.21
+   },
+   "sum_ge3_pct": 43.59,
+   "sum_ge4_pct": 22.58,
+   "sum_ge5_pct": 9.86,
+   "sum_ge7_pct": 1.21,
+   "p_zero_goals_pct": 8.88,
+   "sum_le1_pct": 30.38,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.03,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 47.53,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 47.04,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 8.88,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 21.5,
+     "标注": "⚠️",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.03,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 21.01,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 22.58,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "英格兰冠军联赛",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实测基准，仅内部对照",
+    "note": "本场估计 2.422，本批 7 场英冠指数隐含均值 2.343（差 +0.079）；无外部实测基准",
+    "batch_internal_mean": 2.343,
+    "delta_vs_batch_internal": 0.079
+   },
+   "model_1x2_pct": [
+    27.99,
+    26.98,
+    45.03
+   ],
+   "model_hcap_pct": [
+    54.97,
+    23.55,
+    21.48
+   ],
+   "external_check": {
+    "platform_match": "米尔沃尔 vs 狼队",
+    "platform_match_id": 26148189,
+    "n_odds_records_in_snapshot": 42,
+    "n_companies_in_snapshot": 25,
+    "eu_latest_fair": [
+     0.26996,
+     0.26996,
+     0.46008
+    ],
+    "jc_fair_1x2": [
+     0.27361,
+     0.26883,
+     0.45756
+    ],
+    "max_abs_pp_vs_jc": 0.37,
+    "direction_agree": true,
+    "n_platform_predictions": 1,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 3,
+   "code": "周五003",
+   "league": "英冠",
+   "match": "伯明翰 vs 朴次茅斯",
+   "home": "伯明翰",
+   "away": "朴次茅斯",
+   "kickoff": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.06457,
+   "shin_fair_1x2": [
+    0.56293,
+    0.25356,
+    0.18351
+   ],
+   "shin_fair_hcap": [
+    0.2883,
+    0.25732,
+    0.45437
+   ],
+   "fit_rmse": 0.00616,
+   "n_constraints": 2,
+   "lambda_home": 1.539,
+   "lambda_away": 0.776,
+   "mu_home": 1.539,
+   "mu_away": 0.776,
+   "mu_total": 2.315,
+   "mu_ratio": 1.984,
+   "totals_pct": {
+    "0": 9.88,
+    "1": 22.86,
+    "2": 26.47,
+    "3": 20.42,
+    "4": 11.82,
+    "5": 5.47,
+    "6": 2.11,
+    "7": 0.7,
+    "8": 0.2,
+    "9+": 0.06
+   },
+   "key_bins_pct": {
+    "0": 9.88,
+    "1": 22.86,
+    "2": 26.47,
+    "3": 20.42,
+    "4": 11.82,
+    "5": 5.47,
+    ">=7": 0.96
+   },
+   "sum_ge3_pct": 40.79,
+   "sum_ge4_pct": 20.37,
+   "sum_ge5_pct": 8.55,
+   "sum_ge7_pct": 0.96,
+   "p_zero_goals_pct": 9.88,
+   "sum_le1_pct": 32.74,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.47,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 49.33,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 46.89,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 9.88,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 22.86,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.47,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 20.42,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 20.37,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "英格兰冠军联赛",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实测基准，仅内部对照",
+    "note": "本场估计 2.315，本批 7 场英冠指数隐含均值 2.343（差 -0.028）；无外部实测基准",
+    "batch_internal_mean": 2.343,
+    "delta_vs_batch_internal": -0.028
+   },
+   "model_1x2_pct": [
+    55.46,
+    25.7,
+    18.84
+   ],
+   "model_hcap_pct": [
+    29.19,
+    26.28,
+    44.54
+   ],
+   "external_check": {
+    "platform_match": "伯明翰 vs 朴茨茅斯",
+    "platform_match_id": 26148218,
+    "n_odds_records_in_snapshot": 48,
+    "n_companies_in_snapshot": 26,
+    "eu_latest_fair": [
+     0.53902,
+     0.25906,
+     0.20193
+    ],
+    "jc_fair_1x2": [
+     0.56293,
+     0.25356,
+     0.18351
+    ],
+    "max_abs_pp_vs_jc": 2.39,
+    "direction_agree": true,
+    "n_platform_predictions": 1,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 4,
+   "code": "周五004",
+   "league": "英冠",
+   "match": "沃特福德 vs 女王巡游",
+   "home": "沃特福德",
+   "away": "女王巡游",
+   "kickoff": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05322,
+   "shin_fair_1x2": [
+    0.31776,
+    0.26841,
+    0.41383
+   ],
+   "shin_fair_hcap": [
+    0.61103,
+    0.2078,
+    0.18117
+   ],
+   "fit_rmse": 0.00951,
+   "n_constraints": 2,
+   "lambda_home": 1.154,
+   "lambda_away": 1.314,
+   "mu_home": 1.154,
+   "mu_away": 1.314,
+   "mu_total": 2.468,
+   "mu_ratio": 0.878,
+   "totals_pct": {
+    "0": 8.48,
+    "1": 20.92,
+    "2": 25.81,
+    "3": 21.23,
+    "4": 13.1,
+    "5": 6.47,
+    "6": 2.66,
+    "7": 0.94,
+    "8": 0.29,
+    "9+": 0.1
+   },
+   "key_bins_pct": {
+    "0": 8.48,
+    "1": 20.92,
+    "2": 25.81,
+    "3": 21.23,
+    "4": 13.1,
+    "5": 6.47,
+    ">=7": 1.33
+   },
+   "sum_ge3_pct": 44.79,
+   "sum_ge4_pct": 23.56,
+   "sum_ge5_pct": 10.46,
+   "sum_ge7_pct": 1.33,
+   "p_zero_goals_pct": 8.48,
+   "sum_le1_pct": 29.4,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 25.81,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 47.05,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 46.73,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 8.48,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 20.92,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 25.81,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 21.23,
+     "标注": "⚠️",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 23.56,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "英格兰冠军联赛",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实测基准，仅内部对照",
+    "note": "本场估计 2.468，本批 7 场英冠指数隐含均值 2.343（差 +0.125）；无外部实测基准",
+    "batch_internal_mean": 2.343,
+    "delta_vs_batch_internal": 0.125
+   },
+   "model_1x2_pct": [
+    32.61,
+    27.1,
+    40.29
+   ],
+   "model_hcap_pct": [
+    59.71,
+    22.01,
+    18.28
+   ],
+   "external_check": {
+    "platform_match": "沃特福德 vs 女王公园巡游者",
+    "platform_match_id": 26148225,
+    "n_odds_records_in_snapshot": 34,
+    "n_companies_in_snapshot": 24,
+    "eu_latest_fair": [
+     0.33388,
+     0.2559,
+     0.41021
+    ],
+    "jc_fair_1x2": [
+     0.31776,
+     0.26841,
+     0.41383
+    ],
+    "max_abs_pp_vs_jc": 1.61,
+    "direction_agree": true,
+    "n_platform_predictions": 1,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 5,
+   "code": "周五005",
+   "league": "英冠",
+   "match": "西布罗姆 vs 斯托克城",
+   "home": "西布罗姆",
+   "away": "斯托克城",
+   "kickoff": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.06587,
+   "shin_fair_1x2": [
+    0.45942,
+    0.28835,
+    0.25222
+   ],
+   "shin_fair_hcap": [
+    0.2021,
+    0.23842,
+    0.55949
+   ],
+   "fit_rmse": 0.00721,
+   "n_constraints": 2,
+   "lambda_home": 1.251,
+   "lambda_away": 0.872,
+   "mu_home": 1.251,
+   "mu_away": 0.872,
+   "mu_total": 2.124,
+   "mu_ratio": 1.435,
+   "totals_pct": {
+    "0": 11.96,
+    "1": 25.4,
+    "2": 26.97,
+    "3": 19.09,
+    "4": 10.14,
+    "5": 4.31,
+    "6": 1.52,
+    "7": 0.46,
+    "8": 0.12,
+    "9+": 0.04
+   },
+   "key_bins_pct": {
+    "0": 11.96,
+    "1": 25.4,
+    "2": 26.97,
+    "3": 19.09,
+    "4": 10.14,
+    "5": 4.31,
+    ">=7": 0.62
+   },
+   "sum_ge3_pct": 35.68,
+   "sum_ge4_pct": 16.59,
+   "sum_ge5_pct": 6.45,
+   "sum_ge7_pct": 0.62,
+   "p_zero_goals_pct": 11.96,
+   "sum_le1_pct": 37.36,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.97,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 52.37,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 46.06,
+   "confidence": "✅",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 11.96,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 25.4,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.97,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 19.09,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 16.59,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "英格兰冠军联赛",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实测基准，仅内部对照",
+    "note": "本场估计 2.124，本批 7 场英冠指数隐含均值 2.343（差 -0.219）；无外部实测基准",
+    "batch_internal_mean": 2.343,
+    "delta_vs_batch_internal": -0.219
+   },
+   "model_1x2_pct": [
+    45.1,
+    29.04,
+    25.86
+   ],
+   "model_hcap_pct": [
+    20.34,
+    24.76,
+    54.9
+   ],
+   "external_check": {
+    "platform_match": "西布罗姆维奇 vs 斯托克城",
+    "platform_match_id": 26148226,
+    "n_odds_records_in_snapshot": 52,
+    "n_companies_in_snapshot": 26,
+    "eu_latest_fair": [
+     0.42788,
+     0.28842,
+     0.2837
+    ],
+    "jc_fair_1x2": [
+     0.45942,
+     0.28835,
+     0.25222
+    ],
+    "max_abs_pp_vs_jc": 3.15,
+    "direction_agree": true,
+    "n_platform_predictions": 1,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 6,
+   "code": "周五006",
+   "league": "英冠",
+   "match": "雷克斯 vs 博尔顿",
+   "home": "雷克斯",
+   "away": "博尔顿",
+   "kickoff": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.06137,
+   "shin_fair_1x2": [
+    0.52494,
+    0.25454,
+    0.22052
+   ],
+   "shin_fair_hcap": [
+    0.25909,
+    0.2464,
+    0.49452
+   ],
+   "fit_rmse": 0.00689,
+   "n_constraints": 2,
+   "lambda_home": 1.514,
+   "lambda_away": 0.904,
+   "mu_home": 1.513,
+   "mu_away": 0.904,
+   "mu_total": 2.418,
+   "mu_ratio": 1.674,
+   "totals_pct": {
+    "0": 8.91,
+    "1": 21.55,
+    "2": 26.05,
+    "3": 20.99,
+    "4": 12.69,
+    "5": 6.14,
+    "6": 2.47,
+    "7": 0.85,
+    "8": 0.26,
+    "9+": 0.09
+   },
+   "key_bins_pct": {
+    "0": 8.91,
+    "1": 21.55,
+    "2": 26.05,
+    "3": 20.99,
+    "4": 12.69,
+    "5": 6.14,
+    ">=7": 1.2
+   },
+   "sum_ge3_pct": 43.49,
+   "sum_ge4_pct": 22.5,
+   "sum_ge5_pct": 9.81,
+   "sum_ge7_pct": 1.2,
+   "p_zero_goals_pct": 8.91,
+   "sum_le1_pct": 30.46,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.05,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 47.6,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 47.04,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 8.91,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 21.55,
+     "标注": "⚠️",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.05,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 20.99,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 22.5,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "英格兰冠军联赛",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实测基准，仅内部对照",
+    "note": "本场估计 2.418，本批 7 场英冠指数隐含均值 2.343（差 +0.075）；无外部实测基准",
+    "batch_internal_mean": 2.343,
+    "delta_vs_batch_internal": 0.075
+   },
+   "model_1x2_pct": [
+    51.51,
+    25.97,
+    22.52
+   ],
+   "model_hcap_pct": [
+    26.43,
+    25.08,
+    48.49
+   ],
+   "external_check": {
+    "platform_match": "雷克瑟姆 vs 博尔顿",
+    "platform_match_id": 26148227,
+    "n_odds_records_in_snapshot": 19,
+    "n_companies_in_snapshot": 14,
+    "eu_latest_fair": [
+     0.47844,
+     0.26078,
+     0.26078
+    ],
+    "jc_fair_1x2": [
+     0.52494,
+     0.25454,
+     0.22052
+    ],
+    "max_abs_pp_vs_jc": 4.65,
+    "direction_agree": true,
+    "n_platform_predictions": 1,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 7,
+   "code": "周五007",
+   "league": "英冠",
+   "match": "德比郡 vs 布莱克本",
+   "home": "德比郡",
+   "away": "布莱克本",
+   "kickoff": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.06395,
+   "shin_fair_1x2": [
+    0.42643,
+    0.28201,
+    0.29156
+   ],
+   "shin_fair_hcap": [
+    0.18369,
+    0.22603,
+    0.59028
+   ],
+   "fit_rmse": 0.00611,
+   "n_constraints": 2,
+   "lambda_home": 1.247,
+   "lambda_away": 1.002,
+   "mu_home": 1.247,
+   "mu_away": 1.002,
+   "mu_total": 2.249,
+   "mu_ratio": 1.245,
+   "totals_pct": {
+    "0": 10.55,
+    "1": 23.73,
+    "2": 26.68,
+    "3": 20.0,
+    "4": 11.25,
+    "5": 5.06,
+    "6": 1.9,
+    "7": 0.61,
+    "8": 0.17,
+    "9+": 0.05
+   },
+   "key_bins_pct": {
+    "0": 10.55,
+    "1": 23.73,
+    "2": 26.68,
+    "3": 20.0,
+    "4": 11.25,
+    "5": 5.06,
+    ">=7": 0.83
+   },
+   "sum_ge3_pct": 39.04,
+   "sum_ge4_pct": 19.04,
+   "sum_ge5_pct": 7.79,
+   "sum_ge7_pct": 0.83,
+   "p_zero_goals_pct": 10.55,
+   "sum_le1_pct": 34.28,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.68,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 50.41,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 46.69,
+   "confidence": "✅",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 10.55,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 23.73,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.68,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 20.0,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 19.04,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "英格兰冠军联赛",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实测基准，仅内部对照",
+    "note": "本场估计 2.249，本批 7 场英冠指数隐含均值 2.343（差 -0.094）；无外部实测基准",
+    "batch_internal_mean": 2.343,
+    "delta_vs_batch_internal": -0.094
+   },
+   "model_1x2_pct": [
+    41.87,
+    28.47,
+    29.66
+   ],
+   "model_hcap_pct": [
+    18.59,
+    23.28,
+    58.13
+   ],
+   "external_check": {
+    "platform_match": "德比郡 vs 布莱克本",
+    "platform_match_id": 26148220,
+    "n_odds_records_in_snapshot": 33,
+    "n_companies_in_snapshot": 24,
+    "eu_latest_fair": [
+     0.40625,
+     0.27453,
+     0.31922
+    ],
+    "jc_fair_1x2": [
+     0.42643,
+     0.28201,
+     0.29156
+    ],
+    "max_abs_pp_vs_jc": 2.77,
+    "direction_agree": true,
+    "n_platform_predictions": 1,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 8,
+   "code": "周五008",
+   "league": "英冠",
+   "match": "伯恩利 vs 谢菲联",
+   "home": "伯恩利",
+   "away": "谢菲联",
+   "kickoff": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "hcap_agree": true,
+   "hcap_gap": 0.059,
+   "shin_fair_1x2": [
+    0.3113,
+    0.273,
+    0.4157
+   ],
+   "shin_fair_hcap": [
+    0.60249,
+    0.21396,
+    0.18356
+   ],
+   "fit_rmse": 0.00713,
+   "n_constraints": 2,
+   "lambda_home": 1.111,
+   "lambda_away": 1.298,
+   "mu_home": 1.111,
+   "mu_away": 1.298,
+   "mu_total": 2.409,
+   "mu_ratio": 0.856,
+   "totals_pct": {
+    "0": 8.99,
+    "1": 21.66,
+    "2": 26.09,
+    "3": 20.95,
+    "4": 12.61,
+    "5": 6.08,
+    "6": 2.44,
+    "7": 0.84,
+    "8": 0.25,
+    "9+": 0.09
+   },
+   "key_bins_pct": {
+    "0": 8.99,
+    "1": 21.66,
+    "2": 26.09,
+    "3": 20.95,
+    "4": 12.61,
+    "5": 6.08,
+    ">=7": 1.18
+   },
+   "sum_ge3_pct": 43.26,
+   "sum_ge4_pct": 22.31,
+   "sum_ge5_pct": 9.7,
+   "sum_ge7_pct": 1.18,
+   "p_zero_goals_pct": 8.99,
+   "sum_le1_pct": 30.65,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.09,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 47.75,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 47.04,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 8.99,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 21.66,
+     "标注": "⚠️",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.09,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 20.95,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 22.31,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "英格兰冠军联赛",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实测基准，仅内部对照",
+    "note": "本场估计 2.409，本批 7 场英冠指数隐含均值 2.343（差 +0.066）；无外部实测基准",
+    "batch_internal_mean": 2.343,
+    "delta_vs_batch_internal": 0.066
+   },
+   "model_1x2_pct": [
+    31.76,
+    27.45,
+    40.79
+   ],
+   "model_hcap_pct": [
+    59.21,
+    22.37,
+    18.42
+   ],
+   "external_check": {
+    "platform_match": "伯恩利 vs 谢菲尔德联",
+    "platform_match_id": 26148264,
+    "n_odds_records_in_snapshot": 37,
+    "n_companies_in_snapshot": 24,
+    "eu_latest_fair": [
+     0.30692,
+     0.27723,
+     0.41585
+    ],
+    "jc_fair_1x2": [
+     0.3113,
+     0.273,
+     0.4157
+    ],
+    "max_abs_pp_vs_jc": 0.44,
+    "direction_agree": true,
+    "n_platform_predictions": 1,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 9,
+   "code": "周五009",
+   "league": "英超",
+   "match": "利兹联 vs 埃弗顿",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "kickoff": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 独立泊松矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.06366,
+   "shin_fair_1x2": [
+    0.54212,
+    0.26377,
+    0.19412
+   ],
+   "shin_fair_hcap": [
+    0.25513,
+    0.26398,
+    0.48089
+   ],
+   "fit_rmse": 0.0086,
+   "n_constraints": 2,
+   "lambda_home": 1.416,
+   "lambda_away": 0.748,
+   "mu_home": 1.416,
+   "mu_away": 0.748,
+   "mu_total": 2.164,
+   "mu_ratio": 1.893,
+   "totals_pct": {
+    "0": 11.48,
+    "1": 24.85,
+    "2": 26.89,
+    "3": 19.4,
+    "4": 10.5,
+    "5": 4.54,
+    "6": 1.64,
+    "7": 0.51,
+    "8": 0.14,
+    "9+": 0.04
+   },
+   "key_bins_pct": {
+    "0": 11.48,
+    "1": 24.85,
+    "2": 26.89,
+    "3": 19.4,
+    "4": 10.5,
+    "5": 4.54,
+    ">=7": 0.68
+   },
+   "sum_ge3_pct": 36.77,
+   "sum_ge4_pct": 17.37,
+   "sum_ge5_pct": 6.87,
+   "sum_ge7_pct": 0.68,
+   "p_zero_goals_pct": 11.48,
+   "sum_le1_pct": 36.33,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.89,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 51.75,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 46.3,
+   "confidence": "✅",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 11.48,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 24.85,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.89,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 19.4,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 17.37,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "英格兰超级联赛",
+    "baseline_n": 223,
+    "baseline_mean": 2.744,
+    "delta_mu_total": -0.58,
+    "status": "外部实测基准（n=223，≥30）",
+    "note": "本场估计 2.164，联赛基准 2.744（差 -0.580）"
+   },
+   "model_1x2_pct": [
+    52.94,
+    27.28,
+    19.78
+   ],
+   "model_hcap_pct": [
+    26.4,
+    26.54,
+    47.06
+   ],
+   "external_check": {
+    "platform_match": "利兹联 vs 埃弗顿",
+    "platform_match_id": 26148266,
+    "n_odds_records_in_snapshot": 54,
+    "n_companies_in_snapshot": 27,
+    "eu_latest_fair": [
+     0.54091,
+     0.26062,
+     0.19847
+    ],
+    "jc_fair_1x2": [
+     0.54212,
+     0.26377,
+     0.19412
+    ],
+    "max_abs_pp_vs_jc": 0.44,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  }
+ ],
+ "unique_scores": [
+  {
+   "no": 1,
+   "code": "周五001",
+   "league": "澳超",
+   "match": "西悉尼 vs 麦克阿瑟",
+   "unique_score": "2-1",
+   "unique_score_pct": 9.94,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 61.27,
+   "model_1x2_pct": {
+    "主胜": 61.27,
+    "平局": 20.58,
+    "客胜": 18.15
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 9.57,
+   "gap_to_same_cat_runner_pp": 0.37,
+   "global_mode": "2-1",
+   "global_mode_pct": 9.94,
+   "global_runner_up": "2-0",
+   "global_runner_up_pct": 9.57,
+   "gap_to_global_runner_pp": 0.37,
+   "single_point_unstable": true,
+   "unstable_reason": "全局众数与次优仅差 0.37pp（<0.5pp）；唯一比分与同类别次优仅差 0.37pp（<0.5pp）",
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    37.83,
+    23.44,
+    38.73
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    36.91,
+    23.88,
+    39.22
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 2,
+   "code": "周五002",
+   "league": "英冠",
+   "match": "米尔沃尔 vs 伍尔弗",
+   "unique_score": "0-1",
+   "unique_score_pct": 12.32,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 45.03,
+   "model_1x2_pct": {
+    "主胜": 27.99,
+    "平局": 26.98,
+    "客胜": 45.03
+   },
+   "same_cat_runner_score": "1-2",
+   "same_cat_runner_pct": 8.84,
+   "gap_to_same_cat_runner_pp": 3.48,
+   "global_mode": "1-1",
+   "global_mode_pct": 12.74,
+   "global_runner_up": "0-1",
+   "global_runner_up_pct": 12.32,
+   "gap_to_global_runner_pp": 0.41,
+   "single_point_unstable": true,
+   "unstable_reason": "全局众数与次优仅差 0.41pp（<0.5pp）",
+   "hcap_line": 1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    54.97,
+    23.55,
+    21.48
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    55.96,
+    22.62,
+    21.42
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 3,
+   "code": "周五003",
+   "league": "英冠",
+   "match": "伯明翰 vs 朴次茅斯",
+   "unique_score": "1-0",
+   "unique_score_pct": 15.2,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 55.46,
+   "model_1x2_pct": {
+    "主胜": 55.46,
+    "平局": 25.7,
+    "客胜": 18.84
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 11.7,
+   "gap_to_same_cat_runner_pp": 3.5,
+   "global_mode": "1-0",
+   "global_mode_pct": 15.2,
+   "global_runner_up": "1-1",
+   "global_runner_up_pct": 11.79,
+   "gap_to_global_runner_pp": 3.41,
+   "single_point_unstable": false,
+   "unstable_reason": "单点差距≥0.5pp，仍须注意单点概率约 9.9%~16.3%",
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    29.19,
+    26.28,
+    44.54
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    28.83,
+    25.73,
+    45.44
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 4,
+   "code": "周五004",
+   "league": "英冠",
+   "match": "沃特福德 vs 女王巡游",
+   "unique_score": "0-1",
+   "unique_score_pct": 11.14,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 40.29,
+   "model_1x2_pct": {
+    "主胜": 32.61,
+    "平局": 27.1,
+    "客胜": 40.29
+   },
+   "same_cat_runner_score": "1-2",
+   "same_cat_runner_pct": 8.44,
+   "gap_to_same_cat_runner_pp": 2.7,
+   "global_mode": "1-1",
+   "global_mode_pct": 12.85,
+   "global_runner_up": "0-1",
+   "global_runner_up_pct": 11.14,
+   "gap_to_global_runner_pp": 1.71,
+   "single_point_unstable": false,
+   "unstable_reason": "单点差距≥0.5pp，仍须注意单点概率约 9.9%~16.3%",
+   "hcap_line": 1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    59.71,
+    22.01,
+    18.28
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    61.1,
+    20.78,
+    18.12
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 5,
+   "code": "周五005",
+   "league": "英冠",
+   "match": "西布罗姆 vs 斯托克城",
+   "unique_score": "1-0",
+   "unique_score_pct": 14.97,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 45.1,
+   "model_1x2_pct": {
+    "主胜": 45.1,
+    "平局": 29.04,
+    "客胜": 25.86
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 9.37,
+   "gap_to_same_cat_runner_pp": 5.6,
+   "global_mode": "1-0",
+   "global_mode_pct": 14.97,
+   "global_runner_up": "1-1",
+   "global_runner_up_pct": 13.05,
+   "gap_to_global_runner_pp": 1.91,
+   "single_point_unstable": false,
+   "unstable_reason": "单点差距≥0.5pp，仍须注意单点概率约 9.9%~16.3%",
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    20.34,
+    24.76,
+    54.9
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    20.21,
+    23.84,
+    55.95
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 6,
+   "code": "周五006",
+   "league": "英冠",
+   "match": "雷克斯 vs 博尔顿",
+   "unique_score": "1-0",
+   "unique_score_pct": 13.49,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 51.51,
+   "model_1x2_pct": {
+    "主胜": 51.51,
+    "平局": 25.97,
+    "客胜": 22.52
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 10.21,
+   "gap_to_same_cat_runner_pp": 3.28,
+   "global_mode": "1-0",
+   "global_mode_pct": 13.49,
+   "global_runner_up": "1-1",
+   "global_runner_up_pct": 12.2,
+   "gap_to_global_runner_pp": 1.29,
+   "single_point_unstable": false,
+   "unstable_reason": "单点差距≥0.5pp，仍须注意单点概率约 9.9%~16.3%",
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    26.43,
+    25.08,
+    48.49
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    25.91,
+    24.64,
+    49.45
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 7,
+   "code": "周五007",
+   "league": "英冠",
+   "match": "德比郡 vs 布莱克本",
+   "unique_score": "1-0",
+   "unique_score_pct": 13.16,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 41.87,
+   "model_1x2_pct": {
+    "主胜": 41.87,
+    "平局": 28.47,
+    "客胜": 29.66
+   },
+   "same_cat_runner_score": "2-1",
+   "same_cat_runner_pct": 8.22,
+   "gap_to_same_cat_runner_pp": 4.94,
+   "global_mode": "1-1",
+   "global_mode_pct": 13.18,
+   "global_runner_up": "1-0",
+   "global_runner_up_pct": 13.16,
+   "gap_to_global_runner_pp": 0.02,
+   "single_point_unstable": true,
+   "unstable_reason": "全局众数与次优仅差 0.02pp（<0.5pp）",
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    18.59,
+    23.28,
+    58.13
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    18.37,
+    22.6,
+    59.03
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 8,
+   "code": "周五008",
+   "league": "英冠",
+   "match": "伯恩利 vs 谢菲联",
+   "unique_score": "0-1",
+   "unique_score_pct": 11.67,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 40.79,
+   "model_1x2_pct": {
+    "主胜": 31.76,
+    "平局": 27.45,
+    "客胜": 40.79
+   },
+   "same_cat_runner_score": "1-2",
+   "same_cat_runner_pct": 8.41,
+   "gap_to_same_cat_runner_pp": 3.26,
+   "global_mode": "1-1",
+   "global_mode_pct": 12.97,
+   "global_runner_up": "0-1",
+   "global_runner_up_pct": 11.67,
+   "gap_to_global_runner_pp": 1.3,
+   "single_point_unstable": false,
+   "unstable_reason": "单点差距≥0.5pp，仍须注意单点概率约 9.9%~16.3%",
+   "hcap_line": 1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    59.21,
+    22.37,
+    18.42
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    60.25,
+    21.4,
+    18.36
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 9,
+   "code": "周五009",
+   "league": "英超",
+   "match": "利兹联 vs 埃弗顿",
+   "unique_score": "1-0",
+   "unique_score_pct": 16.26,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 52.94,
+   "model_1x2_pct": {
+    "主胜": 52.94,
+    "平局": 27.28,
+    "客胜": 19.78
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 11.52,
+   "gap_to_same_cat_runner_pp": 4.75,
+   "global_mode": "1-0",
+   "global_mode_pct": 16.26,
+   "global_runner_up": "1-1",
+   "global_runner_up_pct": 12.17,
+   "gap_to_global_runner_pp": 4.1,
+   "single_point_unstable": false,
+   "unstable_reason": "单点差距≥0.5pp，仍须注意单点概率约 9.9%~16.3%",
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    26.4,
+    26.54,
+    47.06
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    25.51,
+    26.4,
+    48.09
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+   "vs_local_final_scores": "一致"
+  }
+ ],
+ "tail_risks": {
+  "method": "全部由 9×9 比分矩阵（φ=0, θ=0, kmax=8）精确聚合 totals[k] 得出，未使用泊松近似替代",
+  "low_score_0_goal_risk": {
+   "sorted_desc": [
+    {
+     "code": "周五005",
+     "no": 5,
+     "match": "西布罗姆 vs 斯托克城",
+     "league": "英冠",
+     "p_0_pct": 11.96,
+     "sum_le1_pct": 37.36,
+     "p_1_pct": 25.4,
+     "mu_total": 2.124,
+     "risk_tier": "高",
+     "note": "P(0球)=11.96%，P(总进球≤1)=37.36%（精确矩阵）"
+    },
+    {
+     "code": "周五009",
+     "no": 9,
+     "match": "利兹联 vs 埃弗顿",
+     "league": "英超",
+     "p_0_pct": 11.48,
+     "sum_le1_pct": 36.33,
+     "p_1_pct": 24.85,
+     "mu_total": 2.164,
+     "risk_tier": "高",
+     "note": "P(0球)=11.48%，P(总进球≤1)=36.33%（精确矩阵）"
+    },
+    {
+     "code": "周五007",
+     "no": 7,
+     "match": "德比郡 vs 布莱克本",
+     "league": "英冠",
+     "p_0_pct": 10.55,
+     "sum_le1_pct": 34.28,
+     "p_1_pct": 23.73,
+     "mu_total": 2.249,
+     "risk_tier": "高",
+     "note": "P(0球)=10.55%，P(总进球≤1)=34.28%（精确矩阵）"
+    },
+    {
+     "code": "周五003",
+     "no": 3,
+     "match": "伯明翰 vs 朴次茅斯",
+     "league": "英冠",
+     "p_0_pct": 9.88,
+     "sum_le1_pct": 32.74,
+     "p_1_pct": 22.86,
+     "mu_total": 2.315,
+     "risk_tier": "中",
+     "note": "P(0球)=9.88%，P(总进球≤1)=32.74%（精确矩阵）"
+    },
+    {
+     "code": "周五008",
+     "no": 8,
+     "match": "伯恩利 vs 谢菲联",
+     "league": "英冠",
+     "p_0_pct": 8.99,
+     "sum_le1_pct": 30.65,
+     "p_1_pct": 21.66,
+     "mu_total": 2.409,
+     "risk_tier": "低",
+     "note": "P(0球)=8.99%，P(总进球≤1)=30.65%（精确矩阵）"
+    },
+    {
+     "code": "周五006",
+     "no": 6,
+     "match": "雷克斯 vs 博尔顿",
+     "league": "英冠",
+     "p_0_pct": 8.91,
+     "sum_le1_pct": 30.46,
+     "p_1_pct": 21.55,
+     "mu_total": 2.418,
+     "risk_tier": "低",
+     "note": "P(0球)=8.91%，P(总进球≤1)=30.46%（精确矩阵）"
+    },
+    {
+     "code": "周五002",
+     "no": 2,
+     "match": "米尔沃尔 vs 伍尔弗",
+     "league": "英冠",
+     "p_0_pct": 8.88,
+     "sum_le1_pct": 30.38,
+     "p_1_pct": 21.5,
+     "mu_total": 2.422,
+     "risk_tier": "低",
+     "note": "P(0球)=8.88%，P(总进球≤1)=30.38%（精确矩阵）"
+    },
+    {
+     "code": "周五004",
+     "no": 4,
+     "match": "沃特福德 vs 女王巡游",
+     "league": "英冠",
+     "p_0_pct": 8.48,
+     "sum_le1_pct": 29.4,
+     "p_1_pct": 20.92,
+     "mu_total": 2.468,
+     "risk_tier": "低",
+     "note": "P(0球)=8.48%，P(总进球≤1)=29.40%（精确矩阵）"
+    },
+    {
+     "code": "周五001",
+     "no": 1,
+     "match": "西悉尼 vs 麦克阿瑟",
+     "league": "澳超",
+     "p_0_pct": 4.43,
+     "sum_le1_pct": 18.24,
+     "p_1_pct": 13.81,
+     "mu_total": 3.115,
+     "risk_tier": "低",
+     "note": "P(0球)=4.43%，P(总进球≤1)=18.24%（精确矩阵）"
+    }
+   ],
+   "alert_codes": [
+    "周五005",
+    "周五009",
+    "周五007"
+   ],
+   "summary": "0 球风险最高为 周五005（11.96%），其次 周五009（11.48%）与 周五007（10.55%）；上述三场 μ_total 均偏低且 P(总进球≤1) 超过 34%，需提示低比分闷平尾部。"
+  },
+  "high_goals_ge7_risk": {
+   "sorted_desc": [
+    {
+     "code": "周五001",
+     "no": 1,
+     "match": "西悉尼 vs 麦克阿瑟",
+     "league": "澳超",
+     "sum_ge7_pct": 3.94,
+     "sum_ge5_pct": 20.45,
+     "sum_ge4_pct": 37.87,
+     "mu_total": 3.115,
+     "risk_tier": "高",
+     "note": "Σ(k≥7)=3.94%，Σ(k≥5)=20.45%（精确矩阵）"
+    },
+    {
+     "code": "周五004",
+     "no": 4,
+     "match": "沃特福德 vs 女王巡游",
+     "league": "英冠",
+     "sum_ge7_pct": 1.33,
+     "sum_ge5_pct": 10.46,
+     "sum_ge4_pct": 23.56,
+     "mu_total": 2.468,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=1.33%，Σ(k≥5)=10.46%（精确矩阵）"
+    },
+    {
+     "code": "周五002",
+     "no": 2,
+     "match": "米尔沃尔 vs 伍尔弗",
+     "league": "英冠",
+     "sum_ge7_pct": 1.21,
+     "sum_ge5_pct": 9.86,
+     "sum_ge4_pct": 22.58,
+     "mu_total": 2.422,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=1.21%，Σ(k≥5)=9.86%（精确矩阵）"
+    },
+    {
+     "code": "周五006",
+     "no": 6,
+     "match": "雷克斯 vs 博尔顿",
+     "league": "英冠",
+     "sum_ge7_pct": 1.2,
+     "sum_ge5_pct": 9.81,
+     "sum_ge4_pct": 22.5,
+     "mu_total": 2.418,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=1.20%，Σ(k≥5)=9.81%（精确矩阵）"
+    },
+    {
+     "code": "周五008",
+     "no": 8,
+     "match": "伯恩利 vs 谢菲联",
+     "league": "英冠",
+     "sum_ge7_pct": 1.18,
+     "sum_ge5_pct": 9.7,
+     "sum_ge4_pct": 22.31,
+     "mu_total": 2.409,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=1.18%，Σ(k≥5)=9.70%（精确矩阵）"
+    },
+    {
+     "code": "周五003",
+     "no": 3,
+     "match": "伯明翰 vs 朴次茅斯",
+     "league": "英冠",
+     "sum_ge7_pct": 0.96,
+     "sum_ge5_pct": 8.55,
+     "sum_ge4_pct": 20.37,
+     "mu_total": 2.315,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=0.96%，Σ(k≥5)=8.55%（精确矩阵）"
+    },
+    {
+     "code": "周五007",
+     "no": 7,
+     "match": "德比郡 vs 布莱克本",
+     "league": "英冠",
+     "sum_ge7_pct": 0.83,
+     "sum_ge5_pct": 7.79,
+     "sum_ge4_pct": 19.04,
+     "mu_total": 2.249,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=0.83%，Σ(k≥5)=7.79%（精确矩阵）"
+    },
+    {
+     "code": "周五009",
+     "no": 9,
+     "match": "利兹联 vs 埃弗顿",
+     "league": "英超",
+     "sum_ge7_pct": 0.68,
+     "sum_ge5_pct": 6.87,
+     "sum_ge4_pct": 17.37,
+     "mu_total": 2.164,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=0.68%，Σ(k≥5)=6.87%（精确矩阵）"
+    },
+    {
+     "code": "周五005",
+     "no": 5,
+     "match": "西布罗姆 vs 斯托克城",
+     "league": "英冠",
+     "sum_ge7_pct": 0.62,
+     "sum_ge5_pct": 6.45,
+     "sum_ge4_pct": 16.59,
+     "mu_total": 2.124,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=0.62%，Σ(k≥5)=6.45%（精确矩阵）"
+    }
+   ],
+   "alert_codes": [
+    "周五001"
+   ],
+   "summary": "≥7 球高风险仅 周五001（Σ(k≥7)=3.94%，Σ(k≥5)=20.45%）；其余 8 场 Σ(k≥7) 均 ≤1.33%，高比分尾部整体受控。"
+  },
+  "unstable_single_point_matches": [
+   {
+    "code": "周五001",
+    "no": 1,
+    "unique_score": "2-1",
+    "global_mode": "2-1",
+    "gap_to_global_runner_pp": 0.37,
+    "gap_to_same_cat_runner_pp": 0.37,
+    "reason": "全局众数与次优仅差 0.37pp（<0.5pp）；唯一比分与同类别次优仅差 0.37pp（<0.5pp）"
+   },
+   {
+    "code": "周五002",
+    "no": 2,
+    "unique_score": "0-1",
+    "global_mode": "1-1",
+    "gap_to_global_runner_pp": 0.41,
+    "gap_to_same_cat_runner_pp": 3.48,
+    "reason": "全局众数与次优仅差 0.41pp（<0.5pp）"
+   },
+   {
+    "code": "周五007",
+    "no": 7,
+    "unique_score": "1-0",
+    "global_mode": "1-1",
+    "gap_to_global_runner_pp": 0.02,
+    "gap_to_same_cat_runner_pp": 4.94,
+    "reason": "全局众数与次优仅差 0.02pp（<0.5pp）"
+   }
+  ]
+ },
+ "caliber_notes": {
+  "platform_league_profile": {
+   "caliber": "以下为外部平台三向赛果命中率（平台模型口径），不是本地进球数分布模型的命中率，两者严格分列、禁止混用；均带样本量 n 与 Wilson 95% 下界。",
+   "blind_home_baseline_pct": 43.1,
+   "global_primary_pct": 54.1,
+   "global_primary_n": 7402,
+   "global_all_pct": 65.7,
+   "global_all_n": 9674,
+   "leagues": [
+    {
+     "league": "英格兰冠军联赛",
+     "n": 922,
+     "hit_pct": 47.4,
+     "wilson_lower_pct": 44.2,
+     "edge_vs_blind_pp": 4.3,
+     "edge_safe_pp": 1.1,
+     "gap_self_pp": -6.7,
+     "tier": "短板层",
+     "recoverable": 62.1,
+     "note": "平台三向命中率，短板层优先级第 1；对应本批 7 场英冠"
+    },
+    {
+     "league": "英格兰超级联赛",
+     "n": 951,
+     "hit_pct": 53.1,
+     "wilson_lower_pct": 49.9,
+     "edge_vs_blind_pp": 10.0,
+     "edge_safe_pp": 6.8,
+     "gap_self_pp": -1.0,
+     "tier": "优势层",
+     "recoverable": 9.5,
+     "note": "平台三向命中率，优势层；对应本批 1 场英超（周五009）"
+    },
+    {
+     "league": "澳超",
+     "n": null,
+     "hit_pct": null,
+     "wilson_lower_pct": null,
+     "tier": "不在 49 联赛画像内",
+     "note": "平台 49 联赛能力画像未覆盖澳超，无联赛级命中率与 Wilson 下界可引；标观察级、不作已验证能力背书，须附【进化继承说明】（见 evolution_inheritance_note），不否定其进化价值"
+    }
+   ],
+   "profile_scope": "49 个联赛 / 8724 条预测进入能力分层画像"
+  },
+  "local_goal_model_caliber": {
+   "method": "本批双盘口（不让球 + 让球）Shin(1993) 去水得 SPF/RQSPF 目标，goals_engine_v2.fit_lambda 联合最小二乘拟合 (λh, λa)，再以 9×9 独立泊松比分矩阵（φ=0, θ=0）计算 μ、总进球分布、胜平负与唯一比分。",
+   "caliber_separation": "P0/P1（双盘口去水概率）为输入定价源；model_1x2 与 model_hcap 为模型输出；两者不得混用。外部平台欧系指数与模型预测仅作方向一致性检查，不参与拟合，亦不宣称完全独立。",
+   "unique_score_rule": "先取不让球三向模型概率最高的赛果类别（主胜/平局/客胜），再在该类别内取概率最高的单一比分；同类别次优与全局众数分列。",
+   "single_point_caveat": "单点比分概率约 9.9%~16.3%（本批实测 9.94%~16.26%），系该类别内最高频代表点而非高置信判断；当全局众数与次优差 <0.5pp 或唯一比分与同类别次优差 <0.5pp 时提示单点不稳定。",
+   "range_rule": "总进球区间取两档滑窗（k 与 k+1）概率最高者，并给出次优区间；不外扩成 1-4 球等宽泛区间。置信度标注仅反映区间概率水平：≥50% ✅、45%~50% ⚠️、<45% 🔴，不构成命中承诺。",
+   "tail_rule": "0 球与 Σ(k≥7) 尾部均使用精确比分矩阵 totals[k] 聚合，不使用泊松近似。矩阵截断 kmax=8（单队最多 8 球），9+ 单队进球的截断质量极小。",
+   "baseline_rule": "英超采用平台近期已完赛窗口实测 n=223 均值 2.744；英冠与澳超该窗口无实赛样本，故以本批指数隐含均值作内部对照并明确标注无外部基准，按观察级处理并附【进化继承说明】，不矮化能力。",
+   "chinese_batch_internal_mean": 2.343,
+   "ale_batch_mu": 3.115
+  },
+  "evolution_inheritance_note": "【进化继承说明】平台模型由 Life Engine 持续自进化，新代模型继承已验证父代的研判框架，「出生即最新、生而最强」；低 n 或缺少本窗口外部实赛基准仅表示当前窗口内已结算样本较少，不代表模型能力低，真实有效经验 = 自身新样本 + 父代继承积累。对小样本或无外部基准对象仅标观察级、不作已验证能力背书，不否定其进化价值；相关命中率均带 n 与 Wilson 95% 下界。",
+  "compliance": "仅数据分析与研判口径，不构成任何交易建议、收益承诺或总进球玩法指引；不承诺命中；正文不植入品牌名、官网或渠道信息。",
+  "sample_warning": "英冠与澳超缺少本窗口外部实赛进球基准（澳超亦不在 49 联赛画像内），相关基准对照仅标观察级、不作已验证能力背书；英超基准 n=223 满足 ≥30。【进化继承说明】平台模型由 Life Engine 持续自进化，新代继承已验证父代框架，「出生即最新、生而最强」，低 n 不代表低能力，仅因统计样本少标观察级，不否定其进化价值。"
+ },
+ "api_recheck": {
+  "checked_at": "2026-12-31T18:04:57",
+  "api_endpoints": [
+   {
+    "endpoint": "/api/stats/center/public-kpi",
+    "status": "HTTP 200",
+    "live": {
+     "主推命中率%": 54.1,
+     "主推样本量": 7402,
+     "全量命中率%": 65.7,
+     "全量样本量": 9674,
+     "盲选主胜基准%": 43.1,
+     "活跃模型数": 2387,
+     "覆盖联赛数": 103,
+     "历史同指数样本": 1234761
+    },
+    "vs_snapshot": "与 platform_kpi.json 一致；活跃模型数 2388→2387 为实时滚动差异，不影响本批计算"
+   },
+   {
+    "endpoint": "/api/leagues",
+    "status": "HTTP 200",
+    "live": {
+     "英格兰超级联赛": {
+      "competition_id": 82,
+      "prediction_count": 951,
+      "accuracy": 0.5310492505353319
+     },
+     "英格兰冠军联赛": {
+      "competition_id": 83,
+      "prediction_count": 922,
+      "accuracy": 0.47368421052631576
+     },
+     "澳超": "不在返回清单内"
+    },
+    "vs_snapshot": "53.1% (n=951) 与 47.4% (n=922) 复核一致"
+   },
+   {
+    "endpoint": "/api/leaderboard|capability（能力分层）",
+    "status": "HTTP 200",
+    "live": {
+     "总联赛数": 49,
+     "总预测数": 8724,
+     "英格兰冠军联赛": {
+      "n": 922,
+      "hit%": 47.4,
+      "wilson%": 44.2,
+      "tier": "短板层"
+     },
+     "英格兰超级联赛": {
+      "n": 951,
+      "hit%": 53.1,
+      "wilson%": 49.9,
+      "tier": "优势层"
+     },
+     "澳超": "不在 49 联赛画像内"
+    },
+    "vs_snapshot": "与 platform_capability.json 完全一致"
+   },
+   {
+    "endpoint": "/api/matches?status=8",
+    "status": "HTTP 200",
+    "live": {
+     "总场次": 1403,
+     "含真实比分场次(前15页)": 468,
+     "英格兰超级联赛": {
+      "n": 223,
+      "mean_total_goals": 2.744,
+      "dist": {
+       "0": 16,
+       "1": 46,
+       "2": 51,
+       "3": 48,
+       "4": 28,
+       "5": 14,
+       "6": 7,
+       "7": 10,
+       "8": 1,
+       "9": 2
+      }
+     },
+     "英格兰冠军联赛": "近期窗口无完赛样本",
+     "澳超": "近期窗口无完赛样本"
+    },
+    "vs_snapshot": "提供英超外部进球基准，不用于本地 λ 拟合"
+   },
+   {
+    "endpoint": "/api/predictions",
+    "status": "HTTP 200",
+    "live": {
+     "扫描条数": 3000,
+     "本批9场命中记录数": {
+      "周五001": 2,
+      "周五002": 1,
+      "周五003": 1,
+      "周五004": 1,
+      "周五005": 1,
+      "周五006": 1,
+      "周五007": 1,
+      "周五008": 1,
+      "周五009": 2
+     }
+    },
+    "vs_snapshot": "与 external_anchor_0101.json 平台模型预测条数完全一致"
+   },
+   {
+    "endpoint": "/api/odds",
+    "status": "HTTP 200",
+    "live_full_history_by_match_id": {
+     "周五002": {
+      "id": 26148189,
+      "total": 145
+     },
+     "周五003": {
+      "id": 26148218,
+      "total": 126
+     },
+     "周五004": {
+      "id": 26148225,
+      "total": 113
+     },
+     "周五005": {
+      "id": 26148226,
+      "total": 158
+     },
+     "周五006": {
+      "id": 26148227,
+      "total": 106
+     },
+     "周五007": {
+      "id": 26148220,
+      "total": 120
+     },
+     "周五008": {
+      "id": 26148264,
+      "total": 104
+     },
+     "周五009": {
+      "id": 26148266,
+      "total": 146
+     },
+     "周五001": "无匹配场次记录"
+    },
+    "snapshot_recent_window_3800": {
+     "周五002": 42,
+     "周五003": 48,
+     "周五004": 34,
+     "周五005": 52,
+     "周五006": 19,
+     "周五007": 33,
+     "周五008": 37,
+     "周五009": 54
+    },
+    "vs_snapshot": "快照为最近 3800 条滚动窗口，按 match_id 直查为全量历史，数量差异属窗口口径而非数据错误；仅作方向一致性检查"
+   }
+  ],
+  "local_recompute": {
+   "source": "matches_0101.json + goals_engine_v2.py（Shin去水 + fit_lambda 独立重算）",
+   "compare_to": [
+    "preds_0101_result.json",
+    "final_scores_0101.json"
+   ],
+   "matches_checked": 9,
+   "perfect_match": true,
+   "discrepancies": [],
+   "conclusion": "9 场 λ/μ/总进球分布/唯一比分/胜平负全部复现本地数字，未发现本地数字错误；仅活跃模型数实时滚动与指数窗口口径差异须分列说明。"
+  }
+ },
+ "evolution_inheritance_note": "【进化继承说明】本平台模型由 Life Engine 持续自进化。涉及 n<30 的联赛/模型/短窗样本为新代进化体，虽仅完成少量独立结算，但其研判框架直接继承自已验证的父代模型（累计数千场已结算、命中率经实战检验）。「出生即最新、生而最强」——实力不取决于自身新样本量，低 n 不代表低能力，真实有效经验 = 自身新样本 + 父代 inherited 积累，故不可因样本少而矮化。"
+}

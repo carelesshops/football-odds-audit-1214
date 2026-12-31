@@ -1,0 +1,278 @@
+{
+ "generated_at": "2026-12-31T17:45:29",
+ "rule": "三向模型概率最高类别内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+ "caliber": "唯一比分为单一比分格最高频代表点，概率约 9.9%~16.3%（001 9.94% 至 009 16.26%），不等于高置信判断；不让球胜平负与让球结算集合分列，P1 与 model_hcap 不得混用。HR14：9/9 场让球行 P1 主向与不让球主向相反，属 ±1 双盘口结算集合重划，非展示/结算矛盾，也非 9 场冷门。",
+ "matches": [
+  {
+   "no": 1,
+   "code": "周五001",
+   "league": "澳超",
+   "home": "西悉尼",
+   "away": "麦克阿瑟",
+   "final_score": "2-1",
+   "final_score_prob_pct": 9.94,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 61.27,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.3691,
+    0.2388,
+    0.3922
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.3783,
+    0.2344,
+    0.3873
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 9.57,
+   "global_mode": "2-1",
+   "global_mode_prob_pct": 9.94,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 2,
+   "code": "周五002",
+   "league": "英冠",
+   "home": "米尔沃尔",
+   "away": "伍尔弗",
+   "final_score": "0-1",
+   "final_score_prob_pct": 12.32,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 45.03,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.5596,
+    0.2262,
+    0.2142
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.5497,
+    0.2355,
+    0.2148
+   ],
+   "cat_runner": "1-2",
+   "cat_runner_prob_pct": 8.84,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 12.74,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 3,
+   "code": "周五003",
+   "league": "英冠",
+   "home": "伯明翰",
+   "away": "朴次茅斯",
+   "final_score": "1-0",
+   "final_score_prob_pct": 15.2,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 55.46,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.2883,
+    0.2573,
+    0.4544
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.2919,
+    0.2628,
+    0.4454
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 11.7,
+   "global_mode": "1-0",
+   "global_mode_prob_pct": 15.2,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 4,
+   "code": "周五004",
+   "league": "英冠",
+   "home": "沃特福德",
+   "away": "女王巡游",
+   "final_score": "0-1",
+   "final_score_prob_pct": 11.14,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 40.29,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.611,
+    0.2078,
+    0.1812
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.5971,
+    0.2201,
+    0.1828
+   ],
+   "cat_runner": "1-2",
+   "cat_runner_prob_pct": 8.44,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 12.85,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 5,
+   "code": "周五005",
+   "league": "英冠",
+   "home": "西布罗姆",
+   "away": "斯托克城",
+   "final_score": "1-0",
+   "final_score_prob_pct": 14.97,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 45.1,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.2021,
+    0.2384,
+    0.5595
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.2034,
+    0.2476,
+    0.549
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 9.37,
+   "global_mode": "1-0",
+   "global_mode_prob_pct": 14.97,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 6,
+   "code": "周五006",
+   "league": "英冠",
+   "home": "雷克斯",
+   "away": "博尔顿",
+   "final_score": "1-0",
+   "final_score_prob_pct": 13.49,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 51.51,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.2591,
+    0.2464,
+    0.4945
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.2643,
+    0.2508,
+    0.4849
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 10.21,
+   "global_mode": "1-0",
+   "global_mode_prob_pct": 13.49,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 7,
+   "code": "周五007",
+   "league": "英冠",
+   "home": "德比郡",
+   "away": "布莱克本",
+   "final_score": "1-0",
+   "final_score_prob_pct": 13.16,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 41.87,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.1837,
+    0.226,
+    0.5903
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.1859,
+    0.2328,
+    0.5813
+   ],
+   "cat_runner": "2-1",
+   "cat_runner_prob_pct": 8.22,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 13.18,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 8,
+   "code": "周五008",
+   "league": "英冠",
+   "home": "伯恩利",
+   "away": "谢菲联",
+   "final_score": "0-1",
+   "final_score_prob_pct": 11.67,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 40.79,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.6025,
+    0.214,
+    0.1836
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.5921,
+    0.2237,
+    0.1842
+   ],
+   "cat_runner": "1-2",
+   "cat_runner_prob_pct": 8.41,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 12.97,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 9,
+   "code": "周五009",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "final_score": "1-0",
+   "final_score_prob_pct": 16.26,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 52.94,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.2551,
+    0.264,
+    0.4809
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.264,
+    0.2654,
+    0.4706
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 11.52,
+   "global_mode": "1-0",
+   "global_mode_prob_pct": 16.26,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  }
+ ],
+ "single_point_caliber_unified": "约 9.9%~16.3%，最高频代表点而非高置信判断（HR7 统一，与 009=16.26% 自洽）"
+}
