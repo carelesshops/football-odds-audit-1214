@@ -1,0 +1,4338 @@
+{
+ "generated_at": "2027-01-02T10:51:37",
+ "batch": "2027-01-02 周六 16 场竞彩赛前研判（总进球分析师独立复核）",
+ "per_match": [
+  {
+   "no": 1,
+   "code": "周六001",
+   "league": "澳超",
+   "match": "悉尼FC vs 布里斯班狮吼",
+   "home": "悉尼FC",
+   "away": "布里斯班狮吼",
+   "deadline": "16:30",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.06281,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.11148,
+     "lh": 4.5,
+     "la": 2.45
+    },
+    {
+     "h": -2,
+     "rmse": 0.07047,
+     "lh": 2.905,
+     "la": 1.558
+    },
+    {
+     "h": -1,
+     "rmse": 0.00766,
+     "lh": 1.557,
+     "la": 0.798
+    },
+    {
+     "h": 1,
+     "rmse": 0.18576,
+     "lh": 3.865,
+     "la": 4.0
+    },
+    {
+     "h": 2,
+     "rmse": 0.24262,
+     "lh": 3.522,
+     "la": 4.0
+    }
+   ],
+   "shin_fair_1x2": [
+    0.55934,
+    0.25708,
+    0.18358
+   ],
+   "shin_fair_hcap": [
+    0.29393,
+    0.24901,
+    0.45706
+   ],
+   "fit_rmse": 0.00766,
+   "n_constraints": 2,
+   "lambda_home": 1.557,
+   "lambda_away": 0.798,
+   "mu_home": 1.557,
+   "mu_away": 0.798,
+   "mu_total": 2.355,
+   "mu_ratio": 1.951,
+   "totals_pct": {
+    "0": 9.49,
+    "1": 22.34,
+    "2": 26.31,
+    "3": 20.66,
+    "4": 12.17,
+    "5": 5.73,
+    "6": 2.25,
+    "7": 0.76,
+    "8": 0.22,
+    "9+": 0.07
+   },
+   "key_bins_pct": {
+    "0": 9.49,
+    "1": 22.34,
+    "2": 26.31,
+    "3": 20.66,
+    "4": 12.17,
+    "5": 5.73,
+    ">=7": 1.05
+   },
+   "sum_ge3_pct": 41.86,
+   "sum_ge4_pct": 21.2,
+   "sum_ge5_pct": 9.03,
+   "sum_ge7_pct": 1.05,
+   "p_zero_goals_pct": 9.49,
+   "sum_le1_pct": 31.83,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.31,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 48.66,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 46.97,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 9.49,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 22.34,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.31,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 20.66,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 21.2,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "澳超",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.355，本批澳超指数隐含均值 2.355（差 +0.000）；无外部基准",
+    "source": "平台近期已完赛窗口无澳超样本；无外部基准",
+    "batch_league_internal_mean": 2.355
+   },
+   "model_1x2_pct": [
+    55.34,
+    25.49,
+    19.17
+   ],
+   "model_hcap_pct": [
+    29.28,
+    26.06,
+    44.66
+   ],
+   "external_check": {
+    "platform_match": "悉尼FC vs 布里斯班狮吼",
+    "platform_match_id": 26148322,
+    "n_odds_records_in_snapshot": 65,
+    "n_companies_in_snapshot": 25,
+    "eu_latest_fair": [
+     0.54707,
+     0.23526,
+     0.21767
+    ],
+    "jc_fair_1x2": [
+     0.55934,
+     0.25708,
+     0.18358
+    ],
+    "max_abs_pp_vs_jc": 3.41,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 2,
+   "code": "周六002",
+   "league": "意甲",
+   "match": "卡利亚里 vs 热那亚",
+   "home": "卡利亚里",
+   "away": "热那亚",
+   "deadline": "19:20",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.06612,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.11402,
+     "lh": 3.778,
+     "la": 3.261
+    },
+    {
+     "h": -2,
+     "rmse": 0.07385,
+     "lh": 1.741,
+     "la": 1.416
+    },
+    {
+     "h": -1,
+     "rmse": 0.00773,
+     "lh": 0.935,
+     "la": 0.894
+    },
+    {
+     "h": 1,
+     "rmse": 0.20331,
+     "lh": 2.596,
+     "la": 4.0
+    },
+    {
+     "h": 2,
+     "rmse": 0.2639,
+     "lh": 2.03,
+     "la": 4.0
+    }
+   ],
+   "shin_fair_1x2": [
+    0.35924,
+    0.31909,
+    0.32168
+   ],
+   "shin_fair_hcap": [
+    0.11796,
+    0.22,
+    0.66204
+   ],
+   "fit_rmse": 0.00773,
+   "n_constraints": 2,
+   "lambda_home": 0.935,
+   "lambda_away": 0.894,
+   "mu_home": 0.935,
+   "mu_away": 0.894,
+   "mu_total": 1.829,
+   "mu_ratio": 1.045,
+   "totals_pct": {
+    "0": 16.06,
+    "1": 29.37,
+    "2": 26.86,
+    "3": 16.37,
+    "4": 7.49,
+    "5": 2.74,
+    "6": 0.83,
+    "7": 0.22,
+    "8": 0.05,
+    "9+": 0.01
+   },
+   "key_bins_pct": {
+    "0": 16.06,
+    "1": 29.37,
+    "2": 26.86,
+    "3": 16.37,
+    "4": 7.49,
+    "5": 2.74,
+    ">=7": 0.28
+   },
+   "sum_ge3_pct": 27.72,
+   "sum_ge4_pct": 11.34,
+   "sum_ge5_pct": 3.85,
+   "sum_ge7_pct": 0.28,
+   "p_zero_goals_pct": 16.06,
+   "sum_le1_pct": 45.43,
+   "single_most_likely_goals": 1,
+   "single_most_likely_goals_pct": 29.37,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 56.23,
+   "runner_up_range": "0-1球",
+   "runner_up_range_pct": 45.43,
+   "confidence": "✅",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 16.06,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 29.37,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.86,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 16.37,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 11.34,
+     "标注": "🔴",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "意甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 1.829，本批意甲指数隐含均值 2.693（差 -0.864）；无外部基准",
+    "source": "平台近期已完赛窗口无意甲样本；无外部基准",
+    "batch_league_internal_mean": 2.693
+   },
+   "model_1x2_pct": [
+    34.81,
+    32.56,
+    32.63
+   ],
+   "model_hcap_pct": [
+    12.6,
+    22.22,
+    65.19
+   ],
+   "external_check": {
+    "platform_match": "卡利亚里 vs 热那亚",
+    "platform_match_id": 26148328,
+    "n_odds_records_in_snapshot": 54,
+    "n_companies_in_snapshot": 25,
+    "eu_latest_fair": [
+     0.34617,
+     0.32154,
+     0.33229
+    ],
+    "jc_fair_1x2": [
+     0.35924,
+     0.31909,
+     0.32168
+    ],
+    "max_abs_pp_vs_jc": 1.31,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 3,
+   "code": "周六003",
+   "league": "西甲",
+   "match": "巴列卡诺 vs 马德里竞技",
+   "home": "巴列卡诺",
+   "away": "马德里竞技",
+   "deadline": "20:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05139,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.28153,
+     "lh": 4.343,
+     "la": 4.0
+    },
+    {
+     "h": -2,
+     "rmse": 0.23209,
+     "lh": 4.23,
+     "la": 4.0
+    },
+    {
+     "h": -1,
+     "rmse": 0.17835,
+     "lh": 3.811,
+     "la": 4.0
+    },
+    {
+     "h": 1,
+     "rmse": 0.01026,
+     "lh": 0.819,
+     "la": 1.791
+    },
+    {
+     "h": 2,
+     "rmse": 0.06165,
+     "lh": 1.581,
+     "la": 3.234
+    }
+   ],
+   "shin_fair_1x2": [
+    0.16557,
+    0.21496,
+    0.61947
+   ],
+   "shin_fair_hcap": [
+    0.40616,
+    0.25535,
+    0.33849
+   ],
+   "fit_rmse": 0.01026,
+   "n_constraints": 2,
+   "lambda_home": 0.819,
+   "lambda_away": 1.791,
+   "mu_home": 0.819,
+   "mu_away": 1.79,
+   "mu_total": 2.609,
+   "mu_ratio": 0.457,
+   "totals_pct": {
+    "0": 7.36,
+    "1": 19.2,
+    "2": 25.05,
+    "3": 21.79,
+    "4": 14.22,
+    "5": 7.42,
+    "6": 3.23,
+    "7": 1.2,
+    "8": 0.39,
+    "9+": 0.14
+   },
+   "key_bins_pct": {
+    "0": 7.36,
+    "1": 19.2,
+    "2": 25.05,
+    "3": 21.79,
+    "4": 14.22,
+    "5": 7.42,
+    ">=7": 1.74
+   },
+   "sum_ge3_pct": 48.39,
+   "sum_ge4_pct": 26.6,
+   "sum_ge5_pct": 12.39,
+   "sum_ge7_pct": 1.74,
+   "p_zero_goals_pct": 7.36,
+   "sum_le1_pct": 26.55,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 25.05,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 46.84,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 44.25,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 7.36,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 19.2,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 25.05,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 21.79,
+     "标注": "⚠️",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 26.6,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "西甲",
+    "baseline_n": 175,
+    "baseline_mean": 3.063,
+    "delta_mu_total": -0.454,
+    "status": "外部实测基准（2026-27 赛季 n=175，≥30）",
+    "note": "本场估计 2.609，平台赛果池西甲 2026-27 赛季场均 3.063（n=175，差 -0.454）；多季全量均值 2.601（n=2074），最近 100 场 3.120。本赛季西甲平台实赛进球显著高于多季均值，对照以赛季窗口为主。",
+    "source": "平台 /api/matches?league_id=120 finished 全量翻页实测（本次复核）",
+    "alt_windows": {
+     "multi_season": {
+      "n": 2074,
+      "mean": 2.601,
+      "window": "2020-09-12 ~ 2026-12-22（平台赛果池多季全量）"
+     },
+     "recent_100": {
+      "n": 100,
+      "mean": 3.12,
+      "window": "最近 100 场（2026-10-12 ~ 2026-12-22）"
+     },
+     "recent_200": {
+      "n": 200,
+      "mean": 3.02
+     }
+    },
+    "batch_league_internal_mean": 3.012
+   },
+   "model_1x2_pct": [
+    16.76,
+    22.81,
+    60.43
+   ],
+   "model_hcap_pct": [
+    39.57,
+    25.5,
+    34.93
+   ],
+   "external_check": {
+    "platform_match": "巴列卡诺 vs 马德里竞技",
+    "platform_match_id": 26148360,
+    "n_odds_records_in_snapshot": 48,
+    "n_companies_in_snapshot": 27,
+    "eu_latest_fair": [
+     0.1999,
+     0.23521,
+     0.56489
+    ],
+    "jc_fair_1x2": [
+     0.16557,
+     0.21496,
+     0.61947
+    ],
+    "max_abs_pp_vs_jc": 5.46,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 4,
+   "code": "周六004",
+   "league": "意甲",
+   "match": "佛罗伦萨 vs 拉齐奥",
+   "home": "佛罗伦萨",
+   "away": "拉齐奥",
+   "deadline": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05209,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.28999,
+     "lh": 4.5,
+     "la": 3.058
+    },
+    {
+     "h": -2,
+     "rmse": 0.23118,
+     "lh": 4.5,
+     "la": 3.358
+    },
+    {
+     "h": -1,
+     "rmse": 0.17286,
+     "lh": 4.5,
+     "la": 3.833
+    },
+    {
+     "h": 1,
+     "rmse": 0.00807,
+     "lh": 1.191,
+     "la": 1.669
+    },
+    {
+     "h": 2,
+     "rmse": 0.06016,
+     "lh": 2.193,
+     "la": 3.16
+    }
+   ],
+   "shin_fair_1x2": [
+    0.26808,
+    0.23464,
+    0.49728
+   ],
+   "shin_fair_hcap": [
+    0.52527,
+    0.22415,
+    0.25058
+   ],
+   "fit_rmse": 0.00807,
+   "n_constraints": 2,
+   "lambda_home": 1.191,
+   "lambda_away": 1.669,
+   "mu_home": 1.191,
+   "mu_away": 1.669,
+   "mu_total": 2.86,
+   "mu_ratio": 0.714,
+   "totals_pct": {
+    "0": 5.72,
+    "1": 16.37,
+    "2": 23.42,
+    "3": 22.33,
+    "4": 15.97,
+    "5": 9.14,
+    "6": 4.36,
+    "7": 1.78,
+    "8": 0.64,
+    "9+": 0.27
+   },
+   "key_bins_pct": {
+    "0": 5.72,
+    "1": 16.37,
+    "2": 23.42,
+    "3": 22.33,
+    "4": 15.97,
+    "5": 9.14,
+    ">=7": 2.69
+   },
+   "sum_ge3_pct": 54.48,
+   "sum_ge4_pct": 32.15,
+   "sum_ge5_pct": 16.18,
+   "sum_ge7_pct": 2.69,
+   "p_zero_goals_pct": 5.72,
+   "sum_le1_pct": 22.1,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 23.42,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 45.75,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 39.79,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 5.72,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 16.37,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 23.42,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 22.33,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 32.15,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "意甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.860，本批意甲指数隐含均值 2.693（差 +0.167）；无外部基准",
+    "source": "平台近期已完赛窗口无意甲样本；无外部基准",
+    "batch_league_internal_mean": 2.693
+   },
+   "model_1x2_pct": [
+    27.28,
+    24.19,
+    48.54
+   ],
+   "model_hcap_pct": [
+    51.46,
+    22.78,
+    25.76
+   ],
+   "external_check": {
+    "platform_match": "佛罗伦萨 vs 拉齐奥",
+    "platform_match_id": 26148397,
+    "n_odds_records_in_snapshot": 63,
+    "n_companies_in_snapshot": 26,
+    "eu_latest_fair": [
+     0.27319,
+     0.24854,
+     0.47827
+    ],
+    "jc_fair_1x2": [
+     0.26808,
+     0.23464,
+     0.49728
+    ],
+    "max_abs_pp_vs_jc": 1.9,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 5,
+   "code": "周六005",
+   "league": "意甲",
+   "match": "都灵 vs 威尼斯",
+   "home": "都灵",
+   "away": "威尼斯",
+   "deadline": "21:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05691,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.10674,
+     "lh": 4.5,
+     "la": 3.229
+    },
+    {
+     "h": -2,
+     "rmse": 0.06768,
+     "lh": 2.404,
+     "la": 1.631
+    },
+    {
+     "h": -1,
+     "rmse": 0.01077,
+     "lh": 1.29,
+     "la": 0.936
+    },
+    {
+     "h": 1,
+     "rmse": 0.19386,
+     "lh": 3.149,
+     "la": 4.0
+    },
+    {
+     "h": 2,
+     "rmse": 0.25501,
+     "lh": 2.69,
+     "la": 4.0
+    }
+   ],
+   "shin_fair_1x2": [
+    0.46246,
+    0.27348,
+    0.26406
+   ],
+   "shin_fair_hcap": [
+    0.19409,
+    0.23868,
+    0.56723
+   ],
+   "fit_rmse": 0.01077,
+   "n_constraints": 2,
+   "lambda_home": 1.29,
+   "lambda_away": 0.936,
+   "mu_home": 1.29,
+   "mu_away": 0.936,
+   "mu_total": 2.226,
+   "mu_ratio": 1.379,
+   "totals_pct": {
+    "0": 10.8,
+    "1": 24.03,
+    "2": 26.75,
+    "3": 19.85,
+    "4": 11.04,
+    "5": 4.92,
+    "6": 1.82,
+    "7": 0.58,
+    "8": 0.16,
+    "9+": 0.05
+   },
+   "key_bins_pct": {
+    "0": 10.8,
+    "1": 24.03,
+    "2": 26.75,
+    "3": 19.85,
+    "4": 11.04,
+    "5": 4.92,
+    ">=7": 0.79
+   },
+   "sum_ge3_pct": 38.42,
+   "sum_ge4_pct": 18.58,
+   "sum_ge5_pct": 7.53,
+   "sum_ge7_pct": 0.79,
+   "p_zero_goals_pct": 10.8,
+   "sum_le1_pct": 34.83,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.75,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 50.78,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 46.59,
+   "confidence": "✅",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 10.8,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 24.03,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.75,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 19.85,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 18.58,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "意甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.226，本批意甲指数隐含均值 2.693（差 -0.467）；无外部基准",
+    "source": "平台近期已完赛窗口无意甲样本；无外部基准",
+    "batch_league_internal_mean": 2.693
+   },
+   "model_1x2_pct": [
+    44.66,
+    28.33,
+    27.0
+   ],
+   "model_hcap_pct": [
+    20.45,
+    24.21,
+    55.34
+   ],
+   "external_check": {
+    "platform_match": "都灵 vs 威尼斯",
+    "platform_match_id": 26148398,
+    "n_odds_records_in_snapshot": 49,
+    "n_companies_in_snapshot": 25,
+    "eu_latest_fair": [
+     0.39731,
+     0.29698,
+     0.30571
+    ],
+    "jc_fair_1x2": [
+     0.46246,
+     0.27348,
+     0.26406
+    ],
+    "max_abs_pp_vs_jc": 6.52,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 6,
+   "code": "周六011",
+   "league": "西甲",
+   "match": "莱万特 vs 巴伦西亚",
+   "home": "莱万特",
+   "away": "巴伦西亚",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05975,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.10429,
+     "lh": 4.5,
+     "la": 3.895
+    },
+    {
+     "h": -2,
+     "rmse": 0.06709,
+     "lh": 2.119,
+     "la": 1.787
+    },
+    {
+     "h": -1,
+     "rmse": 0.00734,
+     "lh": 1.113,
+     "la": 1.075
+    },
+    {
+     "h": 1,
+     "rmse": 0.18776,
+     "lh": 2.655,
+     "la": 4.0
+    },
+    {
+     "h": 2,
+     "rmse": 0.24949,
+     "lh": 2.1,
+     "la": 4.0
+    }
+   ],
+   "shin_fair_1x2": [
+    0.37277,
+    0.28884,
+    0.33839
+   ],
+   "shin_fair_hcap": [
+    0.14543,
+    0.20741,
+    0.64716
+   ],
+   "fit_rmse": 0.00734,
+   "n_constraints": 2,
+   "lambda_home": 1.113,
+   "lambda_away": 1.075,
+   "mu_home": 1.113,
+   "mu_away": 1.075,
+   "mu_total": 2.189,
+   "mu_ratio": 1.035,
+   "totals_pct": {
+    "0": 11.2,
+    "1": 24.53,
+    "2": 26.84,
+    "3": 19.58,
+    "4": 10.72,
+    "5": 4.69,
+    "6": 1.71,
+    "7": 0.54,
+    "8": 0.15,
+    "9+": 0.04
+   },
+   "key_bins_pct": {
+    "0": 11.2,
+    "1": 24.53,
+    "2": 26.84,
+    "3": 19.58,
+    "4": 10.72,
+    "5": 4.69,
+    ">=7": 0.73
+   },
+   "sum_ge3_pct": 37.43,
+   "sum_ge4_pct": 17.85,
+   "sum_ge5_pct": 7.13,
+   "sum_ge7_pct": 0.73,
+   "p_zero_goals_pct": 11.2,
+   "sum_le1_pct": 35.73,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.84,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 51.37,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 46.42,
+   "confidence": "✅",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 11.2,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 24.53,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.84,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 19.58,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 17.85,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "西甲",
+    "baseline_n": 175,
+    "baseline_mean": 3.063,
+    "delta_mu_total": -0.874,
+    "status": "外部实测基准（2026-27 赛季 n=175，≥30）",
+    "note": "本场估计 2.189，平台赛果池西甲 2026-27 赛季场均 3.063（n=175，差 -0.874）；多季全量均值 2.601（n=2074），最近 100 场 3.120。本赛季西甲平台实赛进球显著高于多季均值，对照以赛季窗口为主。",
+    "source": "平台 /api/matches?league_id=120 finished 全量翻页实测（本次复核）",
+    "alt_windows": {
+     "multi_season": {
+      "n": 2074,
+      "mean": 2.601,
+      "window": "2020-09-12 ~ 2026-12-22（平台赛果池多季全量）"
+     },
+     "recent_100": {
+      "n": 100,
+      "mean": 3.12,
+      "window": "最近 100 场（2026-10-12 ~ 2026-12-22）"
+     },
+     "recent_200": {
+      "n": 200,
+      "mean": 3.02
+     }
+    },
+    "batch_league_internal_mean": 3.012
+   },
+   "model_1x2_pct": [
+    36.35,
+    29.21,
+    34.44
+   ],
+   "model_hcap_pct": [
+    14.76,
+    21.59,
+    63.65
+   ],
+   "external_check": {
+    "platform_match": "莱万特 vs 瓦伦西亚",
+    "platform_match_id": 26148581,
+    "n_odds_records_in_snapshot": 28,
+    "n_companies_in_snapshot": 6,
+    "eu_latest_fair": [
+     0.36006,
+     0.29025,
+     0.34969
+    ],
+    "jc_fair_1x2": [
+     0.37277,
+     0.28884,
+     0.33839
+    ],
+    "max_abs_pp_vs_jc": 1.27,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 7,
+   "code": "周六012",
+   "league": "法甲",
+   "match": "布雷斯特 vs 马赛",
+   "home": "布雷斯特",
+   "away": "马赛",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "hcap_agree": true,
+   "hcap_gap": 0.0517,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.29513,
+     "lh": 4.5,
+     "la": 2.03
+    },
+    {
+     "h": -2,
+     "rmse": 0.23459,
+     "lh": 4.5,
+     "la": 2.661
+    },
+    {
+     "h": -1,
+     "rmse": 0.17566,
+     "lh": 4.5,
+     "la": 3.221
+    },
+    {
+     "h": 1,
+     "rmse": 0.00874,
+     "lh": 1.256,
+     "la": 1.361
+    },
+    {
+     "h": 2,
+     "rmse": 0.06044,
+     "lh": 2.166,
+     "la": 2.602
+    }
+   ],
+   "shin_fair_1x2": [
+    0.33675,
+    0.25941,
+    0.40384
+   ],
+   "shin_fair_hcap": [
+    0.61957,
+    0.20177,
+    0.17866
+   ],
+   "fit_rmse": 0.00874,
+   "n_constraints": 2,
+   "lambda_home": 1.256,
+   "lambda_away": 1.361,
+   "mu_home": 1.256,
+   "mu_away": 1.361,
+   "mu_total": 2.617,
+   "mu_ratio": 0.923,
+   "totals_pct": {
+    "0": 7.3,
+    "1": 19.11,
+    "2": 25.0,
+    "3": 21.81,
+    "4": 14.27,
+    "5": 7.47,
+    "6": 3.26,
+    "7": 1.22,
+    "8": 0.4,
+    "9+": 0.15
+   },
+   "key_bins_pct": {
+    "0": 7.3,
+    "1": 19.11,
+    "2": 25.0,
+    "3": 21.81,
+    "4": 14.27,
+    "5": 7.47,
+    ">=7": 1.77
+   },
+   "sum_ge3_pct": 48.59,
+   "sum_ge4_pct": 26.78,
+   "sum_ge5_pct": 12.5,
+   "sum_ge7_pct": 1.77,
+   "p_zero_goals_pct": 7.3,
+   "sum_le1_pct": 26.4,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 25.0,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 46.82,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 44.11,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 7.3,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 19.11,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 25.0,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 21.81,
+     "标注": "⚠️",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 26.78,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "法甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.617，本批法甲指数隐含均值 2.685（差 -0.068）；无外部基准",
+    "source": "平台近期已完赛窗口无法甲样本；无外部基准",
+    "batch_league_internal_mean": 2.685
+   },
+   "model_1x2_pct": [
+    34.42,
+    26.25,
+    39.33
+   ],
+   "model_hcap_pct": [
+    60.67,
+    21.23,
+    18.1
+   ],
+   "external_check": {
+    "platform_match": "布雷斯特 vs 马赛",
+    "platform_match_id": 26148583,
+    "n_odds_records_in_snapshot": 44,
+    "n_companies_in_snapshot": 26,
+    "eu_latest_fair": [
+     0.35481,
+     0.25668,
+     0.38851
+    ],
+    "jc_fair_1x2": [
+     0.33675,
+     0.25941,
+     0.40384
+    ],
+    "max_abs_pp_vs_jc": 1.81,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 8,
+   "code": "周六013",
+   "league": "意甲",
+   "match": "罗马 vs 弗洛西诺内",
+   "home": "罗马",
+   "away": "弗洛西诺内",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.03976,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.09971,
+     "lh": 4.5,
+     "la": 1.456
+    },
+    {
+     "h": -2,
+     "rmse": 0.04694,
+     "lh": 4.5,
+     "la": 2.155
+    },
+    {
+     "h": -1,
+     "rmse": 0.00718,
+     "lh": 2.645,
+     "la": 1.219
+    },
+    {
+     "h": 1,
+     "rmse": 0.14308,
+     "lh": 4.5,
+     "la": 3.67
+    },
+    {
+     "h": 2,
+     "rmse": 0.19304,
+     "lh": 4.5,
+     "la": 3.941
+    }
+   ],
+   "shin_fair_1x2": [
+    0.68827,
+    0.1577,
+    0.15403
+   ],
+   "shin_fair_hcap": [
+    0.46213,
+    0.20823,
+    0.32964
+   ],
+   "fit_rmse": 0.00718,
+   "n_constraints": 2,
+   "lambda_home": 2.645,
+   "lambda_away": 1.219,
+   "mu_home": 2.634,
+   "mu_away": 1.219,
+   "mu_total": 3.852,
+   "mu_ratio": 2.17,
+   "totals_pct": {
+    "0": 2.1,
+    "1": 8.13,
+    "2": 15.7,
+    "3": 20.21,
+    "4": 19.52,
+    "5": 15.08,
+    "6": 9.71,
+    "7": 5.36,
+    "8": 2.59,
+    "9+": 1.59
+   },
+   "key_bins_pct": {
+    "0": 2.1,
+    "1": 8.13,
+    "2": 15.7,
+    "3": 20.21,
+    "4": 19.52,
+    "5": 15.08,
+    ">=7": 9.54
+   },
+   "sum_ge3_pct": 74.08,
+   "sum_ge4_pct": 53.86,
+   "sum_ge5_pct": 34.34,
+   "sum_ge7_pct": 9.54,
+   "p_zero_goals_pct": 2.1,
+   "sum_le1_pct": 10.23,
+   "single_most_likely_goals": 3,
+   "single_most_likely_goals_pct": 20.21,
+   "most_likely_range": "3-4球",
+   "most_likely_range_pct": 39.74,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 35.91,
+   "confidence": "🔴",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 2.1,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 8.13,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 15.7,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "3球",
+     "概率%": 20.21,
+     "标注": "⚠️",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 53.86,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "意甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 3.852，本批意甲指数隐含均值 2.693（差 +1.159）；无外部基准",
+    "source": "平台近期已完赛窗口无意甲样本；无外部基准",
+    "batch_league_internal_mean": 2.693
+   },
+   "model_1x2_pct": [
+    67.75,
+    16.75,
+    15.5
+   ],
+   "model_hcap_pct": [
+    46.89,
+    20.87,
+    32.25
+   ],
+   "external_check": {
+    "platform_match": "罗马 vs 弗罗西诺内",
+    "platform_match_id": 26148610,
+    "n_odds_records_in_snapshot": 14,
+    "n_companies_in_snapshot": 4,
+    "eu_latest_fair": [
+     0.67087,
+     0.16231,
+     0.16682
+    ],
+    "jc_fair_1x2": [
+     0.68827,
+     0.1577,
+     0.15403
+    ],
+    "max_abs_pp_vs_jc": 1.74,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 9,
+   "code": "周六015",
+   "league": "西甲",
+   "match": "皇家社会 vs 奥萨苏纳",
+   "home": "皇家社会",
+   "away": "奥萨苏纳",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05231,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.10425,
+     "lh": 4.5,
+     "la": 2.045
+    },
+    {
+     "h": -2,
+     "rmse": 0.06032,
+     "lh": 3.491,
+     "la": 1.785
+    },
+    {
+     "h": -1,
+     "rmse": 0.00801,
+     "lh": 1.907,
+     "la": 0.908
+    },
+    {
+     "h": 1,
+     "rmse": 0.17069,
+     "lh": 4.259,
+     "la": 4.0
+    },
+    {
+     "h": 2,
+     "rmse": 0.22545,
+     "lh": 3.959,
+     "la": 4.0
+    }
+   ],
+   "shin_fair_1x2": [
+    0.61957,
+    0.20762,
+    0.17281
+   ],
+   "shin_fair_hcap": [
+    0.35316,
+    0.24682,
+    0.40002
+   ],
+   "fit_rmse": 0.00801,
+   "n_constraints": 2,
+   "lambda_home": 1.907,
+   "lambda_away": 0.908,
+   "mu_home": 1.905,
+   "mu_away": 0.908,
+   "mu_total": 2.814,
+   "mu_ratio": 2.099,
+   "totals_pct": {
+    "0": 5.99,
+    "1": 16.87,
+    "2": 23.74,
+    "3": 22.28,
+    "4": 15.68,
+    "5": 8.83,
+    "6": 4.14,
+    "7": 1.67,
+    "8": 0.59,
+    "9+": 0.24
+   },
+   "key_bins_pct": {
+    "0": 5.99,
+    "1": 16.87,
+    "2": 23.74,
+    "3": 22.28,
+    "4": 15.68,
+    "5": 8.83,
+    ">=7": 2.49
+   },
+   "sum_ge3_pct": 53.4,
+   "sum_ge4_pct": 31.13,
+   "sum_ge5_pct": 15.45,
+   "sum_ge7_pct": 2.49,
+   "p_zero_goals_pct": 5.99,
+   "sum_le1_pct": 22.86,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 23.74,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 46.01,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 40.6,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 5.99,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 16.87,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 23.74,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 22.28,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 31.13,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "西甲",
+    "baseline_n": 175,
+    "baseline_mean": 3.063,
+    "delta_mu_total": -0.249,
+    "status": "外部实测基准（2026-27 赛季 n=175，≥30）",
+    "note": "本场估计 2.814，平台赛果池西甲 2026-27 赛季场均 3.063（n=175，差 -0.249）；多季全量均值 2.601（n=2074），最近 100 场 3.120。本赛季西甲平台实赛进球显著高于多季均值，对照以赛季窗口为主。",
+    "source": "平台 /api/matches?league_id=120 finished 全量翻页实测（本次复核）",
+    "alt_windows": {
+     "multi_season": {
+      "n": 2074,
+      "mean": 2.601,
+      "window": "2020-09-12 ~ 2026-12-22（平台赛果池多季全量）"
+     },
+     "recent_100": {
+      "n": 100,
+      "mean": 3.12,
+      "window": "最近 100 场（2026-10-12 ~ 2026-12-22）"
+     },
+     "recent_200": {
+      "n": 200,
+      "mean": 3.02
+     }
+    },
+    "batch_league_internal_mean": 3.012
+   },
+   "model_1x2_pct": [
+    60.78,
+    21.83,
+    17.4
+   ],
+   "model_hcap_pct": [
+    36.16,
+    24.62,
+    39.22
+   ],
+   "external_check": {
+    "platform_match": "皇家社会 vs 奥萨苏纳",
+    "platform_match_id": 26148614,
+    "n_odds_records_in_snapshot": 51,
+    "n_companies_in_snapshot": 25,
+    "eu_latest_fair": [
+     0.57768,
+     0.22867,
+     0.19365
+    ],
+    "jc_fair_1x2": [
+     0.61957,
+     0.20762,
+     0.17281
+    ],
+    "max_abs_pp_vs_jc": 4.19,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 10,
+   "code": "周六016",
+   "league": "意甲",
+   "match": "蒙扎 vs AC米兰",
+   "home": "蒙扎",
+   "away": "AC米兰",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05002,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.28454,
+     "lh": 4.5,
+     "la": 4.0
+    },
+    {
+     "h": -2,
+     "rmse": 0.2323,
+     "lh": 4.5,
+     "la": 4.0
+    },
+    {
+     "h": -1,
+     "rmse": 0.17758,
+     "lh": 4.039,
+     "la": 4.0
+    },
+    {
+     "h": 1,
+     "rmse": 0.01017,
+     "lh": 0.931,
+     "la": 1.769
+    },
+    {
+     "h": 2,
+     "rmse": 0.06019,
+     "lh": 1.763,
+     "la": 3.231
+    }
+   ],
+   "shin_fair_1x2": [
+    0.19006,
+    0.22384,
+    0.5861
+   ],
+   "shin_fair_hcap": [
+    0.44241,
+    0.24248,
+    0.3151
+   ],
+   "fit_rmse": 0.01017,
+   "n_constraints": 2,
+   "lambda_home": 0.931,
+   "lambda_away": 1.769,
+   "mu_home": 0.931,
+   "mu_away": 1.768,
+   "mu_total": 2.699,
+   "mu_ratio": 0.526,
+   "totals_pct": {
+    "0": 6.72,
+    "1": 18.15,
+    "2": 24.5,
+    "3": 22.05,
+    "4": 14.88,
+    "5": 8.03,
+    "6": 3.61,
+    "7": 1.39,
+    "8": 0.47,
+    "9+": 0.18
+   },
+   "key_bins_pct": {
+    "0": 6.72,
+    "1": 18.15,
+    "2": 24.5,
+    "3": 22.05,
+    "4": 14.88,
+    "5": 8.03,
+    ">=7": 2.05
+   },
+   "sum_ge3_pct": 50.62,
+   "sum_ge4_pct": 28.57,
+   "sum_ge5_pct": 13.69,
+   "sum_ge7_pct": 2.05,
+   "p_zero_goals_pct": 6.72,
+   "sum_le1_pct": 24.88,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 24.5,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 46.55,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 42.65,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 6.72,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 18.15,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 24.5,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 22.05,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 28.57,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "意甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.699，本批意甲指数隐含均值 2.693（差 +0.006）；无外部基准",
+    "source": "平台近期已完赛窗口无意甲样本；无外部基准",
+    "batch_league_internal_mean": 2.693
+   },
+   "model_1x2_pct": [
+    19.61,
+    23.28,
+    57.12
+   ],
+   "model_hcap_pct": [
+    42.88,
+    24.77,
+    32.35
+   ],
+   "external_check": {
+    "platform_match": "蒙扎 vs AC米兰",
+    "platform_match_id": 26148632,
+    "n_odds_records_in_snapshot": 64,
+    "n_companies_in_snapshot": 27,
+    "eu_latest_fair": [
+     0.20416,
+     0.24445,
+     0.55139
+    ],
+    "jc_fair_1x2": [
+     0.19006,
+     0.22384,
+     0.5861
+    ],
+    "max_abs_pp_vs_jc": 3.47,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 11,
+   "code": "周六017",
+   "league": "西甲",
+   "match": "西班牙人 vs 巴塞罗那",
+   "home": "西班牙人",
+   "away": "巴塞罗那",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 单约束欠定（仅让球行） + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "单约束欠定（不让球未开售，仅让+2 一行拟合，观察级）",
+   "dual_line": false,
+   "hcap_marked": 2,
+   "hcap_chosen": 2,
+   "hcap_agree": null,
+   "hcap_gap": null,
+   "hcap_trials": [
+    {
+     "h": 2,
+     "rmse": 0.0,
+     "lh": 1.033,
+     "la": 3.46
+    }
+   ],
+   "shin_fair_1x2": null,
+   "shin_fair_hcap": [
+    0.34381,
+    0.19408,
+    0.46211
+   ],
+   "fit_rmse": 0.0,
+   "n_constraints": 1,
+   "lambda_home": 1.033,
+   "lambda_away": 3.46,
+   "mu_home": 1.033,
+   "mu_away": 3.404,
+   "mu_total": 4.437,
+   "mu_ratio": 0.299,
+   "totals_pct": {
+    "0": 1.13,
+    "1": 5.08,
+    "2": 11.4,
+    "3": 17.07,
+    "4": 19.17,
+    "5": 17.23,
+    "6": 12.9,
+    "7": 8.28,
+    "8": 4.65,
+    "9+": 3.1
+   },
+   "key_bins_pct": {
+    "0": 1.13,
+    "1": 5.08,
+    "2": 11.4,
+    "3": 17.07,
+    "4": 19.17,
+    "5": 17.23,
+    ">=7": 16.02
+   },
+   "sum_ge3_pct": 82.39,
+   "sum_ge4_pct": 65.32,
+   "sum_ge5_pct": 46.15,
+   "sum_ge7_pct": 16.02,
+   "p_zero_goals_pct": 1.13,
+   "sum_le1_pct": 6.21,
+   "single_most_likely_goals": 4,
+   "single_most_likely_goals_pct": 19.17,
+   "most_likely_range": "4-5球",
+   "most_likely_range_pct": 36.4,
+   "runner_up_range": "3-4球",
+   "runner_up_range_pct": 36.24,
+   "confidence": "🔴",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 1.13,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 5.08,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 11.4,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "3球",
+     "概率%": 17.07,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 65.32,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "西甲",
+    "baseline_n": 175,
+    "baseline_mean": 3.063,
+    "delta_mu_total": 1.374,
+    "status": "外部实测基准（2026-27 赛季 n=175，≥30）",
+    "note": "本场估计 4.437，平台赛果池西甲 2026-27 赛季场均 3.063（n=175，差 +1.374）；多季全量均值 2.601（n=2074），最近 100 场 3.120。本赛季西甲平台实赛进球显著高于多季均值，对照以赛季窗口为主。",
+    "source": "平台 /api/matches?league_id=120 finished 全量翻页实测（本次复核）",
+    "alt_windows": {
+     "multi_season": {
+      "n": 2074,
+      "mean": 2.601,
+      "window": "2020-09-12 ~ 2026-12-22（平台赛果池多季全量）"
+     },
+     "recent_100": {
+      "n": 100,
+      "mean": 3.12,
+      "window": "最近 100 场（2026-10-12 ~ 2026-12-22）"
+     },
+     "recent_200": {
+      "n": 200,
+      "mean": 3.02
+     }
+    },
+    "batch_league_internal_mean": 3.012
+   },
+   "model_1x2_pct": [
+    7.27,
+    10.57,
+    82.16
+   ],
+   "model_hcap_pct": [
+    34.38,
+    19.41,
+    46.21
+   ],
+   "external_check": {
+    "platform_match": "西班牙人 vs 巴塞罗那",
+    "platform_match_id": 26148637,
+    "n_odds_records_in_snapshot": 51,
+    "n_companies_in_snapshot": 23,
+    "eu_latest_fair": [
+     0.07132,
+     0.10806,
+     0.82062
+    ],
+    "jc_fair_1x2": null,
+    "max_abs_pp_vs_jc": null,
+    "direction_agree": null,
+    "n_platform_predictions": 1,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 12,
+   "code": "周六018",
+   "league": "法甲",
+   "match": "图卢兹 vs 昂热",
+   "home": "图卢兹",
+   "away": "昂热",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.0413,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.09454,
+     "lh": 4.5,
+     "la": 1.307
+    },
+    {
+     "h": -2,
+     "rmse": 0.05064,
+     "lh": 3.981,
+     "la": 1.619
+    },
+    {
+     "h": -1,
+     "rmse": 0.00934,
+     "lh": 2.251,
+     "la": 0.795
+    },
+    {
+     "h": 1,
+     "rmse": 0.15685,
+     "lh": 4.5,
+     "la": 3.493
+    },
+    {
+     "h": 2,
+     "rmse": 0.20463,
+     "lh": 4.5,
+     "la": 3.706
+    }
+   ],
+   "shin_fair_1x2": [
+    0.71574,
+    0.1755,
+    0.10876
+   ],
+   "shin_fair_hcap": [
+    0.46209,
+    0.22769,
+    0.31022
+   ],
+   "fit_rmse": 0.00934,
+   "n_constraints": 2,
+   "lambda_home": 2.251,
+   "lambda_away": 0.795,
+   "mu_home": 2.247,
+   "mu_away": 0.795,
+   "mu_total": 3.042,
+   "mu_ratio": 2.831,
+   "totals_pct": {
+    "0": 4.76,
+    "1": 14.49,
+    "2": 22.07,
+    "3": 22.41,
+    "4": 17.06,
+    "5": 10.4,
+    "6": 5.28,
+    "7": 2.3,
+    "8": 0.87,
+    "9+": 0.36
+   },
+   "key_bins_pct": {
+    "0": 4.76,
+    "1": 14.49,
+    "2": 22.07,
+    "3": 22.41,
+    "4": 17.06,
+    "5": 10.4,
+    ">=7": 3.53
+   },
+   "sum_ge3_pct": 58.68,
+   "sum_ge4_pct": 36.27,
+   "sum_ge5_pct": 19.21,
+   "sum_ge7_pct": 3.53,
+   "p_zero_goals_pct": 4.76,
+   "sum_le1_pct": 19.25,
+   "single_most_likely_goals": 3,
+   "single_most_likely_goals_pct": 22.41,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 44.48,
+   "runner_up_range": "3-4球",
+   "runner_up_range_pct": 39.47,
+   "confidence": "🔴",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 4.76,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 14.49,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 22.07,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 22.41,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 36.27,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "法甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 3.042，本批法甲指数隐含均值 2.685（差 +0.357）；无外部基准",
+    "source": "平台近期已完赛窗口无法甲样本；无外部基准",
+    "batch_league_internal_mean": 2.685
+   },
+   "model_1x2_pct": [
+    70.36,
+    17.93,
+    11.71
+   ],
+   "model_hcap_pct": [
+    46.74,
+    23.62,
+    29.64
+   ],
+   "external_check": {
+    "platform_match": "图卢兹 vs 昂热",
+    "platform_match_id": 26148635,
+    "n_odds_records_in_snapshot": 44,
+    "n_companies_in_snapshot": 25,
+    "eu_latest_fair": [
+     0.65132,
+     0.20613,
+     0.14255
+    ],
+    "jc_fair_1x2": [
+     0.71574,
+     0.1755,
+     0.10876
+    ],
+    "max_abs_pp_vs_jc": 6.44,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 13,
+   "code": "周六019",
+   "league": "法甲",
+   "match": "特鲁瓦 vs 雷恩",
+   "home": "特鲁瓦",
+   "away": "雷恩",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05196,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.28729,
+     "lh": 4.5,
+     "la": 3.238
+    },
+    {
+     "h": -2,
+     "rmse": 0.22937,
+     "lh": 4.5,
+     "la": 3.49
+    },
+    {
+     "h": -1,
+     "rmse": 0.1714,
+     "lh": 4.5,
+     "la": 3.95
+    },
+    {
+     "h": 1,
+     "rmse": 0.00777,
+     "lh": 1.185,
+     "la": 1.73
+    },
+    {
+     "h": 2,
+     "rmse": 0.05973,
+     "lh": 2.208,
+     "la": 3.272
+    }
+   ],
+   "shin_fair_1x2": [
+    0.25644,
+    0.23109,
+    0.51247
+   ],
+   "shin_fair_hcap": [
+    0.50947,
+    0.22413,
+    0.2664
+   ],
+   "fit_rmse": 0.00777,
+   "n_constraints": 2,
+   "lambda_home": 1.185,
+   "lambda_away": 1.73,
+   "mu_home": 1.185,
+   "mu_away": 1.729,
+   "mu_total": 2.914,
+   "mu_ratio": 0.685,
+   "totals_pct": {
+    "0": 5.42,
+    "1": 15.81,
+    "2": 23.03,
+    "3": 22.38,
+    "4": 16.31,
+    "5": 9.51,
+    "6": 4.62,
+    "7": 1.92,
+    "8": 0.7,
+    "9+": 0.31
+   },
+   "key_bins_pct": {
+    "0": 5.42,
+    "1": 15.81,
+    "2": 23.03,
+    "3": 22.38,
+    "4": 16.31,
+    "5": 9.51,
+    ">=7": 2.93
+   },
+   "sum_ge3_pct": 55.74,
+   "sum_ge4_pct": 33.36,
+   "sum_ge5_pct": 17.05,
+   "sum_ge7_pct": 2.93,
+   "p_zero_goals_pct": 5.42,
+   "sum_le1_pct": 21.23,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 23.03,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 45.41,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 38.84,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 5.42,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 15.81,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 23.03,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 22.38,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 33.36,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "法甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.914，本批法甲指数隐含均值 2.685（差 +0.229）；无外部基准",
+    "source": "平台近期已完赛窗口无法甲样本；无外部基准",
+    "batch_league_internal_mean": 2.685
+   },
+   "model_1x2_pct": [
+    26.16,
+    23.71,
+    50.13
+   ],
+   "model_hcap_pct": [
+    49.87,
+    22.9,
+    27.23
+   ],
+   "external_check": {
+    "platform_match": "特鲁瓦 vs 雷恩",
+    "platform_match_id": 26148636,
+    "n_odds_records_in_snapshot": 39,
+    "n_companies_in_snapshot": 25,
+    "eu_latest_fair": [
+     0.27018,
+     0.233,
+     0.49682
+    ],
+    "jc_fair_1x2": [
+     0.25644,
+     0.23109,
+     0.51247
+    ],
+    "max_abs_pp_vs_jc": 1.57,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 14,
+   "code": "周六020",
+   "league": "法甲",
+   "match": "洛里昂 vs 欧塞尔",
+   "home": "洛里昂",
+   "away": "欧塞尔",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.0664,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.11365,
+     "lh": 4.5,
+     "la": 2.368
+    },
+    {
+     "h": -2,
+     "rmse": 0.07325,
+     "lh": 2.72,
+     "la": 1.326
+    },
+    {
+     "h": -1,
+     "rmse": 0.00685,
+     "lh": 1.478,
+     "la": 0.68
+    },
+    {
+     "h": 1,
+     "rmse": 0.19393,
+     "lh": 3.93,
+     "la": 4.0
+    },
+    {
+     "h": 2,
+     "rmse": 0.24989,
+     "lh": 3.597,
+     "la": 4.0
+    }
+   ],
+   "shin_fair_1x2": [
+    0.57425,
+    0.25875,
+    0.16699
+   ],
+   "shin_fair_hcap": [
+    0.28647,
+    0.26851,
+    0.44502
+   ],
+   "fit_rmse": 0.00685,
+   "n_constraints": 2,
+   "lambda_home": 1.478,
+   "lambda_away": 0.68,
+   "mu_home": 1.477,
+   "mu_away": 0.68,
+   "mu_total": 2.157,
+   "mu_ratio": 2.174,
+   "totals_pct": {
+    "0": 11.56,
+    "1": 24.95,
+    "2": 26.91,
+    "3": 19.35,
+    "4": 10.44,
+    "5": 4.5,
+    "6": 1.62,
+    "7": 0.5,
+    "8": 0.13,
+    "9+": 0.04
+   },
+   "key_bins_pct": {
+    "0": 11.56,
+    "1": 24.95,
+    "2": 26.91,
+    "3": 19.35,
+    "4": 10.44,
+    "5": 4.5,
+    ">=7": 0.67
+   },
+   "sum_ge3_pct": 36.58,
+   "sum_ge4_pct": 17.23,
+   "sum_ge5_pct": 6.79,
+   "sum_ge7_pct": 0.67,
+   "p_zero_goals_pct": 11.56,
+   "sum_le1_pct": 36.51,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 26.91,
+   "most_likely_range": "1-2球",
+   "most_likely_range_pct": 51.86,
+   "runner_up_range": "2-3球",
+   "runner_up_range_pct": 46.26,
+   "confidence": "✅",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 11.56,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 24.95,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "2球",
+     "概率%": 26.91,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 19.35,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 17.23,
+     "标注": "⚠️",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "法甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.157，本批法甲指数隐含均值 2.685（差 -0.528）；无外部基准",
+    "source": "平台近期已完赛窗口无法甲样本；无外部基准",
+    "batch_league_internal_mean": 2.685
+   },
+   "model_1x2_pct": [
+    56.43,
+    26.44,
+    17.13
+   ],
+   "model_hcap_pct": [
+    29.2,
+    27.23,
+    43.57
+   ],
+   "external_check": {
+    "platform_match": "洛里昂 vs 欧塞尔",
+    "platform_match_id": 26148633,
+    "n_odds_records_in_snapshot": 49,
+    "n_companies_in_snapshot": 28,
+    "eu_latest_fair": [
+     0.60841,
+     0.23908,
+     0.15251
+    ],
+    "jc_fair_1x2": [
+     0.57425,
+     0.25875,
+     0.16699
+    ],
+    "max_abs_pp_vs_jc": 3.42,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 15,
+   "code": "周六021",
+   "league": "法甲",
+   "match": "摩纳哥 vs 尼斯",
+   "home": "摩纳哥",
+   "away": "尼斯",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.05459,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.10464,
+     "lh": 4.5,
+     "la": 2.73
+    },
+    {
+     "h": -2,
+     "rmse": 0.06263,
+     "lh": 3.094,
+     "la": 1.943
+    },
+    {
+     "h": -1,
+     "rmse": 0.00804,
+     "lh": 1.654,
+     "la": 1.041
+    },
+    {
+     "h": 1,
+     "rmse": 0.17785,
+     "lh": 3.597,
+     "la": 4.0
+    },
+    {
+     "h": 2,
+     "rmse": 0.23755,
+     "lh": 3.208,
+     "la": 4.0
+    }
+   ],
+   "shin_fair_1x2": [
+    0.52834,
+    0.23845,
+    0.23321
+   ],
+   "shin_fair_hcap": [
+    0.27095,
+    0.23466,
+    0.49439
+   ],
+   "fit_rmse": 0.00804,
+   "n_constraints": 2,
+   "lambda_home": 1.654,
+   "lambda_away": 1.041,
+   "mu_home": 1.654,
+   "mu_away": 1.041,
+   "mu_total": 2.695,
+   "mu_ratio": 1.588,
+   "totals_pct": {
+    "0": 6.75,
+    "1": 18.2,
+    "2": 24.53,
+    "3": 22.04,
+    "4": 14.85,
+    "5": 8.01,
+    "6": 3.6,
+    "7": 1.38,
+    "8": 0.47,
+    "9+": 0.18
+   },
+   "key_bins_pct": {
+    "0": 6.75,
+    "1": 18.2,
+    "2": 24.53,
+    "3": 22.04,
+    "4": 14.85,
+    "5": 8.01,
+    ">=7": 2.03
+   },
+   "sum_ge3_pct": 50.52,
+   "sum_ge4_pct": 28.49,
+   "sum_ge5_pct": 13.64,
+   "sum_ge7_pct": 2.03,
+   "p_zero_goals_pct": 6.75,
+   "sum_le1_pct": 24.95,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 24.53,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 46.56,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 42.72,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 6.75,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 18.2,
+     "标注": "⚠️",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 24.53,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 22.04,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 28.49,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "法甲",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.695，本批法甲指数隐含均值 2.685（差 +0.010）；无外部基准",
+    "source": "平台近期已完赛窗口无法甲样本；无外部基准",
+    "batch_league_internal_mean": 2.685
+   },
+   "model_1x2_pct": [
+    51.68,
+    24.46,
+    23.86
+   ],
+   "model_hcap_pct": [
+    27.7,
+    23.98,
+    48.32
+   ],
+   "external_check": {
+    "platform_match": "摩纳哥 vs 尼斯",
+    "platform_match_id": 26148634,
+    "n_odds_records_in_snapshot": 46,
+    "n_companies_in_snapshot": 25,
+    "eu_latest_fair": [
+     0.47044,
+     0.25963,
+     0.26993
+    ],
+    "jc_fair_1x2": [
+     0.52834,
+     0.23845,
+     0.23321
+    ],
+    "max_abs_pp_vs_jc": 5.79,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  },
+  {
+   "no": 16,
+   "code": "周六022",
+   "league": "葡超",
+   "match": "葡萄牙体育 vs 圣克拉拉",
+   "home": "葡萄牙体育",
+   "away": "圣克拉拉",
+   "deadline": "22:50",
+   "model_spec": "Shin去水 + 双盘口联合约束 + 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8，矩阵实际计算）",
+   "identifiability": "双约束（竞彩不让球+让球）",
+   "dual_line": true,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "hcap_agree": true,
+   "hcap_gap": 0.03794,
+   "hcap_trials": [
+    {
+     "h": -3,
+     "rmse": 0.08524,
+     "lh": 4.5,
+     "la": 0.836
+    },
+    {
+     "h": -2,
+     "rmse": 0.04719,
+     "lh": 3.9,
+     "la": 1.18
+    },
+    {
+     "h": -1,
+     "rmse": 0.00925,
+     "lh": 2.301,
+     "la": 0.567
+    },
+    {
+     "h": 1,
+     "rmse": 0.15179,
+     "lh": 4.5,
+     "la": 3.04
+    },
+    {
+     "h": 2,
+     "rmse": 0.1945,
+     "lh": 4.5,
+     "la": 3.139
+    }
+   ],
+   "shin_fair_1x2": [
+    0.77947,
+    0.15098,
+    0.06955
+   ],
+   "shin_fair_hcap": [
+    0.52216,
+    0.23128,
+    0.24657
+   ],
+   "fit_rmse": 0.00925,
+   "n_constraints": 2,
+   "lambda_home": 2.301,
+   "lambda_away": 0.567,
+   "mu_home": 2.297,
+   "mu_away": 0.567,
+   "mu_total": 2.864,
+   "mu_ratio": 4.057,
+   "totals_pct": {
+    "0": 5.68,
+    "1": 16.3,
+    "2": 23.38,
+    "3": 22.35,
+    "4": 16.03,
+    "5": 9.2,
+    "6": 4.4,
+    "7": 1.8,
+    "8": 0.65,
+    "9+": 0.22
+   },
+   "key_bins_pct": {
+    "0": 5.68,
+    "1": 16.3,
+    "2": 23.38,
+    "3": 22.35,
+    "4": 16.03,
+    "5": 9.2,
+    ">=7": 2.67
+   },
+   "sum_ge3_pct": 54.64,
+   "sum_ge4_pct": 32.29,
+   "sum_ge5_pct": 16.26,
+   "sum_ge7_pct": 2.67,
+   "p_zero_goals_pct": 5.68,
+   "sum_le1_pct": 21.98,
+   "single_most_likely_goals": 2,
+   "single_most_likely_goals_pct": 23.38,
+   "most_likely_range": "2-3球",
+   "most_likely_range_pct": 45.73,
+   "runner_up_range": "1-2球",
+   "runner_up_range_pct": 39.68,
+   "confidence": "⚠️",
+   "role_distribution_table": [
+    {
+     "档位": "0球",
+     "概率%": 5.68,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "1球",
+     "概率%": 16.3,
+     "标注": "🔴",
+     "说明": "低于主区间档位"
+    },
+    {
+     "档位": "2球",
+     "概率%": 23.38,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "3球",
+     "概率%": 22.35,
+     "标注": "✅",
+     "说明": "最可能两档区间内"
+    },
+    {
+     "档位": "4+球",
+     "概率%": 32.29,
+     "标注": "✅",
+     "说明": "完整右尾 Σ(k≥4)，含 4/5/6/7+"
+    }
+   ],
+   "baseline_comparison": {
+    "baseline_league": "葡超",
+    "baseline_n": 0,
+    "baseline_mean": null,
+    "delta_mu_total": null,
+    "status": "无外部实赛基准（观察级）",
+    "note": "本场估计 2.864，本批葡超指数隐含均值 2.864（差 +0.000）；无外部基准",
+    "source": "平台近期已完赛窗口无葡超样本；无外部基准",
+    "batch_league_internal_mean": 2.864
+   },
+   "model_1x2_pct": [
+    76.61,
+    15.9,
+    7.49
+   ],
+   "model_hcap_pct": [
+    52.92,
+    23.68,
+    23.39
+   ],
+   "external_check": {
+    "platform_match": "葡萄牙体育 vs 圣克拉拉",
+    "platform_match_id": 26148639,
+    "n_odds_records_in_snapshot": 2,
+    "n_companies_in_snapshot": 2,
+    "eu_latest_fair": [
+     0.70692,
+     0.18755,
+     0.10553
+    ],
+    "jc_fair_1x2": [
+     0.77947,
+     0.15098,
+     0.06955
+    ],
+    "max_abs_pp_vs_jc": 7.25,
+    "direction_agree": true,
+    "n_platform_predictions": 2,
+    "role": "外部平台数据仅作方向一致性检查，不参与本地 λ 拟合"
+   },
+   "recompute_vs_local": {
+    "max_abs_diff": 0.0,
+    "score_match": true,
+    "hcap_match": true,
+    "verdict": "完全一致（复算复现本地数字）"
+   }
+  }
+ ],
+ "unique_scores": [
+  {
+   "no": 1,
+   "code": "周六001",
+   "league": "澳超",
+   "match": "悉尼FC vs 布里斯班狮吼",
+   "unique_score": "1-0",
+   "unique_score_pct": 14.77,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 55.34,
+   "model_1x2_pct": {
+    "主胜": 55.34,
+    "平局": 25.49,
+    "客胜": 19.17
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 11.5,
+   "gap_to_same_cat_runner_pp": 3.27,
+   "global_mode": "1-0",
+   "global_mode_pct": 14.77,
+   "global_runner_up": "1-1",
+   "global_runner_up_pct": 11.79,
+   "gap_to_global_runner_pp": 2.98,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    29.28,
+    26.06,
+    44.66
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    29.39,
+    24.9,
+    45.71
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 2,
+   "code": "周六002",
+   "league": "意甲",
+   "match": "卡利亚里 vs 热那亚",
+   "unique_score": "1-0",
+   "unique_score_pct": 15.01,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 34.81,
+   "model_1x2_pct": {
+    "主胜": 34.81,
+    "平局": 32.56,
+    "客胜": 32.63
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 7.01,
+   "gap_to_same_cat_runner_pp": 7.99,
+   "global_mode": "0-0",
+   "global_mode_pct": 16.06,
+   "global_runner_up": "1-0",
+   "global_runner_up_pct": 15.01,
+   "gap_to_global_runner_pp": 1.05,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    12.6,
+    22.22,
+    65.19
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    11.8,
+    22.0,
+    66.2
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 3,
+   "code": "周六003",
+   "league": "西甲",
+   "match": "巴列卡诺 vs 马德里竞技",
+   "unique_score": "0-1",
+   "unique_score_pct": 13.17,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 60.43,
+   "model_1x2_pct": {
+    "主胜": 16.76,
+    "平局": 22.81,
+    "客胜": 60.43
+   },
+   "same_cat_runner_score": "0-2",
+   "same_cat_runner_pct": 11.79,
+   "gap_to_same_cat_runner_pp": 1.38,
+   "global_mode": "0-1",
+   "global_mode_pct": 13.17,
+   "global_runner_up": "0-2",
+   "global_runner_up_pct": 11.79,
+   "gap_to_global_runner_pp": 1.38,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": 1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    39.57,
+    25.5,
+    34.93
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    40.62,
+    25.53,
+    33.85
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 4,
+   "code": "周六004",
+   "league": "意甲",
+   "match": "佛罗伦萨 vs 拉齐奥",
+   "unique_score": "0-1",
+   "unique_score_pct": 9.55,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 48.54,
+   "model_1x2_pct": {
+    "主胜": 27.28,
+    "平局": 24.19,
+    "客胜": 48.54
+   },
+   "same_cat_runner_score": "1-2",
+   "same_cat_runner_pct": 9.5,
+   "gap_to_same_cat_runner_pp": 0.05,
+   "global_mode": "1-1",
+   "global_mode_pct": 11.38,
+   "global_runner_up": "0-1",
+   "global_runner_up_pct": 9.55,
+   "gap_to_global_runner_pp": 1.83,
+   "single_point_unstable": true,
+   "unstable_reason": "唯一比分与同类别次优仅差 0.05pp（<0.5pp）",
+   "hcap_line": 1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    51.46,
+    22.78,
+    25.76
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    52.53,
+    22.42,
+    25.06
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 5,
+   "code": "周六005",
+   "league": "意甲",
+   "match": "都灵 vs 威尼斯",
+   "unique_score": "1-0",
+   "unique_score_pct": 13.93,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 44.66,
+   "model_1x2_pct": {
+    "主胜": 44.66,
+    "平局": 28.33,
+    "客胜": 27.0
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 8.99,
+   "gap_to_same_cat_runner_pp": 4.94,
+   "global_mode": "1-0",
+   "global_mode_pct": 13.93,
+   "global_runner_up": "1-1",
+   "global_runner_up_pct": 13.03,
+   "gap_to_global_runner_pp": 0.9,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    20.45,
+    24.21,
+    55.34
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    19.41,
+    23.87,
+    56.72
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 6,
+   "code": "周六011",
+   "league": "西甲",
+   "match": "莱万特 vs 巴伦西亚",
+   "unique_score": "1-0",
+   "unique_score_pct": 12.48,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 36.35,
+   "model_1x2_pct": {
+    "主胜": 36.35,
+    "平局": 29.21,
+    "客胜": 34.44
+   },
+   "same_cat_runner_score": "2-1",
+   "same_cat_runner_pct": 7.47,
+   "gap_to_same_cat_runner_pp": 5.01,
+   "global_mode": "1-1",
+   "global_mode_pct": 13.42,
+   "global_runner_up": "1-0",
+   "global_runner_up_pct": 12.48,
+   "gap_to_global_runner_pp": 0.94,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    14.76,
+    21.59,
+    63.65
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    14.54,
+    20.74,
+    64.72
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 7,
+   "code": "周六012",
+   "league": "法甲",
+   "match": "布雷斯特 vs 马赛",
+   "unique_score": "0-1",
+   "unique_score_pct": 9.94,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 39.33,
+   "model_1x2_pct": {
+    "主胜": 34.42,
+    "平局": 26.25,
+    "客胜": 39.33
+   },
+   "same_cat_runner_score": "1-2",
+   "same_cat_runner_pct": 8.5,
+   "gap_to_same_cat_runner_pp": 1.44,
+   "global_mode": "1-1",
+   "global_mode_pct": 12.48,
+   "global_runner_up": "0-1",
+   "global_runner_up_pct": 9.94,
+   "gap_to_global_runner_pp": 2.54,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": 1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    60.67,
+    21.23,
+    18.1
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    61.96,
+    20.18,
+    17.87
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 8,
+   "code": "周六013",
+   "league": "意甲",
+   "match": "罗马 vs 弗洛西诺内",
+   "unique_score": "2-1",
+   "unique_score_pct": 8.96,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 67.75,
+   "model_1x2_pct": {
+    "主胜": 67.75,
+    "平局": 16.75,
+    "客胜": 15.5
+   },
+   "same_cat_runner_score": "3-1",
+   "same_cat_runner_pct": 7.9,
+   "gap_to_same_cat_runner_pp": 1.06,
+   "global_mode": "2-1",
+   "global_mode_pct": 8.96,
+   "global_runner_up": "3-1",
+   "global_runner_up_pct": 7.9,
+   "gap_to_global_runner_pp": 1.06,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    46.89,
+    20.87,
+    32.25
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    46.21,
+    20.82,
+    32.96
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 9,
+   "code": "周六015",
+   "league": "西甲",
+   "match": "皇家社会 vs 奥萨苏纳",
+   "unique_score": "1-0",
+   "unique_score_pct": 11.42,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 60.78,
+   "model_1x2_pct": {
+    "主胜": 60.78,
+    "平局": 21.83,
+    "客胜": 17.4
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 10.89,
+   "gap_to_same_cat_runner_pp": 0.53,
+   "global_mode": "1-0",
+   "global_mode_pct": 11.42,
+   "global_runner_up": "2-0",
+   "global_runner_up_pct": 10.89,
+   "gap_to_global_runner_pp": 0.53,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    36.16,
+    24.62,
+    39.22
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    35.32,
+    24.68,
+    40.0
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 10,
+   "code": "周六016",
+   "league": "意甲",
+   "match": "蒙扎 vs AC米兰",
+   "unique_score": "0-1",
+   "unique_score_pct": 11.89,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 57.12,
+   "model_1x2_pct": {
+    "主胜": 19.61,
+    "平局": 23.28,
+    "客胜": 57.12
+   },
+   "same_cat_runner_score": "0-2",
+   "same_cat_runner_pct": 10.52,
+   "gap_to_same_cat_runner_pp": 1.37,
+   "global_mode": "0-1",
+   "global_mode_pct": 11.89,
+   "global_runner_up": "1-1",
+   "global_runner_up_pct": 11.07,
+   "gap_to_global_runner_pp": 0.82,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": 1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    42.88,
+    24.77,
+    32.35
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    44.24,
+    24.25,
+    31.51
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 11,
+   "code": "周六017",
+   "league": "西甲",
+   "match": "西班牙人 vs 巴塞罗那",
+   "unique_score": "1-3",
+   "unique_score_pct": 8.05,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 82.16,
+   "model_1x2_pct": {
+    "主胜": 7.27,
+    "平局": 10.57,
+    "客胜": 82.16
+   },
+   "same_cat_runner_score": "0-3",
+   "same_cat_runner_pct": 7.8,
+   "gap_to_same_cat_runner_pp": 0.26,
+   "global_mode": "1-3",
+   "global_mode_pct": 8.05,
+   "global_runner_up": "0-3",
+   "global_runner_up_pct": 7.8,
+   "gap_to_global_runner_pp": 0.26,
+   "single_point_unstable": true,
+   "unstable_reason": "全局众数与次优仅差 0.26pp（<0.5pp）；唯一比分与同类别次优仅差 0.26pp（<0.5pp）",
+   "hcap_line": 2,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    34.38,
+    19.41,
+    46.21
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    34.38,
+    19.41,
+    46.21
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 12,
+   "code": "周六018",
+   "league": "法甲",
+   "match": "图卢兹 vs 昂热",
+   "unique_score": "2-0",
+   "unique_score_pct": 12.05,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 70.36,
+   "model_1x2_pct": {
+    "主胜": 70.36,
+    "平局": 17.93,
+    "客胜": 11.71
+   },
+   "same_cat_runner_score": "1-0",
+   "same_cat_runner_pct": 10.71,
+   "gap_to_same_cat_runner_pp": 1.34,
+   "global_mode": "2-0",
+   "global_mode_pct": 12.05,
+   "global_runner_up": "1-0",
+   "global_runner_up_pct": 10.71,
+   "gap_to_global_runner_pp": 1.34,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    46.74,
+    23.62,
+    29.64
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    46.21,
+    22.77,
+    31.02
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 13,
+   "code": "周六019",
+   "league": "法甲",
+   "match": "特鲁瓦 vs 雷恩",
+   "unique_score": "1-2",
+   "unique_score_pct": 9.61,
+   "fav_category": "客胜",
+   "fav_category_prob_pct": 50.13,
+   "model_1x2_pct": {
+    "主胜": 26.16,
+    "平局": 23.71,
+    "客胜": 50.13
+   },
+   "same_cat_runner_score": "0-1",
+   "same_cat_runner_pct": 9.38,
+   "gap_to_same_cat_runner_pp": 0.23,
+   "global_mode": "1-1",
+   "global_mode_pct": 11.12,
+   "global_runner_up": "1-2",
+   "global_runner_up_pct": 9.61,
+   "gap_to_global_runner_pp": 1.5,
+   "single_point_unstable": true,
+   "unstable_reason": "唯一比分与同类别次优仅差 0.23pp（<0.5pp）",
+   "hcap_line": 1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    49.87,
+    22.9,
+    27.23
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    50.95,
+    22.41,
+    26.64
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 14,
+   "code": "周六020",
+   "league": "法甲",
+   "match": "洛里昂 vs 欧塞尔",
+   "unique_score": "1-0",
+   "unique_score_pct": 17.09,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 56.43,
+   "model_1x2_pct": {
+    "主胜": 56.43,
+    "平局": 26.44,
+    "客胜": 17.13
+   },
+   "same_cat_runner_score": "2-0",
+   "same_cat_runner_pct": 12.62,
+   "gap_to_same_cat_runner_pp": 4.46,
+   "global_mode": "1-0",
+   "global_mode_pct": 17.09,
+   "global_runner_up": "2-0",
+   "global_runner_up_pct": 12.62,
+   "gap_to_global_runner_pp": 4.46,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    29.2,
+    27.23,
+    43.57
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    28.65,
+    26.85,
+    44.5
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 15,
+   "code": "周六021",
+   "league": "法甲",
+   "match": "摩纳哥 vs 尼斯",
+   "unique_score": "1-0",
+   "unique_score_pct": 11.17,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 51.68,
+   "model_1x2_pct": {
+    "主胜": 51.68,
+    "平局": 24.46,
+    "客胜": 23.86
+   },
+   "same_cat_runner_score": "2-1",
+   "same_cat_runner_pct": 9.62,
+   "gap_to_same_cat_runner_pp": 1.55,
+   "global_mode": "1-1",
+   "global_mode_pct": 11.63,
+   "global_runner_up": "1-0",
+   "global_runner_up_pct": 11.17,
+   "gap_to_global_runner_pp": 0.46,
+   "single_point_unstable": true,
+   "unstable_reason": "全局众数与次优仅差 0.46pp（<0.5pp）",
+   "hcap_line": -1,
+   "model_hcap_pick": "客胜",
+   "model_hcap_pct": [
+    27.7,
+    23.98,
+    48.32
+   ],
+   "P1_pick": "客胜",
+   "P1_pct": [
+    27.1,
+    23.47,
+    49.44
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  },
+  {
+   "no": 16,
+   "code": "周六022",
+   "league": "葡超",
+   "match": "葡萄牙体育 vs 圣克拉拉",
+   "unique_score": "2-0",
+   "unique_score_pct": 15.05,
+   "fav_category": "主胜",
+   "fav_category_prob_pct": 76.61,
+   "model_1x2_pct": {
+    "主胜": 76.61,
+    "平局": 15.9,
+    "客胜": 7.49
+   },
+   "same_cat_runner_score": "1-0",
+   "same_cat_runner_pct": 13.08,
+   "gap_to_same_cat_runner_pp": 1.97,
+   "global_mode": "2-0",
+   "global_mode_pct": 15.05,
+   "global_runner_up": "1-0",
+   "global_runner_up_pct": 13.08,
+   "gap_to_global_runner_pp": 1.97,
+   "single_point_unstable": false,
+   "unstable_reason": null,
+   "hcap_line": -1,
+   "model_hcap_pick": "主胜",
+   "model_hcap_pct": [
+    52.92,
+    23.68,
+    23.39
+   ],
+   "P1_pick": "主胜",
+   "P1_pct": [
+    52.22,
+    23.13,
+    24.66
+   ],
+   "rule": "三向模型概率最高类别（不让球）内取概率最高单一比分；胜平负按不让球模型三向概率最大值；017 为欠定场无不让球口径，类别取让球矩阵近似",
+   "vs_local_final_scores": "一致"
+  }
+ ],
+ "tail_risks": {
+  "method": "全部由 9×9 比分矩阵（φ=0, θ=0, kmax=8）精确聚合 totals[k] 得出，未使用泊松近似替代",
+  "low_score_0_goal_risk": {
+   "sorted_desc": [
+    {
+     "code": "周六002",
+     "no": 2,
+     "match": "卡利亚里 vs 热那亚",
+     "league": "意甲",
+     "p_0_pct": 16.06,
+     "sum_le1_pct": 45.43,
+     "p_1_pct": 29.37,
+     "mu_total": 1.829,
+     "risk_tier": "高",
+     "note": "P(0球)=16.06%，P(总进球≤1)=45.43%（精确矩阵）"
+    },
+    {
+     "code": "周六020",
+     "no": 14,
+     "match": "洛里昂 vs 欧塞尔",
+     "league": "法甲",
+     "p_0_pct": 11.56,
+     "sum_le1_pct": 36.51,
+     "p_1_pct": 24.95,
+     "mu_total": 2.157,
+     "risk_tier": "高",
+     "note": "P(0球)=11.56%，P(总进球≤1)=36.51%（精确矩阵）"
+    },
+    {
+     "code": "周六011",
+     "no": 6,
+     "match": "莱万特 vs 巴伦西亚",
+     "league": "西甲",
+     "p_0_pct": 11.2,
+     "sum_le1_pct": 35.73,
+     "p_1_pct": 24.53,
+     "mu_total": 2.189,
+     "risk_tier": "高",
+     "note": "P(0球)=11.20%，P(总进球≤1)=35.73%（精确矩阵）"
+    },
+    {
+     "code": "周六005",
+     "no": 5,
+     "match": "都灵 vs 威尼斯",
+     "league": "意甲",
+     "p_0_pct": 10.8,
+     "sum_le1_pct": 34.83,
+     "p_1_pct": 24.03,
+     "mu_total": 2.226,
+     "risk_tier": "高",
+     "note": "P(0球)=10.80%，P(总进球≤1)=34.83%（精确矩阵）"
+    },
+    {
+     "code": "周六001",
+     "no": 1,
+     "match": "悉尼FC vs 布里斯班狮吼",
+     "league": "澳超",
+     "p_0_pct": 9.49,
+     "sum_le1_pct": 31.83,
+     "p_1_pct": 22.34,
+     "mu_total": 2.355,
+     "risk_tier": "中",
+     "note": "P(0球)=9.49%，P(总进球≤1)=31.83%（精确矩阵）"
+    },
+    {
+     "code": "周六003",
+     "no": 3,
+     "match": "巴列卡诺 vs 马德里竞技",
+     "league": "西甲",
+     "p_0_pct": 7.36,
+     "sum_le1_pct": 26.55,
+     "p_1_pct": 19.2,
+     "mu_total": 2.609,
+     "risk_tier": "低",
+     "note": "P(0球)=7.36%，P(总进球≤1)=26.55%（精确矩阵）"
+    },
+    {
+     "code": "周六012",
+     "no": 7,
+     "match": "布雷斯特 vs 马赛",
+     "league": "法甲",
+     "p_0_pct": 7.3,
+     "sum_le1_pct": 26.4,
+     "p_1_pct": 19.11,
+     "mu_total": 2.617,
+     "risk_tier": "低",
+     "note": "P(0球)=7.30%，P(总进球≤1)=26.40%（精确矩阵）"
+    },
+    {
+     "code": "周六021",
+     "no": 15,
+     "match": "摩纳哥 vs 尼斯",
+     "league": "法甲",
+     "p_0_pct": 6.75,
+     "sum_le1_pct": 24.95,
+     "p_1_pct": 18.2,
+     "mu_total": 2.695,
+     "risk_tier": "低",
+     "note": "P(0球)=6.75%，P(总进球≤1)=24.95%（精确矩阵）"
+    },
+    {
+     "code": "周六016",
+     "no": 10,
+     "match": "蒙扎 vs AC米兰",
+     "league": "意甲",
+     "p_0_pct": 6.72,
+     "sum_le1_pct": 24.88,
+     "p_1_pct": 18.15,
+     "mu_total": 2.699,
+     "risk_tier": "低",
+     "note": "P(0球)=6.72%，P(总进球≤1)=24.88%（精确矩阵）"
+    },
+    {
+     "code": "周六015",
+     "no": 9,
+     "match": "皇家社会 vs 奥萨苏纳",
+     "league": "西甲",
+     "p_0_pct": 5.99,
+     "sum_le1_pct": 22.86,
+     "p_1_pct": 16.87,
+     "mu_total": 2.814,
+     "risk_tier": "低",
+     "note": "P(0球)=5.99%，P(总进球≤1)=22.86%（精确矩阵）"
+    },
+    {
+     "code": "周六004",
+     "no": 4,
+     "match": "佛罗伦萨 vs 拉齐奥",
+     "league": "意甲",
+     "p_0_pct": 5.72,
+     "sum_le1_pct": 22.1,
+     "p_1_pct": 16.37,
+     "mu_total": 2.86,
+     "risk_tier": "低",
+     "note": "P(0球)=5.72%，P(总进球≤1)=22.10%（精确矩阵）"
+    },
+    {
+     "code": "周六022",
+     "no": 16,
+     "match": "葡萄牙体育 vs 圣克拉拉",
+     "league": "葡超",
+     "p_0_pct": 5.68,
+     "sum_le1_pct": 21.98,
+     "p_1_pct": 16.3,
+     "mu_total": 2.864,
+     "risk_tier": "低",
+     "note": "P(0球)=5.68%，P(总进球≤1)=21.98%（精确矩阵）"
+    },
+    {
+     "code": "周六019",
+     "no": 13,
+     "match": "特鲁瓦 vs 雷恩",
+     "league": "法甲",
+     "p_0_pct": 5.42,
+     "sum_le1_pct": 21.23,
+     "p_1_pct": 15.81,
+     "mu_total": 2.914,
+     "risk_tier": "低",
+     "note": "P(0球)=5.42%，P(总进球≤1)=21.23%（精确矩阵）"
+    },
+    {
+     "code": "周六018",
+     "no": 12,
+     "match": "图卢兹 vs 昂热",
+     "league": "法甲",
+     "p_0_pct": 4.76,
+     "sum_le1_pct": 19.25,
+     "p_1_pct": 14.49,
+     "mu_total": 3.042,
+     "risk_tier": "低",
+     "note": "P(0球)=4.76%，P(总进球≤1)=19.25%（精确矩阵）"
+    },
+    {
+     "code": "周六013",
+     "no": 8,
+     "match": "罗马 vs 弗洛西诺内",
+     "league": "意甲",
+     "p_0_pct": 2.1,
+     "sum_le1_pct": 10.23,
+     "p_1_pct": 8.13,
+     "mu_total": 3.852,
+     "risk_tier": "低",
+     "note": "P(0球)=2.10%，P(总进球≤1)=10.23%（精确矩阵）"
+    },
+    {
+     "code": "周六017",
+     "no": 11,
+     "match": "西班牙人 vs 巴塞罗那",
+     "league": "西甲",
+     "p_0_pct": 1.13,
+     "sum_le1_pct": 6.21,
+     "p_1_pct": 5.08,
+     "mu_total": 4.437,
+     "risk_tier": "低",
+     "note": "P(0球)=1.13%，P(总进球≤1)=6.21%（精确矩阵）"
+    }
+   ],
+   "alert_codes": [
+    "周六002",
+    "周六020",
+    "周六011",
+    "周六005"
+   ],
+   "summary": "0 球风险最高为 周六002（P(0球)=16.06%，P(≤1球)=45.43%，μ=1.829），其次 周六020（11.56%，μ=2.157）、周六011（11.20%，μ=2.189）与 周六005（10.80%）；四场 μ_total ≤2.23，均为低比分闷平尾部重点提示场。"
+  },
+  "high_goals_ge7_risk": {
+   "sorted_desc": [
+    {
+     "code": "周六017",
+     "no": 11,
+     "match": "西班牙人 vs 巴塞罗那",
+     "league": "西甲",
+     "sum_ge7_pct": 16.02,
+     "sum_ge5_pct": 46.15,
+     "sum_ge4_pct": 65.32,
+     "mu_total": 4.437,
+     "risk_tier": "高",
+     "note": "Σ(k≥7)=16.02%，Σ(k≥5)=46.15%（精确矩阵）"
+    },
+    {
+     "code": "周六013",
+     "no": 8,
+     "match": "罗马 vs 弗洛西诺内",
+     "league": "意甲",
+     "sum_ge7_pct": 9.54,
+     "sum_ge5_pct": 34.34,
+     "sum_ge4_pct": 53.86,
+     "mu_total": 3.852,
+     "risk_tier": "高",
+     "note": "Σ(k≥7)=9.54%，Σ(k≥5)=34.34%（精确矩阵）"
+    },
+    {
+     "code": "周六018",
+     "no": 12,
+     "match": "图卢兹 vs 昂热",
+     "league": "法甲",
+     "sum_ge7_pct": 3.53,
+     "sum_ge5_pct": 19.21,
+     "sum_ge4_pct": 36.27,
+     "mu_total": 3.042,
+     "risk_tier": "高",
+     "note": "Σ(k≥7)=3.53%，Σ(k≥5)=19.21%（精确矩阵）"
+    },
+    {
+     "code": "周六019",
+     "no": 13,
+     "match": "特鲁瓦 vs 雷恩",
+     "league": "法甲",
+     "sum_ge7_pct": 2.93,
+     "sum_ge5_pct": 17.05,
+     "sum_ge4_pct": 33.36,
+     "mu_total": 2.914,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=2.93%，Σ(k≥5)=17.05%（精确矩阵）"
+    },
+    {
+     "code": "周六004",
+     "no": 4,
+     "match": "佛罗伦萨 vs 拉齐奥",
+     "league": "意甲",
+     "sum_ge7_pct": 2.69,
+     "sum_ge5_pct": 16.18,
+     "sum_ge4_pct": 32.15,
+     "mu_total": 2.86,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=2.69%，Σ(k≥5)=16.18%（精确矩阵）"
+    },
+    {
+     "code": "周六022",
+     "no": 16,
+     "match": "葡萄牙体育 vs 圣克拉拉",
+     "league": "葡超",
+     "sum_ge7_pct": 2.67,
+     "sum_ge5_pct": 16.26,
+     "sum_ge4_pct": 32.29,
+     "mu_total": 2.864,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=2.67%，Σ(k≥5)=16.26%（精确矩阵）"
+    },
+    {
+     "code": "周六015",
+     "no": 9,
+     "match": "皇家社会 vs 奥萨苏纳",
+     "league": "西甲",
+     "sum_ge7_pct": 2.49,
+     "sum_ge5_pct": 15.45,
+     "sum_ge4_pct": 31.13,
+     "mu_total": 2.814,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=2.49%，Σ(k≥5)=15.45%（精确矩阵）"
+    },
+    {
+     "code": "周六016",
+     "no": 10,
+     "match": "蒙扎 vs AC米兰",
+     "league": "意甲",
+     "sum_ge7_pct": 2.05,
+     "sum_ge5_pct": 13.69,
+     "sum_ge4_pct": 28.57,
+     "mu_total": 2.699,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=2.05%，Σ(k≥5)=13.69%（精确矩阵）"
+    },
+    {
+     "code": "周六021",
+     "no": 15,
+     "match": "摩纳哥 vs 尼斯",
+     "league": "法甲",
+     "sum_ge7_pct": 2.03,
+     "sum_ge5_pct": 13.64,
+     "sum_ge4_pct": 28.49,
+     "mu_total": 2.695,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=2.03%，Σ(k≥5)=13.64%（精确矩阵）"
+    },
+    {
+     "code": "周六012",
+     "no": 7,
+     "match": "布雷斯特 vs 马赛",
+     "league": "法甲",
+     "sum_ge7_pct": 1.77,
+     "sum_ge5_pct": 12.5,
+     "sum_ge4_pct": 26.78,
+     "mu_total": 2.617,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=1.77%，Σ(k≥5)=12.50%（精确矩阵）"
+    },
+    {
+     "code": "周六003",
+     "no": 3,
+     "match": "巴列卡诺 vs 马德里竞技",
+     "league": "西甲",
+     "sum_ge7_pct": 1.74,
+     "sum_ge5_pct": 12.39,
+     "sum_ge4_pct": 26.6,
+     "mu_total": 2.609,
+     "risk_tier": "中",
+     "note": "Σ(k≥7)=1.74%，Σ(k≥5)=12.39%（精确矩阵）"
+    },
+    {
+     "code": "周六001",
+     "no": 1,
+     "match": "悉尼FC vs 布里斯班狮吼",
+     "league": "澳超",
+     "sum_ge7_pct": 1.05,
+     "sum_ge5_pct": 9.03,
+     "sum_ge4_pct": 21.2,
+     "mu_total": 2.355,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=1.05%，Σ(k≥5)=9.03%（精确矩阵）"
+    },
+    {
+     "code": "周六005",
+     "no": 5,
+     "match": "都灵 vs 威尼斯",
+     "league": "意甲",
+     "sum_ge7_pct": 0.79,
+     "sum_ge5_pct": 7.53,
+     "sum_ge4_pct": 18.58,
+     "mu_total": 2.226,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=0.79%，Σ(k≥5)=7.53%（精确矩阵）"
+    },
+    {
+     "code": "周六011",
+     "no": 6,
+     "match": "莱万特 vs 巴伦西亚",
+     "league": "西甲",
+     "sum_ge7_pct": 0.73,
+     "sum_ge5_pct": 7.13,
+     "sum_ge4_pct": 17.85,
+     "mu_total": 2.189,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=0.73%，Σ(k≥5)=7.13%（精确矩阵）"
+    },
+    {
+     "code": "周六020",
+     "no": 14,
+     "match": "洛里昂 vs 欧塞尔",
+     "league": "法甲",
+     "sum_ge7_pct": 0.67,
+     "sum_ge5_pct": 6.79,
+     "sum_ge4_pct": 17.23,
+     "mu_total": 2.157,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=0.67%，Σ(k≥5)=6.79%（精确矩阵）"
+    },
+    {
+     "code": "周六002",
+     "no": 2,
+     "match": "卡利亚里 vs 热那亚",
+     "league": "意甲",
+     "sum_ge7_pct": 0.28,
+     "sum_ge5_pct": 3.85,
+     "sum_ge4_pct": 11.34,
+     "mu_total": 1.829,
+     "risk_tier": "低",
+     "note": "Σ(k≥7)=0.28%，Σ(k≥5)=3.85%（精确矩阵）"
+    }
+   ],
+   "alert_codes": [
+    "周六017",
+    "周六013",
+    "周六018"
+   ],
+   "summary": "Σ(k≥7) 最高为 周六017（16.02%，μ=4.437，⚠ 单约束欠定场，观察级），其次 周六013（9.54%，μ=3.852）与 周六018（3.53%，μ=3.042）；其余 13 场 Σ(k≥7) 均 ≤2.93%，高比分尾部整体受控。"
+  },
+  "unstable_single_point_matches": [
+   {
+    "code": "周六004",
+    "no": 4,
+    "unique_score": "0-1",
+    "global_mode": "1-1",
+    "gap_to_global_runner_pp": 1.83,
+    "gap_to_same_cat_runner_pp": 0.05,
+    "reason": "唯一比分与同类别次优仅差 0.05pp（<0.5pp）"
+   },
+   {
+    "code": "周六017",
+    "no": 11,
+    "unique_score": "1-3",
+    "global_mode": "1-3",
+    "gap_to_global_runner_pp": 0.26,
+    "gap_to_same_cat_runner_pp": 0.26,
+    "reason": "全局众数与次优仅差 0.26pp（<0.5pp）；唯一比分与同类别次优仅差 0.26pp（<0.5pp）"
+   },
+   {
+    "code": "周六019",
+    "no": 13,
+    "unique_score": "1-2",
+    "global_mode": "1-1",
+    "gap_to_global_runner_pp": 1.5,
+    "gap_to_same_cat_runner_pp": 0.23,
+    "reason": "唯一比分与同类别次优仅差 0.23pp（<0.5pp）"
+   },
+   {
+    "code": "周六021",
+    "no": 15,
+    "unique_score": "1-0",
+    "global_mode": "1-1",
+    "gap_to_global_runner_pp": 0.46,
+    "gap_to_same_cat_runner_pp": 1.55,
+    "reason": "全局众数与次优仅差 0.46pp（<0.5pp）"
+   }
+  ],
+  "mu_ranking": {
+   "high_mu": [
+    {
+     "code": "周六017",
+     "match": "西班牙人 vs 巴塞罗那",
+     "league": "西甲",
+     "mu_total": 4.437,
+     "sum_ge3_pct": 82.39,
+     "note": "单约束欠定场，观察级"
+    },
+    {
+     "code": "周六013",
+     "match": "罗马 vs 弗洛西诺内",
+     "league": "意甲",
+     "mu_total": 3.852,
+     "sum_ge3_pct": 74.08,
+     "note": "双约束场"
+    },
+    {
+     "code": "周六018",
+     "match": "图卢兹 vs 昂热",
+     "league": "法甲",
+     "mu_total": 3.042,
+     "sum_ge3_pct": 58.68,
+     "note": "双约束场"
+    }
+   ],
+   "low_mu": [
+    {
+     "code": "周六011",
+     "match": "莱万特 vs 巴伦西亚",
+     "league": "西甲",
+     "mu_total": 2.189,
+     "sum_le1_pct": 35.73
+    },
+    {
+     "code": "周六020",
+     "match": "洛里昂 vs 欧塞尔",
+     "league": "法甲",
+     "mu_total": 2.157,
+     "sum_le1_pct": 36.51
+    },
+    {
+     "code": "周六002",
+     "match": "卡利亚里 vs 热那亚",
+     "league": "意甲",
+     "mu_total": 1.829,
+     "sum_le1_pct": 45.43
+    }
+   ],
+   "note": "μ 偏高场（周六013/017/018）与偏低场（周六002/020/011）分列；周六017 欠定仅观察级。"
+  }
+ },
+ "caliber_notes": {
+  "platform_league_profile": {
+   "caliber": "以下为外部平台三向赛果命中率（capability 画像口径，平台模型主推），不是本地进球数分布模型的命中率，两者严格分列、禁止混用；均带样本量 n 与 Wilson 95% 下界。",
+   "blind_home_baseline_pct": 43.1,
+   "global_primary_pct": 54.0,
+   "global_primary_n": 7414,
+   "global_all_pct": 65.6,
+   "global_all_n": 9753,
+   "leagues": [
+    {
+     "league": "西班牙甲级联赛",
+     "n": 942,
+     "hit_pct": 58.4,
+     "wilson_lower_pct": 55.3,
+     "edge_vs_blind_pp": 15.3,
+     "edge_safe_pp": 12.2,
+     "tier": "优势层",
+     "note": "平台三向命中率，优势层；对应本批 4 场西甲（周六003/011/015/017）",
+     "live_recheck": "/api/leagues 实时复核 accuracy=58.44% prediction_count=942，与快照一致"
+    },
+    {
+     "league": "意大利甲级联赛",
+     "tier": "不在 49 联赛画像内",
+     "note": "capability 49 联赛画像未覆盖（快照 61 行全量核对确认）；对应本批 5 场意甲（周六002/004/005/013/016）"
+    },
+    {
+     "league": "法国甲级联赛",
+     "tier": "不在 49 联赛画像内",
+     "note": "对应本批 5 场法甲（周六012/018/019/020/021）"
+    },
+    {
+     "league": "葡萄牙超级联赛",
+     "tier": "不在 49 联赛画像内",
+     "note": "对应本批 1 场葡超（周六022）"
+    },
+    {
+     "league": "澳超",
+     "tier": "不在 49 联赛画像内",
+     "note": "对应本批 1 场澳超（周六001）；平台赛果池近期窗口有 8 场赛程记录但无比分字段，预测池有该联赛记录"
+    }
+   ],
+   "profile_scope": "49 个联赛 / 8757 条预测进入能力分层画像",
+   "prediction_pool_recheck": {
+    "caliber": "预测池全量翻页（101 页 / 9914 行扫描）中各联赛已结算样本，非 capability 画像口径",
+    "pages_scanned": 101,
+    "rows_scanned": 9914,
+    "per_league": {
+     "西甲": {
+      "pool_rows": 226,
+      "pool_matches": 131,
+      "pool_settled_n": 211,
+      "pool_hit_pct_direction_equality": 49.3,
+      "pool_wilson_lower_pct": 42.6,
+      "pool_status_field_hit_pct": 73.9,
+      "pool_single_direction_n": 132,
+      "pool_single_direction_hit_pct": 78.8,
+      "pool_single_direction_wilson_pct": 71.1,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     },
+     "意甲": {
+      "pool_rows": 288,
+      "pool_matches": 138,
+      "pool_settled_n": 273,
+      "pool_hit_pct_direction_equality": 51.6,
+      "pool_wilson_lower_pct": 45.7,
+      "pool_status_field_hit_pct": 78.4,
+      "pool_single_direction_n": 180,
+      "pool_single_direction_hit_pct": 78.3,
+      "pool_single_direction_wilson_pct": 71.8,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     },
+     "法甲": {
+      "pool_rows": 152,
+      "pool_matches": 100,
+      "pool_settled_n": 137,
+      "pool_hit_pct_direction_equality": 35.0,
+      "pool_wilson_lower_pct": 27.6,
+      "pool_status_field_hit_pct": 66.4,
+      "pool_single_direction_n": 71,
+      "pool_single_direction_hit_pct": 67.6,
+      "pool_single_direction_wilson_pct": 56.1,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     },
+     "葡超": {
+      "pool_rows": 175,
+      "pool_matches": 102,
+      "pool_settled_n": 167,
+      "pool_hit_pct_direction_equality": 44.9,
+      "pool_wilson_lower_pct": 37.6,
+      "pool_status_field_hit_pct": 73.7,
+      "pool_single_direction_n": 101,
+      "pool_single_direction_hit_pct": 74.3,
+      "pool_single_direction_wilson_pct": 65.0,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     },
+     "澳超": {
+      "pool_rows": 100,
+      "pool_matches": 59,
+      "pool_settled_n": 93,
+      "pool_hit_pct_direction_equality": 18.3,
+      "pool_wilson_lower_pct": 11.7,
+      "pool_status_field_hit_pct": 63.4,
+      "pool_single_direction_n": 33,
+      "pool_single_direction_hit_pct": 51.5,
+      "pool_single_direction_wilson_pct": 35.2,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     }
+    },
+    "cross_check": "与 model-arbiter 独立扫描比对（方向等值口径）：意甲 51.6 vs 50.6、西甲 49.3 vs 48.1、法甲 35.0 vs 37.0、葡超 44.9 vs 45.3、澳超 18.3 vs 17.9，差异均在 ±3pp 内，双源互证成立。"
+   }
+  },
+  "local_goal_model_caliber": {
+   "method": "本批 15 场双盘口（不让球 + 让球）Shin(1993) 去水得 SPF/RQSPF 目标，goals_engine_v2.fit_lambda 联合最小二乘拟合 (λh, λa)，让球线从 -3/-2/-1/+1/+2 候选中按 RMSE 最小选定；周六017 不让球未开售，仅以让+2 一行单约束拟合（两参数一约束，欠定，观察级）。全部以 9×9 独立泊松比分矩阵（φ=0, θ=0, kmax=8）实际计算 μ、总进球分布、胜平负与唯一比分。",
+   "caliber_separation": "P0/P1（双盘口去水概率）为输入定价源；model_1x2 与 model_hcap 为模型输出；两者不得混用。外部平台欧系指数与模型预测仅作方向一致性检查，不参与拟合。",
+   "unique_score_rule": "先取不让球三向模型概率最高的赛果类别（主胜/平局/客胜），再在该类别内取概率最高的单一比分；同类别次优与全局众数分列。周六017 无不让球口径，类别取自让球矩阵近似，标欠定。",
+   "single_point_caveat": "单点比分概率约 8.1%~17.1%（本批实测 8.05%~17.09%），系该类别内最高频代表点而非高置信判断；当全局众数与次优差 <0.5pp 或唯一比分与同类别次优差 <0.5pp 时提示单点不稳定。",
+   "range_rule": "总进球区间取两档滑窗（k 与 k+1）概率最高者，并给出次优区间；不外扩成 1-4 球等宽泛区间。置信度标注仅反映区间概率水平：≥50% ✅、45%~50% ⚠️、<45% 🔴，不构成命中承诺。",
+   "tail_rule": "0 球与 Σ(k≥7) 尾部均使用精确比分矩阵 totals[k] 聚合，不使用泊松近似。矩阵截断 kmax=8（单队最多 8 球），9+ 单队进球的截断质量极小。",
+   "baseline_rule": "西甲采用平台赛果池 league_id=120 finished 实测基准（2026-27 赛季 n=175 场均 3.063，另列多季 2.601/最近100场 3.12 窗口）；意甲/法甲/葡超/澳超平台赛果池无比分样本，以本批同联赛指数隐含均值作内部对照并明确标注「无外部基准」，按观察级处理。",
+   "batch_league_internal_means": {
+    "澳超": 2.355,
+    "意甲": 2.693,
+    "西甲": 3.012,
+    "法甲": 2.685,
+    "葡超": 2.864
+   }
+  },
+  "evolution_inheritance_note": "【进化继承说明】平台模型由 Life Engine 持续自进化，新代模型继承已验证父代的研判框架，「出生即最新、生而最强」；低 n 或缺少外部实赛基准仅表示当前窗口内已结算样本较少，不代表模型能力低，真实有效经验 = 自身新样本 + 父代继承积累。对小样本或无外部基准对象仅标观察级、不作已验证能力背书，不否定其进化价值；相关命中率均带 n 与 Wilson 95% 下界。",
+  "compliance": "仅数据分析与研判口径，不构成任何交易建议、收益承诺或总进球玩法指引；不承诺命中；正文不植入品牌名、官网或渠道信息。",
+  "sample_warning": "意甲/法甲/葡超/澳超不在平台 49 联赛能力画像内，且平台赛果池无其比分样本，相关基准对照仅标观察级；澳超预测池等值口径 n=93 但命中率 18.3%（Wilson 11.7%），样本与稳定性均有限。【进化继承说明】低 n 不代表低能力，仅因统计样本少标观察级，不否定其进化价值。"
+ },
+ "api_recheck": {
+  "checked_at": "2027-01-02T10:31:44",
+  "api_endpoints": [
+   {
+    "endpoint": "/api/stats/center/public-kpi",
+    "status": "HTTP 200",
+    "live": {
+     "total_models": 14546,
+     "active_models": 2336,
+     "total_settled": 7414,
+     "total_settled_all": 56691,
+     "league_count": 104,
+     "same_odds_samples": 1236714,
+     "hit_rate_primary": 54.0,
+     "hit_rate_primary_n": 7414,
+     "hit_rate_all": 65.6,
+     "hit_rate_all_n": 9753,
+     "blind_home_pct": 43.1,
+     "window_days": 365
+    },
+    "vs_snapshot": "与 platform_kpi.json 一致（主推 54.0%/n=7414、全量 65.6%/n=9753、盲选主胜基准 43.1%、活跃模型 2336）"
+   },
+   {
+    "endpoint": "/api/leagues",
+    "status": "HTTP 200",
+    "live": {
+     "西班牙甲级联赛": {
+      "competition_id": 120,
+      "prediction_count": 942,
+      "accuracy_pct": 58.44
+     },
+     "意甲/法甲/葡超/澳超": "不在返回清单内"
+    },
+    "vs_snapshot": "西甲 n=942 / 58.44% 与 capability 快照 58.4% 复核一致"
+   },
+   {
+    "endpoint": "capability 画像（快照 platform_capability.json 全量 61 行核对）",
+    "status": "本地核对",
+    "live": {
+     "total_leagues": 49,
+     "total_predictions": 8757,
+     "西班牙甲级联赛": {
+      "n": 942,
+      "hit%": 58.4,
+      "wilson%": 55.3,
+      "tier": "优势层"
+     },
+     "意甲/法甲/葡超/澳超": "不在 49 联赛画像内（含 strong/obs/weak 全层核对）"
+    },
+    "vs_snapshot": "一致"
+   },
+   {
+    "endpoint": "/api/matches?status=8（近期已完赛窗口 40 页约 1200 场）",
+    "status": "HTTP 200",
+    "live": {
+     "西甲/意甲/法甲/葡超": "窗口内无样本",
+     "澳超": "以「澳大利亚足球超级联赛」命名出现 8 场但无比分字段，无法作进球基准",
+     "窗口构成前几位": {
+      "意大利丁级联赛": 89,
+      "西班牙皇家足协丙级联赛": 44,
+      "意大利丙级联赛": 33,
+      "以色列乙级联赛": 30,
+      "西班牙乙级联赛": 30,
+      "西班牙皇家足协甲组联赛": 25,
+      "利比亚超级联赛": 24,
+      "英格兰依斯米安联超级联赛": 24
+     }
+    },
+    "vs_snapshot": "说明为何仅西甲能给出外部实赛基准"
+   },
+   {
+    "endpoint": "/api/matches?league_id=120（西甲全量翻页 71 页）",
+    "status": "HTTP 200",
+    "live": {
+     "finished_n": 2074,
+     "total_goals_mean_multi_season": 2.601,
+     "season_2026_27": {
+      "n": 175,
+      "mean": 3.063
+     },
+     "recent_100": {
+      "n": 100,
+      "mean": 3.12
+     },
+     "window": "2020-09-12 ~ 2026-12-22",
+     "dist": {
+      "0": 165,
+      "2": 518,
+      "1": 413,
+      "6": 73,
+      "3": 443,
+      "5": 149,
+      "4": 256,
+      "7": 42,
+      "8": 10,
+      "9": 1,
+      "11": 1
+     }
+    },
+    "vs_snapshot": "与 model-arbiter 独立扫描（status=finished 40 页窗口 n=1214 / 2.53）窗口口径不同：本复核为 league_id 全量多季窗口（n=2074 / 2.601），两源同期近期段均指向赛季均值 3.0+；基准对照采用赛季窗口 n=175 / 3.063"
+   },
+   {
+    "endpoint": "/api/predictions（全量翻页 101 页 / 9914 行）",
+    "status": "HTTP 200",
+    "live": {
+     "西甲": {
+      "pool_rows": 226,
+      "pool_matches": 131,
+      "pool_settled_n": 211,
+      "pool_hit_pct_direction_equality": 49.3,
+      "pool_wilson_lower_pct": 42.6,
+      "pool_status_field_hit_pct": 73.9,
+      "pool_single_direction_n": 132,
+      "pool_single_direction_hit_pct": 78.8,
+      "pool_single_direction_wilson_pct": 71.1,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     },
+     "意甲": {
+      "pool_rows": 288,
+      "pool_matches": 138,
+      "pool_settled_n": 273,
+      "pool_hit_pct_direction_equality": 51.6,
+      "pool_wilson_lower_pct": 45.7,
+      "pool_status_field_hit_pct": 78.4,
+      "pool_single_direction_n": 180,
+      "pool_single_direction_hit_pct": 78.3,
+      "pool_single_direction_wilson_pct": 71.8,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     },
+     "法甲": {
+      "pool_rows": 152,
+      "pool_matches": 100,
+      "pool_settled_n": 137,
+      "pool_hit_pct_direction_equality": 35.0,
+      "pool_wilson_lower_pct": 27.6,
+      "pool_status_field_hit_pct": 66.4,
+      "pool_single_direction_n": 71,
+      "pool_single_direction_hit_pct": 67.6,
+      "pool_single_direction_wilson_pct": 56.1,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     },
+     "葡超": {
+      "pool_rows": 175,
+      "pool_matches": 102,
+      "pool_settled_n": 167,
+      "pool_hit_pct_direction_equality": 44.9,
+      "pool_wilson_lower_pct": 37.6,
+      "pool_status_field_hit_pct": 73.7,
+      "pool_single_direction_n": 101,
+      "pool_single_direction_hit_pct": 74.3,
+      "pool_single_direction_wilson_pct": 65.0,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     },
+     "澳超": {
+      "pool_rows": 100,
+      "pool_matches": 59,
+      "pool_settled_n": 93,
+      "pool_hit_pct_direction_equality": 18.3,
+      "pool_wilson_lower_pct": 11.7,
+      "pool_status_field_hit_pct": 63.4,
+      "pool_single_direction_n": 33,
+      "pool_single_direction_hit_pct": 51.5,
+      "pool_single_direction_wilson_pct": 35.2,
+      "note": "预测池口径为多模型逐条记录（含同场多模型重复与双选行），方向等值口径=predict_type==actual_result；status 字段口径明显更宽，均不可与 capability 三向主推画像混用；n<30 时仅供参考。"
+     }
+    },
+    "vs_snapshot": "与 model-arbiter 独立扫描差异均 <±3pp，双源互证成立"
+   }
+  ],
+  "local_recompute": {
+   "source": "matches_0102.json + goals_engine_v2.py（Shin去水 + fit_lambda 独立重算，017 按单约束同法）",
+   "compare_to": [
+    "preds_0102_result.json",
+    "final_scores_0102.json"
+   ],
+   "matches_checked": 16,
+   "perfect_match": true,
+   "discrepancies": [],
+   "conclusion": "16 场 λ/μ/总进球分布/唯一比分/胜平负全部复现本地数字（最大逐项差 ≤0.001），未发现本地数字错误。"
+  }
+ }
+}

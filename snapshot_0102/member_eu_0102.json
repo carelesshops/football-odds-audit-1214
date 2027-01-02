@@ -1,0 +1,1834 @@
+{
+ "generated_at": "2027-01-02T10:50+08:00",
+ "analyst": "eu-asia-analyst 纪欧亚（欧亚指数方向与市场态度复核）",
+ "batch": "2027-01-02 周六 16 场竞彩赛前研判",
+ "method": "本地 preds_0102_result.json / external_anchor_0102.json 复算 + 平台公开接口独立复核（/api/odds 按 match_id 分页、/api/predictions 分页，约10:21~10:45拉取）；去水=倒数归一（与本地 Shin 口径方向一致，互校 max_dev=0 见 skill_crosscheck_0102）",
+ "checks": {
+  "周六001": {
+   "match": "悉尼FC vs 布里斯班狮吼",
+   "league": "澳超",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.53402,
+    0.25311,
+    0.21287
+   ],
+   "eu_latest_live": {
+    "match_id": 26148322,
+    "match": "悉尼FC vs 布里斯班狮吼",
+    "company": "数据源I(英国)",
+    "home": 1.73,
+    "draw": 3.65,
+    "away": 4.34,
+    "t": "2027-01-02T10:30:35.719666"
+   },
+   "max_abs_pp_vs_jc_live": 1.56,
+   "max_abs_pp_vs_jc_snapshot": 3.41,
+   "max_abs_pp_vs_model_live": 2.12,
+   "market_attitude_live": "中",
+   "eu_peak_pct_live": 53.4,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 1.61,
+     "draw": 3.52,
+     "away": 4.27,
+     "t": "2027-01-01T11:31:42.137722"
+    },
+    {
+     "home": 1.63,
+     "draw": 3.4,
+     "away": 4.32,
+     "t": "2027-01-01T14:31:21.426847"
+    },
+    {
+     "home": 1.63,
+     "draw": 3.32,
+     "away": 4.45,
+     "t": "2027-01-02T10:01:17.035050"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 3,
+    "from": "2027-01-02T08:31:19.149863",
+    "to": "2027-01-02T10:01:17.035050",
+    "delta_pp": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.0,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.2939,
+    0.249,
+    0.4571
+   ],
+   "model_hcap": [
+    0.2928,
+    0.2606,
+    0.4466
+   ],
+   "P1_dir": "客",
+   "model_hcap_dir": "客",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": -9.6,
+   "model_1x2": [
+    0.5534,
+    0.2549,
+    0.1917
+   ],
+   "platform_predict_types": [
+    "home"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 65,
+   "n_companies_snapshot": 25,
+   "n_records_live_full": 291,
+   "n_companies_live_full": 28,
+   "low_sample_flag": false
+  },
+  "周六002": {
+   "match": "卡利亚里 vs 热那亚",
+   "league": "意甲",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.35871,
+    0.29232,
+    0.34897
+   ],
+   "eu_latest_live": {
+    "match_id": 26148328,
+    "match": "卡利亚里 vs 热那亚",
+    "company": "数据源F",
+    "home": 2.51,
+    "draw": 3.08,
+    "away": 2.58,
+    "t": "2027-01-02T10:31:17.353780"
+   },
+   "max_abs_pp_vs_jc_live": 2.81,
+   "max_abs_pp_vs_jc_snapshot": 1.31,
+   "max_abs_pp_vs_model_live": 3.33,
+   "market_attitude_live": "弱（接近等概）",
+   "eu_peak_pct_live": 35.9,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 2.43,
+     "draw": 2.8,
+     "away": 2.7,
+     "t": "2027-01-02T09:01:16.739735"
+    },
+    {
+     "home": 2.46,
+     "draw": 2.74,
+     "away": 2.72,
+     "t": "2027-01-02T10:31:17.353780"
+    }
+   ],
+   "same_as_jc_snapshot": 0,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 0,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 10,
+    "from": "2027-01-02T07:00:36.648661",
+    "to": "2027-01-02T10:31:17.353780",
+    "delta_pp": [
+     0.04,
+     -0.04,
+     0.0
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.04,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.118,
+    0.22,
+    0.662
+   ],
+   "model_hcap": [
+    0.126,
+    0.2222,
+    0.6519
+   ],
+   "P1_dir": "客",
+   "model_hcap_dir": "客",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": 31.4,
+   "model_1x2": [
+    0.3481,
+    0.3256,
+    0.3263
+   ],
+   "platform_predict_types": [
+    "away/draw"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 54,
+   "n_companies_snapshot": 25,
+   "n_records_live_full": 400,
+   "n_companies_live_full": 43,
+   "low_sample_flag": false
+  },
+  "周六003": {
+   "match": "巴列卡诺 vs 马德里竞技",
+   "league": "西甲",
+   "hcap_chosen": 1,
+   "dual_line": true,
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.19629,
+    0.23459,
+    0.56912
+   ],
+   "eu_latest_live": {
+    "match_id": 26148360,
+    "match": "巴列卡诺 vs 马德里竞技",
+    "company": "数据源BN",
+    "home": 4.9,
+    "draw": 4.1,
+    "away": 1.69,
+    "t": "2027-01-02T10:21:48.139819"
+   },
+   "max_abs_pp_vs_jc_live": 2.38,
+   "max_abs_pp_vs_jc_snapshot": 5.46,
+   "max_abs_pp_vs_model_live": 3.52,
+   "market_attitude_live": "强",
+   "eu_peak_pct_live": 56.9,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 4.85,
+     "draw": 3.88,
+     "away": 1.48,
+     "t": "2027-01-02T09:31:17.957806"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 10,
+    "from": "2027-01-02T07:00:34.483263",
+    "to": "2027-01-02T10:21:48.136550",
+    "delta_pp": [
+     0.64,
+     0.14,
+     -0.78
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.78,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.4062,
+    0.2553,
+    0.3385
+   ],
+   "model_hcap": [
+    0.3957,
+    0.255,
+    0.3493
+   ],
+   "P1_dir": "主",
+   "model_hcap_dir": "主",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": -19.8,
+   "model_1x2": [
+    0.1676,
+    0.2281,
+    0.6043
+   ],
+   "platform_predict_types": [
+    "away"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 48,
+   "n_companies_snapshot": 27,
+   "n_records_live_full": 344,
+   "n_companies_live_full": 31,
+   "low_sample_flag": false
+  },
+  "周六004": {
+   "match": "佛罗伦萨 vs 拉齐奥",
+   "league": "意甲",
+   "hcap_chosen": 1,
+   "dual_line": true,
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.28116,
+    0.26247,
+    0.45636
+   ],
+   "eu_latest_live": {
+    "match_id": 26148397,
+    "match": "佛罗伦萨 vs 拉齐奥",
+    "company": "数据源I(英国)",
+    "home": 3.23,
+    "draw": 3.46,
+    "away": 1.99,
+    "t": "2027-01-02T10:30:36.463236"
+   },
+   "max_abs_pp_vs_jc_live": 2.57,
+   "max_abs_pp_vs_jc_snapshot": 1.9,
+   "max_abs_pp_vs_model_live": 2.9,
+   "market_attitude_live": "中",
+   "eu_peak_pct_live": 45.6,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 3.02,
+     "draw": 3.55,
+     "away": 1.9,
+     "t": "2027-01-01T11:31:45.789900"
+    },
+    {
+     "home": 3.15,
+     "draw": 3.55,
+     "away": 1.85,
+     "t": "2027-01-01T19:01:21.247411"
+    },
+    {
+     "home": 3.2,
+     "draw": 3.6,
+     "away": 1.82,
+     "t": "2027-01-02T10:01:18.192481"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 3,
+   "loose_cross_match_live_recount": 2,
+   "short_move": {
+    "n_points": 10,
+    "from": "2027-01-02T07:00:36.660613",
+    "to": "2027-01-02T10:01:18.192481",
+    "delta_pp": [
+     0.34,
+     0.18,
+     -0.53
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.53,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.5253,
+    0.2242,
+    0.2506
+   ],
+   "model_hcap": [
+    0.5146,
+    0.2278,
+    0.2576
+   ],
+   "P1_dir": "主",
+   "model_hcap_dir": "主",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": 4.0,
+   "model_1x2": [
+    0.2728,
+    0.2419,
+    0.4854
+   ],
+   "platform_predict_types": [
+    "away"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 63,
+   "n_companies_snapshot": 26,
+   "n_records_live_full": 400,
+   "n_companies_live_full": 29,
+   "low_sample_flag": false
+  },
+  "周六005": {
+   "match": "都灵 vs 威尼斯",
+   "league": "意甲",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.40789,
+    0.29605,
+    0.29605
+   ],
+   "eu_latest_live": {
+    "match_id": 26148398,
+    "match": "都灵 vs 威尼斯",
+    "company": "数据源D(英国)",
+    "home": 2.25,
+    "draw": 3.1,
+    "away": 3.1,
+    "t": "2027-01-02T10:31:19.005643"
+   },
+   "max_abs_pp_vs_jc_live": 4.27,
+   "max_abs_pp_vs_jc_snapshot": 6.52,
+   "max_abs_pp_vs_model_live": 3.87,
+   "market_attitude_live": "中",
+   "eu_peak_pct_live": 40.8,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 1.95,
+     "draw": 3.15,
+     "away": 3.25,
+     "t": "2027-01-02T10:31:19.005643"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 8,
+    "from": "2027-01-02T07:00:36.672005",
+    "to": "2027-01-02T10:31:19.005643",
+    "delta_pp": [
+     -0.1,
+     0.07,
+     0.03
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.1,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.1941,
+    0.2387,
+    0.5672
+   ],
+   "model_hcap": [
+    0.2045,
+    0.2421,
+    0.5534
+   ],
+   "P1_dir": "客",
+   "model_hcap_dir": "客",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": 12.1,
+   "model_1x2": [
+    0.4466,
+    0.2833,
+    0.27
+   ],
+   "platform_predict_types": [
+    "away/draw",
+    "home"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 49,
+   "n_companies_snapshot": 25,
+   "n_records_live_full": 371,
+   "n_companies_live_full": 31,
+   "low_sample_flag": false
+  },
+  "周六011": {
+   "match": "莱万特 vs 巴伦西亚",
+   "league": "西甲",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.35819,
+    0.29327,
+    0.34854
+   ],
+   "eu_latest_live": {
+    "match_id": 26148581,
+    "match": "莱万特 vs 瓦伦西亚",
+    "company": "数据源I(英国)",
+    "home": 2.53,
+    "draw": 3.09,
+    "away": 2.6,
+    "t": "2027-01-02T10:30:37.934812"
+   },
+   "max_abs_pp_vs_jc_live": 1.1,
+   "max_abs_pp_vs_jc_snapshot": 1.27,
+   "max_abs_pp_vs_model_live": 0.53,
+   "market_attitude_live": "弱（接近等概）",
+   "eu_peak_pct_live": 35.8,
+   "same_as_jc_live": 0,
+   "guanfang_records_live": [],
+   "same_as_jc_snapshot": 0,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 0,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 9,
+    "from": "2027-01-02T07:00:34.496275",
+    "to": "2027-01-02T10:21:48.132078",
+    "delta_pp": [
+     0.1,
+     -0.23,
+     0.13
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.23,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.1454,
+    0.2074,
+    0.6472
+   ],
+   "model_hcap": [
+    0.1476,
+    0.2159,
+    0.6365
+   ],
+   "P1_dir": "客",
+   "model_hcap_dir": "客",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": 28.4,
+   "model_1x2": [
+    0.3635,
+    0.2921,
+    0.3444
+   ],
+   "platform_predict_types": [
+    "away/draw"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 28,
+   "n_companies_snapshot": 6,
+   "n_records_live_full": 400,
+   "n_companies_live_full": 39,
+   "low_sample_flag": true
+  },
+  "周六012": {
+   "match": "布雷斯特 vs 马赛",
+   "league": "法甲",
+   "hcap_chosen": 1,
+   "dual_line": true,
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.34559,
+    0.27306,
+    0.38134
+   ],
+   "eu_latest_live": {
+    "match_id": 26148583,
+    "match": "布雷斯特 vs 马赛",
+    "company": "数据源I(英国)",
+    "home": 2.56,
+    "draw": 3.24,
+    "away": 2.32,
+    "t": "2027-01-02T10:21:41.279056"
+   },
+   "max_abs_pp_vs_jc_live": 1.6,
+   "max_abs_pp_vs_jc_snapshot": 1.81,
+   "max_abs_pp_vs_model_live": 1.2,
+   "market_attitude_live": "弱（接近等概）",
+   "eu_peak_pct_live": 38.1,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 2.61,
+     "draw": 3.3,
+     "away": 2.21,
+     "t": "2027-01-02T10:01:19.472290"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 2,
+   "loose_cross_match_live_recount": 1,
+   "short_move": {
+    "n_points": 8,
+    "from": "2027-01-02T07:00:41.304391",
+    "to": "2027-01-02T10:01:19.472290",
+    "delta_pp": [
+     -0.51,
+     0.72,
+     -0.2
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.72,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.6196,
+    0.2018,
+    0.1787
+   ],
+   "model_hcap": [
+    0.6067,
+    0.2123,
+    0.181
+   ],
+   "P1_dir": "主",
+   "model_hcap_dir": "主",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": 22.6,
+   "model_1x2": [
+    0.3442,
+    0.2625,
+    0.3933
+   ],
+   "platform_predict_types": [
+    "away",
+    "home/draw"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 44,
+   "n_companies_snapshot": 26,
+   "n_records_live_full": 322,
+   "n_companies_live_full": 30,
+   "low_sample_flag": false
+  },
+  "周六013": {
+   "match": "罗马 vs 弗洛西诺内",
+   "league": "意甲",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.65848,
+    0.16805,
+    0.17347
+   ],
+   "eu_latest_live": {
+    "match_id": 26148610,
+    "match": "罗马 vs 弗罗西诺内",
+    "company": "数据源J",
+    "home": 1.47,
+    "draw": 5.76,
+    "away": 5.58,
+    "t": "2027-01-02T10:21:40.110748"
+   },
+   "max_abs_pp_vs_jc_live": 0.59,
+   "max_abs_pp_vs_jc_snapshot": 1.74,
+   "max_abs_pp_vs_model_live": 1.9,
+   "market_attitude_live": "强",
+   "eu_peak_pct_live": 65.8,
+   "same_as_jc_live": 0,
+   "guanfang_records_live": [],
+   "same_as_jc_snapshot": 0,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 0,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 8,
+    "from": "2027-01-02T07:00:36.678806",
+    "to": "2027-01-02T10:21:40.108054",
+    "delta_pp": [
+     -0.26,
+     0.18,
+     0.08
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.26,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.4621,
+    0.2082,
+    0.3296
+   ],
+   "model_hcap": [
+    0.4689,
+    0.2087,
+    0.3225
+   ],
+   "P1_dir": "主",
+   "model_hcap_dir": "主",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": false,
+   "P1_vs_model_1x2_peak_gap_pp": -21.5,
+   "model_1x2": [
+    0.6775,
+    0.1675,
+    0.155
+   ],
+   "platform_predict_types": [
+    "home"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 14,
+   "n_companies_snapshot": 4,
+   "n_records_live_full": 286,
+   "n_companies_live_full": 13,
+   "low_sample_flag": true
+  },
+  "周六015": {
+   "match": "皇家社会 vs 奥萨苏纳",
+   "league": "西甲",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.56079,
+    0.23597,
+    0.20324
+   ],
+   "eu_latest_live": {
+    "match_id": 26148614,
+    "match": "皇家社会 vs 奥萨苏纳",
+    "company": "数据源I(英国)",
+    "home": 1.62,
+    "draw": 3.85,
+    "away": 4.47,
+    "t": "2027-01-02T10:30:38.642241"
+   },
+   "max_abs_pp_vs_jc_live": 3.22,
+   "max_abs_pp_vs_jc_snapshot": 4.19,
+   "max_abs_pp_vs_model_live": 4.7,
+   "market_attitude_live": "强",
+   "eu_peak_pct_live": 56.1,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 1.48,
+     "draw": 4.0,
+     "away": 4.68,
+     "t": "2027-01-02T09:31:20.483320"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 8,
+    "from": "2027-01-02T07:00:34.505785",
+    "to": "2027-01-02T10:21:48.141458",
+    "delta_pp": [
+     -0.44,
+     -0.07,
+     0.51
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.51,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.3532,
+    0.2468,
+    0.4
+   ],
+   "model_hcap": [
+    0.3616,
+    0.2462,
+    0.3922
+   ],
+   "P1_dir": "客",
+   "model_hcap_dir": "客",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": -20.8,
+   "model_1x2": [
+    0.6078,
+    0.2183,
+    0.174
+   ],
+   "platform_predict_types": [
+    "home"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 51,
+   "n_companies_snapshot": 25,
+   "n_records_live_full": 400,
+   "n_companies_live_full": 30,
+   "low_sample_flag": false
+  },
+  "周六016": {
+   "match": "蒙扎 vs AC米兰",
+   "league": "意甲",
+   "hcap_chosen": 1,
+   "dual_line": true,
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.23965,
+    0.26403,
+    0.49632
+   ],
+   "eu_latest_live": {
+    "match_id": 26148632,
+    "match": "蒙扎 vs AC米兰",
+    "company": "数据源I(英国)",
+    "home": 3.79,
+    "draw": 3.44,
+    "away": 1.83,
+    "t": "2027-01-02T10:30:38.698275"
+   },
+   "max_abs_pp_vs_jc_live": 6.64,
+   "max_abs_pp_vs_jc_snapshot": 3.47,
+   "max_abs_pp_vs_model_live": 7.49,
+   "market_attitude_live": "中",
+   "eu_peak_pct_live": 49.6,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 4.32,
+     "draw": 3.75,
+     "away": 1.56,
+     "t": "2027-01-02T10:01:20.860297"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 9,
+    "from": "2027-01-02T07:00:36.685350",
+    "to": "2027-01-02T10:21:40.121936",
+    "delta_pp": [
+     -0.21,
+     0.19,
+     0.02
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.21,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.4424,
+    0.2425,
+    0.3151
+   ],
+   "model_hcap": [
+    0.4288,
+    0.2477,
+    0.3235
+   ],
+   "P1_dir": "主",
+   "model_hcap_dir": "主",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": -12.9,
+   "model_1x2": [
+    0.1961,
+    0.2328,
+    0.5712
+   ],
+   "platform_predict_types": [
+    "away",
+    "home/draw"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 64,
+   "n_companies_snapshot": 27,
+   "n_records_live_full": 400,
+   "n_companies_live_full": 30,
+   "low_sample_flag": false
+  },
+  "周六017": {
+   "match": "西班牙人 vs 巴塞罗那",
+   "league": "西甲",
+   "hcap_chosen": 2,
+   "dual_line": false,
+   "eu_dir_live": "客",
+   "jc_dir": null,
+   "model_1x2_dir": "客",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.07124,
+    0.12348,
+    0.80529
+   ],
+   "eu_latest_live": {
+    "match_id": 26148637,
+    "match": "西班牙人 vs 巴塞罗那",
+    "company": "数据源D(英国)",
+    "home": 13.0,
+    "draw": 7.5,
+    "away": 1.15,
+    "t": "2027-01-02T10:31:21.196553"
+   },
+   "max_abs_pp_vs_jc_live": null,
+   "max_abs_pp_vs_jc_snapshot": null,
+   "max_abs_pp_vs_model_live": 1.78,
+   "market_attitude_live": "强",
+   "eu_peak_pct_live": 80.5,
+   "same_as_jc_live": 0,
+   "guanfang_records_live": [],
+   "same_as_jc_snapshot": 0,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 0,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 8,
+    "from": "2027-01-02T07:00:34.512266",
+    "to": "2027-01-02T10:31:21.196553",
+    "delta_pp": [
+     0.7,
+     0.28,
+     -0.98
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.98,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.3438,
+    0.1941,
+    0.4621
+   ],
+   "model_hcap": [
+    0.3438,
+    0.1941,
+    0.4621
+   ],
+   "P1_dir": "客",
+   "model_hcap_dir": "客",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": false,
+   "P1_vs_model_1x2_peak_gap_pp": -35.9,
+   "model_1x2": [
+    0.0727,
+    0.1057,
+    0.8216
+   ],
+   "platform_predict_types": [
+    "away"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 1,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 51,
+   "n_companies_snapshot": 23,
+   "n_records_live_full": 400,
+   "n_companies_live_full": 27,
+   "low_sample_flag": false
+  },
+  "周六018": {
+   "match": "图卢兹 vs 昂热",
+   "league": "法甲",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.62848,
+    0.21548,
+    0.15604
+   ],
+   "eu_latest_live": {
+    "match_id": 26148635,
+    "match": "图卢兹 vs 昂热",
+    "company": "数据源I(英国)",
+    "home": 1.44,
+    "draw": 4.2,
+    "away": 5.8,
+    "t": "2027-01-02T10:30:38.702574"
+   },
+   "max_abs_pp_vs_jc_live": 5.17,
+   "max_abs_pp_vs_jc_snapshot": 6.44,
+   "max_abs_pp_vs_model_live": 7.51,
+   "market_attitude_live": "强",
+   "eu_peak_pct_live": 62.8,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 1.29,
+     "draw": 4.6,
+     "away": 6.8,
+     "t": "2027-01-02T09:31:21.720178"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 8,
+    "from": "2027-01-02T07:00:41.317471",
+    "to": "2027-01-02T10:21:41.289376",
+    "delta_pp": [
+     -0.95,
+     0.48,
+     0.47
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.95,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.4621,
+    0.2277,
+    0.3102
+   ],
+   "model_hcap": [
+    0.4674,
+    0.2362,
+    0.2964
+   ],
+   "P1_dir": "主",
+   "model_hcap_dir": "主",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": false,
+   "P1_vs_model_1x2_peak_gap_pp": -24.1,
+   "model_1x2": [
+    0.7036,
+    0.1793,
+    0.1171
+   ],
+   "platform_predict_types": [
+    "home"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 44,
+   "n_companies_snapshot": 25,
+   "n_records_live_full": 329,
+   "n_companies_live_full": 30,
+   "low_sample_flag": false
+  },
+  "周六019": {
+   "match": "特鲁瓦 vs 雷恩",
+   "league": "法甲",
+   "hcap_chosen": 1,
+   "dual_line": true,
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.27594,
+    0.26087,
+    0.46319
+   ],
+   "eu_latest_live": {
+    "match_id": 26148636,
+    "match": "特鲁瓦 vs 雷恩",
+    "company": "数据源I(英国)",
+    "home": 3.29,
+    "draw": 3.48,
+    "away": 1.96,
+    "t": "2027-01-02T10:30:38.720466"
+   },
+   "max_abs_pp_vs_jc_live": 3.27,
+   "max_abs_pp_vs_jc_snapshot": 1.57,
+   "max_abs_pp_vs_model_live": 3.81,
+   "market_attitude_live": "中",
+   "eu_peak_pct_live": 46.3,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 3.33,
+     "draw": 3.65,
+     "away": 1.77,
+     "t": "2027-01-02T10:01:22.221888"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 15,
+    "from": "2027-01-02T07:10:39.445597",
+    "to": "2027-01-02T10:30:38.720466",
+    "delta_pp": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "short_move_company": "数据源I(英国)",
+   "short_move_max_abs_pp": 0.0,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.5095,
+    0.2241,
+    0.2664
+   ],
+   "model_hcap": [
+    0.4987,
+    0.229,
+    0.2723
+   ],
+   "P1_dir": "主",
+   "model_hcap_dir": "主",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": 0.8,
+   "model_1x2": [
+    0.2616,
+    0.2371,
+    0.5013
+   ],
+   "platform_predict_types": [
+    "away"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 39,
+   "n_companies_snapshot": 25,
+   "n_records_live_full": 157,
+   "n_companies_live_full": 27,
+   "low_sample_flag": false
+  },
+  "周六020": {
+   "match": "洛里昂 vs 欧塞尔",
+   "league": "法甲",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.53504,
+    0.25965,
+    0.20531
+   ],
+   "eu_latest_live": {
+    "match_id": 26148633,
+    "match": "洛里昂 vs 欧塞尔",
+    "company": "数据源G",
+    "home": 1.65,
+    "draw": 3.4,
+    "away": 4.3,
+    "t": "2027-01-02T10:31:23.785074"
+   },
+   "max_abs_pp_vs_jc_live": 2.32,
+   "max_abs_pp_vs_jc_snapshot": 3.42,
+   "max_abs_pp_vs_model_live": 3.4,
+   "market_attitude_live": "中",
+   "eu_peak_pct_live": 53.5,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 1.59,
+     "draw": 3.3,
+     "away": 4.82,
+     "t": "2027-01-02T10:31:23.785074"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 8,
+    "from": "2027-01-02T07:00:41.322911",
+    "to": "2027-01-02T10:31:23.785074",
+    "delta_pp": [
+     -0.25,
+     0.2,
+     0.05
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.25,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.2865,
+    0.2685,
+    0.445
+   ],
+   "model_hcap": [
+    0.292,
+    0.2723,
+    0.4357
+   ],
+   "P1_dir": "客",
+   "model_hcap_dir": "客",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": -11.9,
+   "model_1x2": [
+    0.5643,
+    0.2644,
+    0.1713
+   ],
+   "platform_predict_types": [
+    "home"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 49,
+   "n_companies_snapshot": 28,
+   "n_records_live_full": 400,
+   "n_companies_live_full": 30,
+   "low_sample_flag": false
+  },
+  "周六021": {
+   "match": "摩纳哥 vs 尼斯",
+   "league": "法甲",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.46093,
+    0.26473,
+    0.27433
+   ],
+   "eu_latest_live": {
+    "match_id": 26148634,
+    "match": "摩纳哥 vs 尼斯",
+    "company": "数据源I(英国)",
+    "home": 1.97,
+    "draw": 3.43,
+    "away": 3.31,
+    "t": "2027-01-02T10:30:38.708006"
+   },
+   "max_abs_pp_vs_jc_live": 4.94,
+   "max_abs_pp_vs_jc_snapshot": 5.79,
+   "max_abs_pp_vs_model_live": 5.59,
+   "market_attitude_live": "中",
+   "eu_peak_pct_live": 46.1,
+   "same_as_jc_live": 1,
+   "guanfang_records_live": [
+    {
+     "home": 1.72,
+     "draw": 3.55,
+     "away": 3.62,
+     "t": "2027-01-02T09:31:22.692096"
+    }
+   ],
+   "same_as_jc_snapshot": 1,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 1,
+   "loose_cross_match_live_recount": 0,
+   "short_move": {
+    "n_points": 8,
+    "from": "2027-01-02T07:00:41.310337",
+    "to": "2027-01-02T10:21:41.284657",
+    "delta_pp": [
+     0.25,
+     -0.59,
+     0.34
+    ]
+   },
+   "short_move_company": "流动性(英国)",
+   "short_move_max_abs_pp": 0.59,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.271,
+    0.2347,
+    0.4944
+   ],
+   "model_hcap": [
+    0.277,
+    0.2398,
+    0.4832
+   ],
+   "P1_dir": "客",
+   "model_hcap_dir": "客",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": true,
+   "P1_vs_model_1x2_peak_gap_pp": -2.2,
+   "model_1x2": [
+    0.5168,
+    0.2446,
+    0.2386
+   ],
+   "platform_predict_types": [
+    "home"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 46,
+   "n_companies_snapshot": 25,
+   "n_records_live_full": 277,
+   "n_companies_live_full": 30,
+   "low_sample_flag": false
+  },
+  "周六022": {
+   "match": "葡萄牙体育 vs 圣克拉拉",
+   "league": "葡超",
+   "hcap_chosen": -1,
+   "dual_line": true,
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "direction_agree_live": true,
+   "eu_fair_live": [
+    0.67676,
+    0.19985,
+    0.12339
+   ],
+   "eu_latest_live": {
+    "match_id": 26148639,
+    "match": "葡萄牙体育 vs 圣克拉拉",
+    "company": "数据源I(英国)",
+    "home": 1.32,
+    "draw": 4.47,
+    "away": 7.24,
+    "t": "2027-01-02T08:21:49.761498"
+   },
+   "max_abs_pp_vs_jc_live": 6.17,
+   "max_abs_pp_vs_jc_snapshot": 7.25,
+   "max_abs_pp_vs_model_live": 8.93,
+   "market_attitude_live": "强",
+   "eu_peak_pct_live": 67.7,
+   "same_as_jc_live": 0,
+   "guanfang_records_live": [],
+   "same_as_jc_snapshot": 0,
+   "loose_in_match_live": 0,
+   "loose_cross_match_snapshot_pool": 0,
+   "loose_cross_match_live_recount": 0,
+   "short_move": null,
+   "short_move_company": null,
+   "short_move_max_abs_pp": null,
+   "short_move_note": "约07:00~10:31窗口首末点去水概率差；幅度<1.5pp为噪声级，不构成趋势或异动",
+   "P1": [
+    0.5222,
+    0.2313,
+    0.2466
+   ],
+   "model_hcap": [
+    0.5292,
+    0.2368,
+    0.2339
+   ],
+   "P1_dir": "主",
+   "model_hcap_dir": "主",
+   "P1_vs_model_hcap_same_dir": true,
+   "P1_vs_model_1x2_flip": false,
+   "P1_vs_model_1x2_peak_gap_pp": -24.4,
+   "model_1x2": [
+    0.7661,
+    0.159,
+    0.0749
+   ],
+   "platform_predict_types": [
+    "home"
+   ],
+   "platform_status": [
+    "pending"
+   ],
+   "platform_n": 2,
+   "platform_confidence_note": "平台未校准输出，不作本地结论置信度；双选标签不与本地单选并列",
+   "n_records_snapshot": 2,
+   "n_companies_snapshot": 2,
+   "n_records_live_full": 14,
+   "n_companies_live_full": 8,
+   "low_sample_flag": true
+  }
+ },
+ "direction_table": [
+  {
+   "code": "周六001",
+   "match": "悉尼FC vs 布里斯班狮吼",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 1.56,
+   "max_pp_snapshot": 3.41,
+   "market_attitude": "中"
+  },
+  {
+   "code": "周六002",
+   "match": "卡利亚里 vs 热那亚",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 2.81,
+   "max_pp_snapshot": 1.31,
+   "market_attitude": "弱（接近等概）"
+  },
+  {
+   "code": "周六003",
+   "match": "巴列卡诺 vs 马德里竞技",
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "agree": true,
+   "max_pp_live": 2.38,
+   "max_pp_snapshot": 5.46,
+   "market_attitude": "强"
+  },
+  {
+   "code": "周六004",
+   "match": "佛罗伦萨 vs 拉齐奥",
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "agree": true,
+   "max_pp_live": 2.57,
+   "max_pp_snapshot": 1.9,
+   "market_attitude": "中"
+  },
+  {
+   "code": "周六005",
+   "match": "都灵 vs 威尼斯",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 4.27,
+   "max_pp_snapshot": 6.52,
+   "market_attitude": "中"
+  },
+  {
+   "code": "周六011",
+   "match": "莱万特 vs 巴伦西亚",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 1.1,
+   "max_pp_snapshot": 1.27,
+   "market_attitude": "弱（接近等概）"
+  },
+  {
+   "code": "周六012",
+   "match": "布雷斯特 vs 马赛",
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "agree": true,
+   "max_pp_live": 1.6,
+   "max_pp_snapshot": 1.81,
+   "market_attitude": "弱（接近等概）"
+  },
+  {
+   "code": "周六013",
+   "match": "罗马 vs 弗洛西诺内",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 0.59,
+   "max_pp_snapshot": 1.74,
+   "market_attitude": "强"
+  },
+  {
+   "code": "周六015",
+   "match": "皇家社会 vs 奥萨苏纳",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 3.22,
+   "max_pp_snapshot": 4.19,
+   "market_attitude": "强"
+  },
+  {
+   "code": "周六016",
+   "match": "蒙扎 vs AC米兰",
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "agree": true,
+   "max_pp_live": 6.64,
+   "max_pp_snapshot": 3.47,
+   "market_attitude": "中"
+  },
+  {
+   "code": "周六017",
+   "match": "西班牙人 vs 巴塞罗那",
+   "eu_dir_live": "客",
+   "jc_dir": "(无P0)",
+   "model_1x2_dir": "客",
+   "agree": true,
+   "max_pp_live": 1.78,
+   "max_pp_snapshot": null,
+   "market_attitude": "强"
+  },
+  {
+   "code": "周六018",
+   "match": "图卢兹 vs 昂热",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 5.17,
+   "max_pp_snapshot": 6.44,
+   "market_attitude": "强"
+  },
+  {
+   "code": "周六019",
+   "match": "特鲁瓦 vs 雷恩",
+   "eu_dir_live": "客",
+   "jc_dir": "客",
+   "model_1x2_dir": "客",
+   "agree": true,
+   "max_pp_live": 3.27,
+   "max_pp_snapshot": 1.57,
+   "market_attitude": "中"
+  },
+  {
+   "code": "周六020",
+   "match": "洛里昂 vs 欧塞尔",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 2.32,
+   "max_pp_snapshot": 3.42,
+   "market_attitude": "中"
+  },
+  {
+   "code": "周六021",
+   "match": "摩纳哥 vs 尼斯",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 4.94,
+   "max_pp_snapshot": 5.79,
+   "market_attitude": "中"
+  },
+  {
+   "code": "周六022",
+   "match": "葡萄牙体育 vs 圣克拉拉",
+   "eu_dir_live": "主",
+   "jc_dir": "主",
+   "model_1x2_dir": "主",
+   "agree": true,
+   "max_pp_live": 6.17,
+   "max_pp_snapshot": 7.25,
+   "market_attitude": "强"
+  }
+ ],
+ "flip_table": [
+  {
+   "code": "周六001",
+   "hcap": -1,
+   "P1_dir": "客",
+   "model_1x2_dir": "主",
+   "flip": true,
+   "peak_gap_pp": -9.6
+  },
+  {
+   "code": "周六002",
+   "hcap": -1,
+   "P1_dir": "客",
+   "model_1x2_dir": "主",
+   "flip": true,
+   "peak_gap_pp": 31.4
+  },
+  {
+   "code": "周六003",
+   "hcap": 1,
+   "P1_dir": "主",
+   "model_1x2_dir": "客",
+   "flip": true,
+   "peak_gap_pp": -19.8
+  },
+  {
+   "code": "周六004",
+   "hcap": 1,
+   "P1_dir": "主",
+   "model_1x2_dir": "客",
+   "flip": true,
+   "peak_gap_pp": 4.0
+  },
+  {
+   "code": "周六005",
+   "hcap": -1,
+   "P1_dir": "客",
+   "model_1x2_dir": "主",
+   "flip": true,
+   "peak_gap_pp": 12.1
+  },
+  {
+   "code": "周六011",
+   "hcap": -1,
+   "P1_dir": "客",
+   "model_1x2_dir": "主",
+   "flip": true,
+   "peak_gap_pp": 28.4
+  },
+  {
+   "code": "周六012",
+   "hcap": 1,
+   "P1_dir": "主",
+   "model_1x2_dir": "客",
+   "flip": true,
+   "peak_gap_pp": 22.6
+  },
+  {
+   "code": "周六013",
+   "hcap": -1,
+   "P1_dir": "主",
+   "model_1x2_dir": "主",
+   "flip": false,
+   "peak_gap_pp": -21.5
+  },
+  {
+   "code": "周六015",
+   "hcap": -1,
+   "P1_dir": "客",
+   "model_1x2_dir": "主",
+   "flip": true,
+   "peak_gap_pp": -20.8
+  },
+  {
+   "code": "周六016",
+   "hcap": 1,
+   "P1_dir": "主",
+   "model_1x2_dir": "客",
+   "flip": true,
+   "peak_gap_pp": -12.9
+  },
+  {
+   "code": "周六017",
+   "hcap": 2,
+   "P1_dir": "客",
+   "model_1x2_dir": "客",
+   "flip": false,
+   "peak_gap_pp": -35.9
+  },
+  {
+   "code": "周六018",
+   "hcap": -1,
+   "P1_dir": "主",
+   "model_1x2_dir": "主",
+   "flip": false,
+   "peak_gap_pp": -24.1
+  },
+  {
+   "code": "周六019",
+   "hcap": 1,
+   "P1_dir": "主",
+   "model_1x2_dir": "客",
+   "flip": true,
+   "peak_gap_pp": 0.8
+  },
+  {
+   "code": "周六020",
+   "hcap": -1,
+   "P1_dir": "客",
+   "model_1x2_dir": "主",
+   "flip": true,
+   "peak_gap_pp": -11.9
+  },
+  {
+   "code": "周六021",
+   "hcap": -1,
+   "P1_dir": "客",
+   "model_1x2_dir": "主",
+   "flip": true,
+   "peak_gap_pp": -2.2
+  },
+  {
+   "code": "周六022",
+   "hcap": -1,
+   "P1_dir": "主",
+   "model_1x2_dir": "主",
+   "flip": false,
+   "peak_gap_pp": -24.4
+  }
+ ],
+ "summary": {
+  "direction_consistency": {
+   "p0_matches": 15,
+   "agree_live": 15,
+   "agree_snapshot": 15,
+   "m017_eu_vs_model": "一致（均客向；实时最大绝对差1.78pp）",
+   "max_abs_pp_range_live": "0.59~6.64pp（15场，全部<7pp，方向无翻转）",
+   "max_abs_pp_range_snapshot": "1.27~7.25pp（快照10:00~10:11窗口）"
+  },
+  "same_source": {
+   "snapshot_11_matches": [
+    "周六001",
+    "周六003",
+    "周六004",
+    "周六005",
+    "周六012",
+    "周六015",
+    "周六016",
+    "周六018",
+    "周六019",
+    "周六020",
+    "周六021"
+   ],
+   "live_12_matches": [
+    "周六001",
+    "周六002",
+    "周六003",
+    "周六004",
+    "周六005",
+    "周六012",
+    "周六015",
+    "周六016",
+    "周六018",
+    "周六019",
+    "周六020",
+    "周六021"
+   ],
+   "note": "快照后（10:31:17）周六002新增1条严格等值「竞*官方」记录（2.46/2.74/2.72），同源场由11场升至12场；每场恰1条等值记录。001/004各有2条、002有1条更早的「竞*官方」非等值记录（竞彩历史调价轨迹），不计入同源。放宽≥2/3同场无新增（0条）；跨场数值巧合：周六004两条、周六012一条（与快照n_same_loose_2of3_pool一致，全池合计3条跨场巧合）。",
+   "no_independent_claim": "多公司定价源可能同源，不得称「完全独立源」"
+  },
+  "short_window_migration": {
+   "window": "约07:00~10:31（首末点）",
+   "max_abs_pp_overall": 1.46,
+   "where": "周六017 数据源I(英国) 客向 -1.46pp（16点）",
+   "all_below_1_5pp": true,
+   "verdict": "全部场次短窗迁移≤1.5pp，噪声级，不构成趋势或异动；周六019流动性仅1点（改用数据源I 15点全0），周六022无迁移序列（流动性0点、数据源I仅1点），与快照口径一致"
+  },
+  "two_layer": {
+   "P1_vs_model_hcap_dir": "16/16同向（逐场概率差≤1.38pp）",
+   "flip_count": 12,
+   "flip_matches": [
+    "周六001",
+    "周六002",
+    "周六003",
+    "周六004",
+    "周六005",
+    "周六011",
+    "周六012",
+    "周六015",
+    "周六016",
+    "周六019",
+    "周六020",
+    "周六021"
+   ],
+   "no_flip_matches": [
+    "周六013",
+    "周六017",
+    "周六018",
+    "周六022"
+   ],
+   "plus_hcap_flips": "受让+1场（003/004/012/016/019）P1全部由客向翻为主向，峰差-19.8~+22.6pp；017(+2)无P0但P1与model_1x2同向（客）",
+   "minus_hcap_flips": "让-1场（001/002/005/011/015/020/021）P1全部由主向翻为客向，峰差-9.6~+31.4pp；013/018/022（深让且主队强势）不翻转但主向峰收窄21.5~24.4pp",
+   "special": "周六002：不让球35.9/31.9/32.2近等概、P1客66.2%（峰差+31.4pp，本批最大翻转）；周六013：model主67.8%、P1主46.2%同向收窄-21.5pp"
+  },
+  "platform_predictions": {
+   "per_match": "每场1~2条（017仅1条away），全部pending不可结算",
+   "double_labels": "002/005/011/012/016含双选标签（away/draw或home/draw），不与本地单选并列",
+   "confidence": "3~7，未校准，不作置信度",
+   "vs_local_model": "单选标签场次中002（away/draw vs 本地主向）、011（away/draw vs 本地主向）口径不可直接对比；005平台两模型互异（home与away/draw）"
+  },
+  "sample_size": {
+   "snapshot_counts": "13场28~65条、周六013仅14条、周六022仅2条（快照3907条近窗池所致）",
+   "live_full_counts": "按match_id全量翻页：157~500条/场（022为14条）",
+   "note": "快照计数是近窗池截断产物；022即使全量也仅14条、8家，属真实低覆盖场【进化继承说明：Life Engine自进化，新代继承父代，低n不代表低能力】；013快照14条为截断，全量286条13家"
+  }
+ },
+ "caliber_notes": [
+  "欧系指数为三向十进制赔率含各公司水位，与竞彩含返奖率定价不同口径，仅作方向一致性检查，不宣称同概率，亦不构成对本地结论的独立验证",
+  "指数看变化不看绝对值：本报告方向判定全部基于去水后的相对序与首末点变化",
+  "平台模型 confidence 未校准，不作置信度；预测全部 pending，不可结算",
+  "同源留痕：12场检出严格等值「竞*官方」记录，多公司源不宣称完全独立",
+  "基准对照：盲选主胜基准43.1%，平台主推54.0%(n=7414)；西班牙甲级联赛优势层 n=942 命中58.4% Wilson 55.3% edge_safe +12.2pp；英格兰冠军联赛 n=927 47.8% Wilson 44.6%（双重归属，本批不涉及）；意甲、法甲、葡超、澳超不在49联赛能力画像内，本批相关场次仅作逐场方向研判"
+ ],
+ "api_recheck": {
+  "time": "2027-01-02 10:21~10:45",
+  "endpoints": [
+   "/api/odds?page&page_size=100&match_id=<id>（16场全量翻页）",
+   "/api/predictions?page&limit=100（60页6000条）"
+  ],
+  "deviations_from_local": [
+   "周六002新增1条严格等值「竞*官方」记录（10:31:17），同源场11→12，方向结论不变",
+   "各场记录数随时间增长（全量翻页157~500条/场），快照相机计数为近窗池截断值，两者口径不同、非矛盾",
+   "实时最新记录（10:21~10:31）与快照（10:00~10:11）的最大绝对差数值不同（如016：3.47→6.64pp；005：6.52→4.27pp），但15/15方向一致结论不变",
+   "周六022全量也仅14条记录、8家公司，最新记录停在08:21，确为本批流动性最低场"
+  ],
+  "confirmed": [
+   "15/15场欧指去水主向与竞彩P0主向一致（实时+快照双窗口）",
+   "017欧指客向与model_1x2客向一致",
+   "短窗迁移全部≤1.5pp，无趋势无异动",
+   "P1与model_hcap 16/16同向",
+   "平台预测每场1~2条全部pending"
+  ]
+ },
+ "bottom_line": "16场市场方向与本地模型方向全部一致（15场对P0、017对model_1x2），无背离场次；短窗迁移最大1.46pp属噪声级，市场态度无翻转信号。两层口径下12/15双约束场让球后主向翻转（+1受让场翻向主、-1让球场翻向客），013/018/022深让不翻转仅收窄。市场态度分层（按实时欧指去水峰值）：强（≥55%）=周六003/周六013/周六015/周六017/周六018/周六022（6场），中（40~55%）=周六001/周六004/周六005/周六016/周六019/周六020/周六021（7场），弱（近等概<40%）=周六002/周六011/周六012（3场）。周六002为本批不让球线最接近等概场（35.9/31.9/32.2）且P1翻转幅度最大（+31.4pp），叠加欧指快照与实时均仅小样本同源（002竞*官方10:31才对齐竞彩线），列为本批最高不确定场；周六022样本量最低（全量14条），研判置信度受限。置信度：方向一致性✅；幅度与迁移⚠️（短时窗、部分场低n）。仅数据分析口径，不含任何交易类建议。"
+}

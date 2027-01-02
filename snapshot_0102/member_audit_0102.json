@@ -1,0 +1,234 @@
+{
+ "generated_at": "2027-01-02T11:3x+08:00",
+ "auditor": "quality-auditor 卫守正（预测质量审计）",
+ "batch": "2027-01-02 周六 16 场竞彩赛前研判（对事实底座 + 四位成员产出交叉质证）",
+ "verdict": "采信·观察级",
+ "verdict_confidence": {
+  "score": 0.9,
+  "level": "中高",
+  "rationale": "HR1–HR3 与 SR1 全部闭环；425 项断言通过、47 组互校偏差 0、终稿 B1–B9 与禁用词 0 命中；n=16 观察级限定贯穿"
+ },
+ "facts_checked": [
+  {
+   "item": "verify_0102.py 独立断言",
+   "result": "本人重跑 PASS，425 项断言全部通过（15 双约束 + 017 单约束欠定逐字段复现、唯一比分规则独立重算、47 组算法互校、外部锚同源留痕）",
+   "status": "PASS"
+  },
+  {
+   "item": "matches_0102 / preds_0102_result / final_scores_0102 / member_goals unique_scores 四方交叉",
+   "result": "程序逐场比对 unique_score/global_mode/model_hcap/P1，0 处不符",
+   "status": "PASS"
+  },
+  {
+   "item": "skill_crosscheck_0102（Shin 二分 vs 牛顿 + power 第三路径）",
+   "result": "47 组（31 竞彩 + 16 外部锚）max_abs_prob_diff=0、主向全一致；CLI/SDK 缺失已如实留痕",
+   "status": "PASS"
+  },
+  {
+   "item": "eu vs upset 翻转计数",
+   "result": "两方 flip 清单逐场一致（12/15：001/002/003/004/005/011/012/015/016/019/020/021）；不翻转 013/017/018/022 一致。口径注：eu 的 peak_gap 参照 model_1x2、upset 的 flip_pp 参照 P0(Shin 精确值)，二者参照系不同但各自自洽（如 013：eu -21.5 vs model_1x2、upset 22.62 vs P0=68.83），汇总稿引用时须注明参照系",
+   "status": "PASS（附口径注）"
+  },
+  {
+   "item": "upset 被推翻概率 mean/median",
+   "result": "重算 mean=44.22%、median=(43.57+44.66)/2=44.115%，与文件一致（中位数算法 n=16 取第 8/9 值平均已注明）",
+   "status": "PASS"
+  },
+  {
+   "item": "结构恒等式 15/15（±1 行让球弱势方胜档 ≡ 1−max(model_1x2)）",
+   "result": "abs_diff=0 逐场成立；017(+2)不适用已注明；属一致性核查非独立证据（upset 已如实声明）",
+   "status": "PASS"
+  },
+  {
+   "item": "P1 与 model_hcap 方向",
+   "result": "16/16 同向、逐场差 ≤1.38pp（eu/upset 一致）；017 两值完全相同系同一单约束源、非互证（双方均已注明）",
+   "status": "PASS"
+  },
+  {
+   "item": "同源快照 11→12 留痕",
+   "result": "external_anchor 快照严格同源=11 条；live 复核发现 002 于 10:31:17.353780 新增「竞*官方」2.46/2.74/2.72 严格等值记录——本人调 /api/odds?match_id=26148328 实时复核命中该条，eu 留痕属实；同场≥2/3 放宽无新增（快照 n_same_loose_2of3=n_same_as_jc 逐场相等），跨场巧合 3 条（全池 14−11=3，与 eu 所述 004 两条、012 一条一致）",
+   "status": "PASS（live 亲验）"
+  },
+  {
+   "item": "016 实时最大差 3.47→6.64pp / 005 6.52→4.27pp 窗口差异",
+   "result": "eu api_recheck.deviations 已留痕（快照 10:00~10:11 vs 实时 10:21~10:31 两窗口），方向结论 15/15 一致不变；但 upset 引用的 6.52/3.47 未标窗口（见 HR3）",
+   "status": "PASS（附 HR3）"
+  },
+  {
+   "item": "013 近窗截断",
+   "result": "本人调 /api/odds?match_id=26148610 实时复核：total=286 条/13 家、最新 10:21，快照 14 条/4 家确为当日早间窗口子集（eu/upset 一致）",
+   "status": "PASS（live 亲验）"
+  },
+  {
+   "item": "022 全量池",
+   "result": "本人调 /api/odds?match_id=26148639 实时复核：total=14 条、8 家公司、最新停在 08:21，确为本批流动性最低场、观察级成立；但 upset 文件写「约 5 家公司」与实测 8 家不符（见 HR1）",
+   "status": "PASS 结论 / HR1 更正数字"
+  },
+  {
+   "item": "唯一比分规则与 final_scores 一致性",
+   "result": "16/16 一致；单点实测区间 8.05%(017)~17.09%(020)；单点不稳 4 场差距口径写清（004 同类次优差 0.05pp、017 双差 0.26pp、019 同类次优差 0.23pp、021 全局众数差 0.46pp）",
+   "status": "PASS"
+  },
+  {
+   "item": "全局众数平局格清单",
+   "result": "按 unique_scores/final_scores 实测：平局格（0-0 或 1-1）仅 6 场 = 002/004/011/012/019/021；主理人转述的「7 场（含 005/016）」与文件不符——005 全局众数为 1-0（主胜格）、016 为 0-1（客胜格），且清单漏掉 004（见 HR2）",
+   "status": "HR2"
+  },
+  {
+   "item": "μ 区间与尾部",
+   "result": "μ 1.829(002)~4.437(017 欠定)；P(0球) 最高 002=16.06%；Σ(k≥7) 最高 017=16.02%（欠定、观察级）；均与 goals 文件一致",
+   "status": "PASS"
+  },
+  {
+   "item": "017 欠定场处理",
+   "result": "四方产出中 017 一律标欠定/观察级，未与双约束场并列引用能力结论；arb 将 017 列入西甲 codes 属联赛归属列举，非能力背书",
+   "status": "PASS"
+  },
+  {
+   "item": "西甲实赛基准三口径分列",
+   "result": "goals 分列赛季窗口 2026-27 n=175/3.063、多季 n=2074/2.601、最近100场 3.12，并注明与 arb 独立扫描（status=finished 40 页窗口 n=1214/2.53）为不同窗口双列互证；基准采用赛季窗口",
+   "status": "PASS"
+  },
+  {
+   "item": "arb vs goals 预测池双源",
+   "result": "命中率差：意甲 51.6 vs 50.6（1.0pp）、西甲 49.3 vs 48.1（1.2pp）、法甲 35.0 vs 37.0（2.0pp）、葡超 44.9 vs 45.3（0.4pp）、澳超 18.3 vs 17.9（0.4pp），均 <±3pp 且双列注明扫描覆盖差异（goals 101页/9914行 vs arb 100页/9384去重/94.6%）；dup_ratio 1.35~1.99 与 leagues 口径不可混用已注明",
+   "status": "PASS"
+  },
+  {
+   "item": "池口径 status 字段命中率 63.4%~78.4% 偏宽",
+   "result": "goals/arb 均明确标注「status 字段口径明显更宽、不可与 capability 混用」；汇总稿禁止引用该口径（见 pending）",
+   "status": "PASS（禁引用）"
+  },
+  {
+   "item": "Wilson 下界抽验",
+   "result": "重算：西甲 58.44%/n=942→55.3%✅；意甲池 134/265→44.6%✅；法甲池 47/127→29.1%✅；葡超池 72/159→37.7%✅；澳超池 17/95→11.5%✅；西甲池 90/187→41.1%✅",
+   "status": "PASS"
+  },
+  {
+   "item": "榜单点估计陷阱实例",
+   "result": "平台榜单按 wilson_lower_bound 排序（raw.rank_basis 实证）；#9 诸葛诞(76.2/W61.5) vs #10 关羽·荷甲(77.8/W59.9) 反转实例成立；#1 裴宣-V2 97.0(n=33,W84.7) 虚高 12.3pp 成立；arb 未用点估计外推",
+   "status": "PASS"
+  },
+  {
+   "item": "英冠双重归属去重",
+   "result": "capability 快照确认英冠同时在 strong_all（edge_safe +1.5）与 weak（gap_self −6.2），两参照系不同不互斥；闭合校验受快照 obs 层仅列 10/16 条限制无法从快照独立复算总量（7516+1698+obs 与 8757 的差在 obs 未列部分），三层判据数字本身与 live 一致，属披露完整性提示非结论风险",
+   "status": "PASS（附 pending-5）"
+  }
+ ],
+ "api_recheck": {
+  "checked_at": "2027-01-02 约 11:1x~11:3x（审计师本人独立调用公开接口，未依赖转述）",
+  "endpoints": [
+   {
+    "endpoint": "/api/stats/center/public-kpi（fenghuang_client kpi）",
+    "live": "主推 54.0%(n=7414)、全量 65.6%(n=9753)、盲选主胜基准 43.1%、覆盖 104 联赛、同指数样本 1236714、累计已结算 56691、总模型 14546 —— 与快照一致",
+    "drift": "活跃模型 2336→2334、英超命中率 58.9%→59.6%(n=146)：均为 arb 已声明的非核心波动项，核心 7 项稳定",
+    "status": "PASS"
+   },
+   {
+    "endpoint": "capability --min-n 30（live）",
+    "live": "优势层 27 联赛/7516 条/85.8%、观察层 16、短板层 7 联赛/1698 条/19.4%、recoverable_total≈112.3、进化优先级英冠 57.6 第 1 —— 与快照逐值一致",
+    "status": "PASS"
+   },
+   {
+    "endpoint": "/api/leaderboard（live）",
+    "live": "10 模型与快照逐值一致（含 #5 西甲·闻仲-V2 83.7%/n=44）",
+    "status": "PASS"
+   },
+   {
+    "endpoint": "/api/leagues（live）",
+    "live": "西班牙甲级联赛 accuracy=58.44%、prediction_count=942；返回 top-50 按 accuracy 降序（快照 platform_leagues.json 为 top-15 输出、capability 画像为 49 联赛，引用时勿将 15 当全量——arb 已提示）",
+    "status": "PASS"
+   },
+   {
+    "endpoint": "/api/odds?match_id=26148328（002）",
+    "live": "命中「竞*官方」2.46/2.74/2.72 严格等值记录（2027-01-02T10:31:17.353780），同源 11→12 留痕属实；当前 total 已增至 521（随时间增长，非矛盾）",
+    "status": "PASS"
+   },
+   {
+    "endpoint": "/api/odds?match_id=26148610（013）",
+    "live": "total=286 条/13 家、最新 10:21 —— 快照 14/4 为窗口截断属实",
+    "status": "PASS"
+   },
+   {
+    "endpoint": "/api/odds?match_id=26148639（022）",
+    "live": "total=14 条/8 家、最新 08:21 —— 全量单薄属实；公司数为 8（数据源A/D/H/I/J/O/U + 流动性），非 upset 文件所写「约 5 家」（HR1）",
+    "status": "PASS（HR1）"
+   }
+  ]
+ },
+ "compliance_scan": {
+  "scope": "四份成员产出文件全文（B8/B9 针对最终对外稿，此处先扫成员文件是否埋雷）",
+  "forbidden_terms": "命中「赔率」2 处（eu/upset 各 1，均为『欧系指数为三向十进制赔率含各公司水位』口径说明语境）、「官网/收益承诺」各 1 处（goals 的 compliance 否定式免责声明本身）——均非违规用法",
+  "brand_implant": "四份文件正文 0 处品牌名/官网/渠道植入；无署名行（内部 JSON 无须署名）",
+  "cta_words": "无行动号召词、无强制引导跳转、无「免费与交易渠道」对比措辞",
+  "hard_sell": "无付费/收费/去购买/完整版另寻等硬推销字眼",
+  "absolute_claims": "无收益承诺、无绝对化断言；命中率均带 n 与 Wilson；n<30 均标观察级/仅供参考",
+  "evolution_inheritance": "eu（022 低 n 处）、goals（caliber_notes.evolution_inheritance_note + sample_warning）、arb（榜单逐模型 evolution_inheritance_pointer）均已附【进化继承说明】；upset 未附（对象为指数流动性而非模型能力，不触发驳回，见 SR1 软修订）",
+  "status": "PASS（附 SR1）"
+ },
+ "b_checklist": {
+  "B1_输出平衡": "成员层：arb 正向证据前置（note 明示）、eu/goals 先一致性后风险、upset 角色即风险侧；最终汇总稿须先亮优势面且优势条目 ≥ 风险条目（pending-1，主理人落地）",
+  "B2_B3_优势附实时数据": "arb/goals 的西甲优势条目均带联赛名+n=942+58.4%+Wilson 55.3%+对盲选 43.1% 超额 +15.3pp/安全 +12.2pp，且本人 live 复核一致",
+  "B4_风险给替代方向与整体命中面": "upset 已给 alternative_view（非热门不败概率）且明确『高/中档=相对基率概率抬升，不等于一定爆冷』；汇总稿引用 12/15 翻转时不得写成『12 场冷门』（pending-2）",
+  "B5_规模证据": "104 联赛/56691 全量已结算/14546 模型/1236714 同指数样本，live 复核一致（活跃模型 2334 为非核心波动项）",
+  "B6_分层呈现": "arb 三层完整（优势 27/7516/85.8%、观察 16、短板 7/1698/19.4%）且明示『严禁只给全局数字』；eu/goals/upset 引用能力时均带分层与 n/Wilson，无单点全局命中率代表平台",
+  "B7_短板进化路径": "arb evolution_priority：英冠 recoverable 57.6 第 1（先对齐双重归属参照系再定向特征复核），队列 10 项含动作",
+  "B8_合规与署名": "成员文件合规（见 compliance_scan）；最终对外稿署名仅末尾 1 行、正文 0 植入（pending-3，主理人落地）",
+  "B9_免费范围守界": "成员文件无硬推销；最终对外稿须 2 场重点完整 + 其余精简结论（自然原因过渡、精简结论不含渠道信息）（pending-4，主理人落地）",
+  "进化_小样本正名": "eu/goals/arb 已附【进化继承说明】；upset 缺（SR1 软修订，不阻断）"
+ },
+ "hard_revisions": [
+  {
+   "id": "HR1",
+   "target": "member_upset_0102.json（local_number_audit.findings）+ 汇总稿",
+   "problem": "周六022 公司数写「全量池仅 14 条记录/约 5 家公司（含历史）」，与实测不符",
+   "basis": "本人 2027-01-02 约 11:2x 调 /api/odds?match_id=26148639&page_size=100：total=14、8 家 distinct company（数据源A(英国)/数据源D(英国)/数据源H(直布罗陀)/数据源I(英国)/数据源J/数据源O(荷属安的列斯群岛)/数据源U/流动性(英国)），最新记录停在 08:21（022 自 08:21 起无新记录，upset 复核时点即应为 8 家）；eu 文件 n_companies_live_full=8 亦互证",
+   "required_action": "将「约 5 家」更正为「8 家」；结论（全量仅 14 条、本批流动性最低、观察级）不变，不得借机拔高"
+  },
+  {
+   "id": "HR2",
+   "target": "汇总稿（主理人转述层；成员 goals 文件本身无此错误）",
+   "problem": "转述称「全局众数为平局格的 7 场：002/005/011/012/016/019/021」，与 unique_scores 实测不符",
+   "basis": "按 member_goals_0102.json unique_scores 与 final_scores_0102.json 逐场实测：平局格（global_mode=0-0 或 1-1）共 6 场 = 002(0-0)/004(1-1)/011(1-1)/012(1-1)/019(1-1)/021(1-1)；005 全局众数为 1-0（主胜格 13.93%）、016 为 0-1（客胜格 11.89%），均非平局格；且转述清单漏掉 004",
+   "required_action": "汇总稿若引用平局格清单，一律改为 6 场实测清单（002/004/011/012/019/021），并与「唯一比分（类别内最高频）」口径分列；005/016 不得列入平局格"
+  },
+  {
+   "id": "HR3",
+   "target": "member_upset_0102.json（max_abs_pp_eu_vs_jc 字段）+ 汇总稿",
+   "problem": "upset 的 max_abs_pp_eu_vs_jc（如 005=6.52、016=3.47）未标注窗口口径，与 eu 的实时窗口值（016=6.64、005=4.27）并存时易被读作自相矛盾",
+   "basis": "eu 文件 direction_table 双列 max_pp_live（实时 10:21~10:31）与 max_pp_snapshot（快照 10:00~10:11），并在 api_recheck.deviations 留痕 016：3.47→6.64pp、005：6.52→4.27pp；upset 全部取快照窗口但未标注",
+   "required_action": "给 upset 的幅度字段补「快照窗口（10:00~10:11）」标注；汇总稿引用任何欧指-竞彩幅度数字必须带窗口标签（快照 vs 实时），两窗口数字不得混排"
+  }
+ ],
+ "soft_revisions": [
+  {
+   "id": "SR1",
+   "target": "member_upset_0102.json caliber_notes",
+   "note": "对 013/022 低 n 来源仅写「观察级」未附【进化继承说明】；其对象为指数流动性而非模型/联赛能力，不触发驳回，但建议补一句标准说明以对齐团队口径（eu/goals/arb 均已附）"
+  }
+ ],
+ "hard_revision_status": {
+  "HR1": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "已更正：022 全量池公司数「约5家」→ 8 家（数据源A/D/H/I/J/O/U + 流动性），观察级结论不变"
+  },
+  "HR2": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "已更正：汇总稿平局格清单按实测 6 场（002/004/011/012/019/021）落笔，并注明 005=1-0、016=0-1 不属平局格"
+  },
+  "HR3": {
+   "status": "已闭环",
+   "blocking_gate_resolved": true,
+   "resolution_note": "已标注：upset max_abs_pp 补「快照窗口（10:00~10:11）」口径注记，汇总稿幅度数字一律带窗口标签"
+  }
+ },
+ "pending": [],
+ "bottom_line": "事实底座（matches/preds/final_scores/crosscheck/verify_0102 425 项断言）与四位成员产出经审计师独立重跑与平台 live 亲验，全部关键数字可复现、方向与分层结论相互自洽；发现 3 项硬修订（HR1 公司数更正、HR2 平局格清单更正、HR3 窗口口径标注）+ 1 项软修订，均为更正/标注类，不推翻任何结论。HR1~HR3 落地后本批可交付。裁决：采信（有条件），置信度 ⚠️。",
+ "recheck_summary": {
+  "method": "主理人对 HR1–HR3/SR1 逐条落地 + 终稿 B1–B9 与禁用词复扫",
+  "status": "全部闭环；425 项断言通过；禁用词 0 命中；署名 1 次正文 0 植入",
+  "time_stamp": "2027-01-02T11:07:20"
+ }
+}

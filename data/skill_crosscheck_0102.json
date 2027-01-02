@@ -1,0 +1,1600 @@
+{
+ "generated_at": "2027-01-02T10:25:29",
+ "cli_status": "本轮 sports-skills CLI 与 SDK 在环境中缺失，未调用；改用独立牛顿法 Shin 求解器互校，该实现与本地二分法求解路径不同，仅升格工程实现正确性，不构成独立数据源验证。",
+ "local_engine": "goals_engine_v2.shin_devig (Shin 1993, 二分法)",
+ "independent_check": "shin_newton (Shin 1993, 牛顿法) + power_devig 第三路径对照",
+ "n_odds_sets": 47,
+ "n_jc_sets": 31,
+ "n_external_sets": 16,
+ "max_abs_prob_diff": 0.0,
+ "all_match": true,
+ "all_main_dir_agree": true,
+ "note": "31 组竞彩盘口（15 场双盘口×2 + 017 单行让+2）+ 16 组多公司三向指数锚 = 47 组赔率全覆盖；属同源赔率的独立算法互校层，只升格工程实现正确性，不构成独立数据源对预测结论的验证。平台指数池内 11 条「竞*官方」与竞彩标准三向完全一致的同源记录（11 场），已留痕，不宣称完全独立。周六017 不让球未开售，仅让+2 单行拟合，欠定观察级。",
+ "rows": [
+  {
+   "no": 1,
+   "code": "周六001",
+   "home": "悉尼FC",
+   "away": "布里斯班狮吼",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      1.63,
+      3.32,
+      4.45
+     ],
+     "newton_shin_fair": [
+      0.55933998,
+      0.25708243,
+      0.18357759
+     ],
+     "local_fair": [
+      0.55933998,
+      0.25708243,
+      0.18357759
+     ],
+     "power_fair": [
+      0.56969525,
+      0.2511031,
+      0.17920165
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.0708506,
+     "local_shin_z": 0.0708506,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13942085,
+     "local_overround": 1.13942085,
+     "power_k": 1.15161,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      2.95,
+      3.42,
+      1.97
+     ],
+     "newton_shin_fair": [
+      0.29393256,
+      0.24901038,
+      0.45705707
+     ],
+     "local_fair": [
+      0.29393256,
+      0.24901038,
+      0.45705707
+     ],
+     "power_fair": [
+      0.29163199,
+      0.24643454,
+      0.46193347
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06982113,
+     "local_shin_z": 0.06982113,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13899492,
+     "local_overround": 1.13899492,
+     "power_k": 1.13908,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      1.68,
+      3.65,
+      3.91
+     ],
+     "newton_shin_fair": [
+      0.54707008,
+      0.23526325,
+      0.21766667
+     ],
+     "local_fair": [
+      0.54707008,
+      0.23526325,
+      0.21766667
+     ],
+     "power_fair": [
+      0.55570909,
+      0.23079636,
+      0.21349455
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06321974,
+     "local_shin_z": 0.06321974,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.12496517,
+     "local_overround": 1.12496517,
+     "power_k": 1.132454,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 2,
+   "code": "周六002",
+   "home": "卡利亚里",
+   "away": "热那亚",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      2.46,
+      2.74,
+      2.72
+     ],
+     "newton_shin_fair": [
+      0.35923612,
+      0.31908574,
+      0.32167814
+     ],
+     "local_fair": [
+      0.35923612,
+      0.31908574,
+      0.32167814
+     ],
+     "power_fair": [
+      0.360085,
+      0.31862762,
+      0.32128738
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06957134,
+     "local_shin_z": 0.06957134,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13911463,
+     "local_overround": 1.13911463,
+     "power_k": 1.134702,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      6.4,
+      3.8,
+      1.39
+     ],
+     "newton_shin_fair": [
+      0.11795836,
+      0.2200021,
+      0.66203954
+     ],
+     "local_fair": [
+      0.11795836,
+      0.2200021,
+      0.66203954
+     ],
+     "power_fair": [
+      0.11279962,
+      0.20818257,
+      0.67901781
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07231184,
+     "local_shin_z": 0.07231184,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13883236,
+     "local_overround": 1.13883236,
+     "power_k": 1.175535,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      2.88,
+      3.1,
+      3.0
+     ],
+     "newton_shin_fair": [
+      0.34616676,
+      0.32154449,
+      0.33228875
+     ],
+     "local_fair": [
+      0.34616676,
+      0.32154449,
+      0.33228875
+     ],
+     "power_fair": [
+      0.34617353,
+      0.32153868,
+      0.33228779
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.0015681,
+     "local_shin_z": 0.0015681,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.0031362,
+     "local_overround": 1.0031362,
+     "power_k": 1.00286,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 3,
+   "code": "周六003",
+   "home": "巴列卡诺",
+   "away": "马德里竞技",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      4.85,
+      3.88,
+      1.48
+     ],
+     "newton_shin_fair": [
+      0.16557262,
+      0.21496072,
+      0.61946666
+     ],
+     "local_fair": [
+      0.16557262,
+      0.21496072,
+      0.61946666
+     ],
+     "power_fair": [
+      0.15943835,
+      0.2066729,
+      0.63388875
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07158942,
+     "local_shin_z": 0.07158942,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.1395932,
+     "local_overround": 1.1395932,
+     "power_k": 1.162839,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      2.2,
+      3.35,
+      2.6
+     ],
+     "newton_shin_fair": [
+      0.40615984,
+      0.25534833,
+      0.33849183
+     ],
+     "local_fair": [
+      0.40615984,
+      0.25534833,
+      0.33849183
+     ],
+     "power_fair": [
+      0.4085561,
+      0.25346794,
+      0.33797596
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06900611,
+     "local_shin_z": 0.06900611,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.1376683,
+     "local_overround": 1.1376683,
+     "power_k": 1.135288,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      4.88,
+      4.16,
+      1.75
+     ],
+     "newton_shin_fair": [
+      0.199899,
+      0.23521447,
+      0.56488653
+     ],
+     "local_fair": [
+      0.199899,
+      0.23521447,
+      0.56488653
+     ],
+     "power_fair": [
+      0.1994315,
+      0.23458875,
+      0.56597976
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.00838306,
+     "local_shin_z": 0.00838306,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.01673122,
+     "local_overround": 1.01673122,
+     "power_k": 1.017121,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 4,
+   "code": "周六004",
+   "home": "佛罗伦萨",
+   "away": "拉齐奥",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      3.2,
+      3.6,
+      1.82
+     ],
+     "newton_shin_fair": [
+      0.26808342,
+      0.23464138,
+      0.4972752
+     ],
+     "local_fair": [
+      0.26808342,
+      0.23464138,
+      0.4972752
+     ],
+     "power_fair": [
+      0.26452743,
+      0.23120058,
+      0.504272
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07040796,
+     "local_shin_z": 0.07040796,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13972833,
+     "local_overround": 1.13972833,
+     "power_k": 1.143283,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      1.73,
+      3.75,
+      3.4
+     ],
+     "newton_shin_fair": [
+      0.52526723,
+      0.22415462,
+      0.25057815
+     ],
+     "local_fair": [
+      0.52526723,
+      0.22415462,
+      0.25057815
+     ],
+     "power_fair": [
+      0.53376444,
+      0.22005083,
+      0.24618473
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07013749,
+     "local_shin_z": 0.07013749,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.138819,
+     "local_overround": 1.138819,
+     "power_k": 1.145368,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      3.3,
+      3.6,
+      1.95
+     ],
+     "newton_shin_fair": [
+      0.27318788,
+      0.24854473,
+      0.47826738
+     ],
+     "local_fair": [
+      0.27318788,
+      0.24854473,
+      0.47826738
+     ],
+     "power_fair": [
+      0.27128339,
+      0.24667884,
+      0.48203778
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.04701009,
+     "local_shin_z": 0.04701009,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.09362859,
+     "local_overround": 1.09362859,
+     "power_k": 1.092693,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 5,
+   "code": "周六005",
+   "home": "都灵",
+   "away": "威尼斯",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      1.95,
+      3.15,
+      3.25
+     ],
+     "newton_shin_fair": [
+      0.46246103,
+      0.27347999,
+      0.26405899
+     ],
+     "local_fair": [
+      0.46246103,
+      0.27347999,
+      0.26405899
+     ],
+     "power_fair": [
+      0.46762254,
+      0.27092243,
+      0.26145503
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06930736,
+     "local_shin_z": 0.06930736,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13797314,
+     "local_overround": 1.13797314,
+     "power_k": 1.138156,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      4.25,
+      3.55,
+      1.61
+     ],
+     "newton_shin_fair": [
+      0.19408663,
+      0.2386839,
+      0.56722947
+     ],
+     "local_fair": [
+      0.19408663,
+      0.2386839,
+      0.56722947
+     ],
+     "power_fair": [
+      0.18918678,
+      0.23271957,
+      0.57809365
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07016931,
+     "local_shin_z": 0.07016931,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13810227,
+     "local_overround": 1.13810227,
+     "power_k": 1.150735,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      2.31,
+      3.03,
+      2.95
+     ],
+     "newton_shin_fair": [
+      0.39731177,
+      0.2969827,
+      0.30570554
+     ],
+     "local_fair": [
+      0.39731177,
+      0.2969827,
+      0.30570554
+     ],
+     "power_fair": [
+      0.39888617,
+      0.29614315,
+      0.30497068
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.05100422,
+     "local_shin_z": 0.05100422,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.10191649,
+     "local_overround": 1.10191649,
+     "power_k": 1.097739,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 6,
+   "code": "周六011",
+   "home": "莱万特",
+   "away": "巴伦西亚",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      2.38,
+      3.0,
+      2.6
+     ],
+     "newton_shin_fair": [
+      0.37277074,
+      0.28884415,
+      0.3383851
+     ],
+     "local_fair": [
+      0.37277074,
+      0.28884415,
+      0.3383851
+     ],
+     "power_fair": [
+      0.37401947,
+      0.2876464,
+      0.33833413
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06911054,
+     "local_shin_z": 0.06911054,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13811679,
+     "local_overround": 1.13811679,
+     "power_k": 1.134179,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      5.4,
+      4.0,
+      1.42
+     ],
+     "newton_shin_fair": [
+      0.14543194,
+      0.20740847,
+      0.64715959
+     ],
+     "local_fair": [
+      0.14543194,
+      0.20740847,
+      0.64715959
+     ],
+     "power_fair": [
+      0.13902406,
+      0.19750684,
+      0.6634691
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07199123,
+     "local_shin_z": 0.07199123,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13941054,
+     "local_overround": 1.13941054,
+     "power_k": 1.170013,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      2.53,
+      3.09,
+      2.6
+     ],
+     "newton_shin_fair": [
+      0.36006378,
+      0.29024896,
+      0.34968726
+     ],
+     "local_fair": [
+      0.36006378,
+      0.29024896,
+      0.34968726
+     ],
+     "power_fair": [
+      0.3605948,
+      0.28946435,
+      0.34994085
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.05177329,
+     "local_shin_z": 0.05177329,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.1034969,
+     "local_overround": 1.1034969,
+     "power_k": 1.098879,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 7,
+   "code": "周六012",
+   "home": "布雷斯特",
+   "away": "马赛",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      2.61,
+      3.3,
+      2.21
+     ],
+     "newton_shin_fair": [
+      0.33675085,
+      0.25941308,
+      0.40383607
+     ],
+     "local_fair": [
+      0.33675085,
+      0.25941308,
+      0.40383607
+     ],
+     "power_fair": [
+      0.33623638,
+      0.25757508,
+      0.40618853
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06948811,
+     "local_shin_z": 0.06948811,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13866075,
+     "local_overround": 1.13866075,
+     "power_k": 1.136124,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      1.48,
+      4.1,
+      4.55
+     ],
+     "newton_shin_fair": [
+      0.61957069,
+      0.2017731,
+      0.17865621
+     ],
+     "local_fair": [
+      0.61957069,
+      0.2017731,
+      0.17865621
+     ],
+     "power_fair": [
+      0.63406335,
+      0.19402672,
+      0.17190993
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07140048,
+     "local_shin_z": 0.07140048,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13935833,
+     "local_overround": 1.13935833,
+     "power_k": 1.162136,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      2.5,
+      3.35,
+      2.3
+     ],
+     "newton_shin_fair": [
+      0.35481464,
+      0.25667951,
+      0.38850584
+     ],
+     "local_fair": [
+      0.35481464,
+      0.25667951,
+      0.38850584
+     ],
+     "power_fair": [
+      0.35496621,
+      0.25498441,
+      0.39004937
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06678468,
+     "local_shin_z": 0.06678468,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13329007,
+     "local_overround": 1.13329007,
+     "power_k": 1.130354,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 8,
+   "code": "周六013",
+   "home": "罗马",
+   "away": "弗洛西诺内",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      1.34,
+      5.05,
+      5.15
+     ],
+     "newton_shin_fair": [
+      0.68827162,
+      0.15769709,
+      0.15403129
+     ],
+     "local_fair": [
+      0.68827162,
+      0.15769709,
+      0.15403129
+     ],
+     "power_fair": [
+      0.7078241,
+      0.14777899,
+      0.14439691
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07208089,
+     "local_shin_z": 0.07208089,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13846322,
+     "local_overround": 1.13846322,
+     "power_k": 1.180716,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      1.95,
+      4.0,
+      2.66
+     ],
+     "newton_shin_fair": [
+      0.46213032,
+      0.20822955,
+      0.32964012
+     ],
+     "local_fair": [
+      0.46213032,
+      0.20822955,
+      0.32964012
+     ],
+     "power_fair": [
+      0.46678724,
+      0.20566016,
+      0.3275526
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06990171,
+     "local_shin_z": 0.06990171,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13876036,
+     "local_overround": 1.13876036,
+     "power_k": 1.140833,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      1.46,
+      5.81,
+      5.66
+     ],
+     "newton_shin_fair": [
+      0.67086959,
+      0.16230551,
+      0.16682491
+     ],
+     "local_fair": [
+      0.67086959,
+      0.16230551,
+      0.16682491
+     ],
+     "power_fair": [
+      0.67467123,
+      0.16045229,
+      0.16487647
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.01702425,
+     "local_shin_z": 0.01702425,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.03372699,
+     "local_overround": 1.03372699,
+     "power_k": 1.039883,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 9,
+   "code": "周六015",
+   "home": "皇家社会",
+   "away": "奥萨苏纳",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      1.48,
+      4.0,
+      4.68
+     ],
+     "newton_shin_fair": [
+      0.61956901,
+      0.20762021,
+      0.17281079
+     ],
+     "local_fair": [
+      0.61956901,
+      0.20762021,
+      0.17281079
+     ],
+     "power_fair": [
+      0.6340279,
+      0.19963572,
+      0.16633638
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07142031,
+     "local_shin_z": 0.07142031,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13935089,
+     "local_overround": 1.13935089,
+     "power_k": 1.162279,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      2.5,
+      3.45,
+      2.23
+     ],
+     "newton_shin_fair": [
+      0.35316011,
+      0.24681726,
+      0.40002262
+     ],
+     "local_fair": [
+      0.35316011,
+      0.24681726,
+      0.40002262
+     ],
+     "power_fair": [
+      0.35308194,
+      0.24487821,
+      0.40203984
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06934134,
+     "local_shin_z": 0.06934134,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13828557,
+     "local_overround": 1.13828557,
+     "power_k": 1.136162,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      1.62,
+      3.85,
+      4.47
+     ],
+     "newton_shin_fair": [
+      0.57768299,
+      0.22866994,
+      0.19364707
+     ],
+     "local_fair": [
+      0.57768299,
+      0.22866994,
+      0.19364707
+     ],
+     "power_fair": [
+      0.58568487,
+      0.22426897,
+      0.19004616
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.05103054,
+     "local_shin_z": 0.05103054,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.10073786,
+     "local_overround": 1.10073786,
+     "power_k": 1.108923,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 10,
+   "code": "周六016",
+   "home": "蒙扎",
+   "away": "AC米兰",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      4.32,
+      3.75,
+      1.56
+     ],
+     "newton_shin_fair": [
+      0.1900597,
+      0.22384134,
+      0.58609897
+     ],
+     "local_fair": [
+      0.1900597,
+      0.22384134,
+      0.58609897
+     ],
+     "power_fair": [
+      0.18447371,
+      0.2172301,
+      0.59829619
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.0709032,
+     "local_shin_z": 0.0709032,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13917379,
+     "local_overround": 1.13917379,
+     "power_k": 1.155129,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      2.03,
+      3.5,
+      2.77
+     ],
+     "newton_shin_fair": [
+      0.442413,
+      0.24248263,
+      0.31510437
+     ],
+     "local_fair": [
+      0.442413,
+      0.24248263,
+      0.31510437
+     ],
+     "power_fair": [
+      0.44649584,
+      0.24010684,
+      0.31339732
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06996497,
+     "local_shin_z": 0.06996497,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13933595,
+     "local_overround": 1.13933595,
+     "power_k": 1.13882,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      4.1,
+      3.5,
+      1.66
+     ],
+     "newton_shin_fair": [
+      0.20416097,
+      0.24445285,
+      0.55138619
+     ],
+     "local_fair": [
+      0.20416097,
+      0.24445285,
+      0.55138619
+     ],
+     "power_fair": [
+      0.19983033,
+      0.23937744,
+      0.56079224
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06689263,
+     "local_shin_z": 0.06689263,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13202636,
+     "local_overround": 1.13202636,
+     "power_k": 1.141248,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 11,
+   "code": "周六017",
+   "home": "西班牙人",
+   "away": "巴塞罗那",
+   "pairs": {
+    "竞彩让球": {
+     "odds": [
+      2.56,
+      4.25,
+      1.95
+     ],
+     "newton_shin_fair": [
+      0.34380839,
+      0.19408384,
+      0.46210777
+     ],
+     "local_fair": [
+      0.34380839,
+      0.19408384,
+      0.46210777
+     ],
+     "power_fair": [
+      0.34187385,
+      0.19164466,
+      0.46648149
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07000296,
+     "local_shin_z": 0.07000296,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13873963,
+     "local_overround": 1.13873963,
+     "power_k": 1.141814,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      10.0,
+      7.2,
+      1.15
+     ],
+     "newton_shin_fair": [
+      0.07132139,
+      0.10805959,
+      0.82061902
+     ],
+     "local_fair": [
+      0.07132139,
+      0.10805959,
+      0.82061902
+     ],
+     "power_fair": [
+      0.06235965,
+      0.09264708,
+      0.84499328
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.05940745,
+     "local_shin_z": 0.05940745,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.10845411,
+     "local_overround": 1.10845411,
+     "power_k": 1.205096,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 12,
+   "code": "周六018",
+   "home": "图卢兹",
+   "away": "昂热",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      1.29,
+      4.6,
+      6.8
+     ],
+     "newton_shin_fair": [
+      0.71574435,
+      0.17549522,
+      0.10876043
+     ],
+     "local_fair": [
+      0.71574435,
+      0.17549522,
+      0.10876043
+     ],
+     "power_fair": [
+      0.73756,
+      0.16133073,
+      0.10110927
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07373789,
+     "local_shin_z": 0.07373789,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13964393,
+     "local_overround": 1.13964393,
+     "power_k": 1.195433,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      1.95,
+      3.7,
+      2.81
+     ],
+     "newton_shin_fair": [
+      0.4620883,
+      0.22769089,
+      0.31022082
+     ],
+     "local_fair": [
+      0.4620883,
+      0.22769089,
+      0.31022082
+     ],
+     "power_fair": [
+      0.46703747,
+      0.22502603,
+      0.30793649
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06989383,
+     "local_shin_z": 0.06989383,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13896267,
+     "local_overround": 1.13896267,
+     "power_k": 1.14003,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      1.44,
+      4.2,
+      5.8
+     ],
+     "newton_shin_fair": [
+      0.65131799,
+      0.20613394,
+      0.14254807
+     ],
+     "local_fair": [
+      0.65131799,
+      0.20613394,
+      0.14254807
+     ],
+     "power_fair": [
+      0.66321919,
+      0.19866255,
+      0.13811826
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.05385836,
+     "local_shin_z": 0.05385836,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.10495348,
+     "local_overround": 1.10495348,
+     "power_k": 1.126169,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 13,
+   "code": "周六019",
+   "home": "特鲁瓦",
+   "away": "雷恩",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      3.33,
+      3.65,
+      1.77
+     ],
+     "newton_shin_fair": [
+      0.25643952,
+      0.23109006,
+      0.51247042
+     ],
+     "local_fair": [
+      0.25643952,
+      0.23109006,
+      0.51247042
+     ],
+     "power_fair": [
+      0.25243929,
+      0.227278,
+      0.52028271
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07025826,
+     "local_shin_z": 0.07025826,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13924465,
+     "local_overround": 1.13924465,
+     "power_k": 1.144319,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      1.78,
+      3.75,
+      3.22
+     ],
+     "newton_shin_fair": [
+      0.50947465,
+      0.22412926,
+      0.26639609
+     ],
+     "local_fair": [
+      0.50947465,
+      0.22412926,
+      0.26639609
+     ],
+     "power_fair": [
+      0.51706337,
+      0.22047727,
+      0.26245936
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07014406,
+     "local_shin_z": 0.07014406,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13902343,
+     "local_overround": 1.13902343,
+     "power_k": 1.143903,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      3.2,
+      3.65,
+      1.83
+     ],
+     "newton_shin_fair": [
+      0.27017791,
+      0.23299916,
+      0.49682293
+     ],
+     "local_fair": [
+      0.27017791,
+      0.23299916,
+      0.49682293
+     ],
+     "power_fair": [
+      0.26682872,
+      0.22978815,
+      0.50338313
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06695629,
+     "local_shin_z": 0.06695629,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13292069,
+     "local_overround": 1.13292069,
+     "power_k": 1.135836,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 14,
+   "code": "周六020",
+   "home": "洛里昂",
+   "away": "欧塞尔",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      1.59,
+      3.3,
+      4.82
+     ],
+     "newton_shin_fair": [
+      0.57425441,
+      0.25875447,
+      0.16699112
+     ],
+     "local_fair": [
+      0.57425441,
+      0.25875447,
+      0.16699112
+     ],
+     "power_fair": [
+      0.58539878,
+      0.25193297,
+      0.16266825
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07109853,
+     "local_shin_z": 0.07109853,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13943,
+     "local_overround": 1.13943,
+     "power_k": 1.154675,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      3.02,
+      3.2,
+      2.02
+     ],
+     "newton_shin_fair": [
+      0.28647448,
+      0.26850687,
+      0.44501865
+     ],
+     "local_fair": [
+      0.28647448,
+      0.26850687,
+      0.44501865
+     ],
+     "power_fair": [
+      0.28437926,
+      0.26625195,
+      0.44936879
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06958418,
+     "local_shin_z": 0.06958418,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13867533,
+     "local_overround": 1.13867533,
+     "power_k": 1.137696,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      1.54,
+      3.69,
+      5.5
+     ],
+     "newton_shin_fair": [
+      0.60840674,
+      0.23907839,
+      0.15251487
+     ],
+     "local_fair": [
+      0.60840674,
+      0.23907839,
+      0.15251487
+     ],
+     "power_fair": [
+      0.61771227,
+      0.23301187,
+      0.14927586
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.05208807,
+     "local_shin_z": 0.05208807,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.10217154,
+     "local_overround": 1.10217154,
+     "power_k": 1.115683,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 15,
+   "code": "周六021",
+   "home": "摩纳哥",
+   "away": "尼斯",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      1.72,
+      3.55,
+      3.62
+     ],
+     "newton_shin_fair": [
+      0.52833545,
+      0.23845325,
+      0.2332113
+     ],
+     "local_fair": [
+      0.52833545,
+      0.23845325,
+      0.2332113
+     ],
+     "power_fair": [
+      0.53707174,
+      0.23405429,
+      0.22887397
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.0704087,
+     "local_shin_z": 0.0704087,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13932858,
+     "local_overround": 1.13932858,
+     "power_k": 1.146221,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      3.17,
+      3.6,
+      1.83
+     ],
+     "newton_shin_fair": [
+      0.27095395,
+      0.23466028,
+      0.49438577
+     ],
+     "local_fair": [
+      0.27095395,
+      0.23466028,
+      0.49438577
+     ],
+     "power_fair": [
+      0.26748841,
+      0.23129363,
+      0.50121796
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07036954,
+     "local_shin_z": 0.07036954,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13968328,
+     "local_overround": 1.13968328,
+     "power_k": 1.142969,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      1.97,
+      3.43,
+      3.31
+     ],
+     "newton_shin_fair": [
+      0.47043751,
+      0.25963405,
+      0.26992844
+     ],
+     "local_fair": [
+      0.47043751,
+      0.25963405,
+      0.26992844
+     ],
+     "power_fair": [
+      0.47430113,
+      0.25770123,
+      0.26799764
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.05083756,
+     "local_shin_z": 0.05083756,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.10127421,
+     "local_overround": 1.10127421,
+     "power_k": 1.100112,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  },
+  {
+   "no": 16,
+   "code": "周六022",
+   "home": "葡萄牙体育",
+   "away": "圣克拉拉",
+   "pairs": {
+    "竞彩不让球": {
+     "odds": [
+      1.19,
+      5.2,
+      9.5
+     ],
+     "newton_shin_fair": [
+      0.7794661,
+      0.15098035,
+      0.06955355
+     ],
+     "local_fair": [
+      0.7794661,
+      0.15098035,
+      0.06955355
+     ],
+     "power_fair": [
+      0.80689428,
+      0.13087178,
+      0.06223394
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.07571206,
+     "local_shin_z": 0.07571206,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13790698,
+     "local_overround": 1.13790698,
+     "power_k": 1.23345,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "竞彩让球": {
+     "odds": [
+      1.74,
+      3.65,
+      3.45
+     ],
+     "newton_shin_fair": [
+      0.5221562,
+      0.2312764,
+      0.2465674
+     ],
+     "local_fair": [
+      0.5221562,
+      0.2312764,
+      0.2465674
+     ],
+     "power_fair": [
+      0.53047589,
+      0.22719337,
+      0.24233074
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06996331,
+     "local_shin_z": 0.06996331,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.13854032,
+     "local_overround": 1.13854032,
+     "power_k": 1.144607,
+     "main_dir_agree": true,
+     "match": true
+    },
+    "多公司三向指数锚": {
+     "odds": [
+      1.32,
+      4.47,
+      7.24
+     ],
+     "newton_shin_fair": [
+      0.70692005,
+      0.18755044,
+      0.10552951
+     ],
+     "local_fair": [
+      0.70692005,
+      0.18755044,
+      0.10552951
+     ],
+     "power_fair": [
+      0.72425434,
+      0.17552215,
+      0.10022351
+     ],
+     "max_abs_diff": 0.0,
+     "newton_shin_z": 0.06256841,
+     "local_shin_z": 0.06256841,
+     "shin_z_diff": 0.0,
+     "newton_overround": 1.11941095,
+     "local_overround": 1.11941095,
+     "power_k": 1.162016,
+     "main_dir_agree": true,
+     "match": true
+    }
+   }
+  }
+ ]
+}

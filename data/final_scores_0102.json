@@ -1,0 +1,503 @@
+{
+ "generated_at": "2027-01-02T10:24:43",
+ "rule": "三向模型概率最高类别内取概率最高单一比分；胜平负按不让球模型三向概率最大值",
+ "caliber": "唯一比分为单一比分格最高频代表点，其概率为约 9%~16% 量级（以本批实测为准），不等于高置信判断；不让球胜平负与让球结算集合分列，P1 与 model_hcap 不得混用；周六017 为单约束欠定场，结论仅观察级。",
+ "matches": [
+  {
+   "no": 1,
+   "code": "周六001",
+   "league": "澳超",
+   "home": "悉尼FC",
+   "away": "布里斯班狮吼",
+   "final_score": "1-0",
+   "final_score_prob_pct": 14.77,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 55.34,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.2939,
+    0.249,
+    0.4571
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.2928,
+    0.2606,
+    0.4466
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 11.5,
+   "global_mode": "1-0",
+   "global_mode_prob_pct": 14.77,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 2,
+   "code": "周六002",
+   "league": "意甲",
+   "home": "卡利亚里",
+   "away": "热那亚",
+   "final_score": "1-0",
+   "final_score_prob_pct": 15.01,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 34.81,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.118,
+    0.22,
+    0.662
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.126,
+    0.2222,
+    0.6519
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 7.01,
+   "global_mode": "0-0",
+   "global_mode_prob_pct": 16.06,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 3,
+   "code": "周六003",
+   "league": "西甲",
+   "home": "巴列卡诺",
+   "away": "马德里竞技",
+   "final_score": "0-1",
+   "final_score_prob_pct": 13.17,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 60.43,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.4062,
+    0.2553,
+    0.3385
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.3957,
+    0.255,
+    0.3493
+   ],
+   "cat_runner": "0-2",
+   "cat_runner_prob_pct": 11.79,
+   "global_mode": "0-1",
+   "global_mode_prob_pct": 13.17,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 4,
+   "code": "周六004",
+   "league": "意甲",
+   "home": "佛罗伦萨",
+   "away": "拉齐奥",
+   "final_score": "0-1",
+   "final_score_prob_pct": 9.55,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 48.54,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.5253,
+    0.2242,
+    0.2506
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.5146,
+    0.2278,
+    0.2576
+   ],
+   "cat_runner": "1-2",
+   "cat_runner_prob_pct": 9.5,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 11.38,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 5,
+   "code": "周六005",
+   "league": "意甲",
+   "home": "都灵",
+   "away": "威尼斯",
+   "final_score": "1-0",
+   "final_score_prob_pct": 13.93,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 44.66,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.1941,
+    0.2387,
+    0.5672
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.2045,
+    0.2421,
+    0.5534
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 8.99,
+   "global_mode": "1-0",
+   "global_mode_prob_pct": 13.93,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 6,
+   "code": "周六011",
+   "league": "西甲",
+   "home": "莱万特",
+   "away": "巴伦西亚",
+   "final_score": "1-0",
+   "final_score_prob_pct": 12.48,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 36.35,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.1454,
+    0.2074,
+    0.6472
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.1476,
+    0.2159,
+    0.6365
+   ],
+   "cat_runner": "2-1",
+   "cat_runner_prob_pct": 7.47,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 13.42,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 7,
+   "code": "周六012",
+   "league": "法甲",
+   "home": "布雷斯特",
+   "away": "马赛",
+   "final_score": "0-1",
+   "final_score_prob_pct": 9.94,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 39.33,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.6196,
+    0.2018,
+    0.1787
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.6067,
+    0.2123,
+    0.181
+   ],
+   "cat_runner": "1-2",
+   "cat_runner_prob_pct": 8.5,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 12.48,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 8,
+   "code": "周六013",
+   "league": "意甲",
+   "home": "罗马",
+   "away": "弗洛西诺内",
+   "final_score": "2-1",
+   "final_score_prob_pct": 8.96,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 67.75,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.4621,
+    0.2082,
+    0.3296
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.4689,
+    0.2087,
+    0.3225
+   ],
+   "cat_runner": "3-1",
+   "cat_runner_prob_pct": 7.9,
+   "global_mode": "2-1",
+   "global_mode_prob_pct": 8.96,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 9,
+   "code": "周六015",
+   "league": "西甲",
+   "home": "皇家社会",
+   "away": "奥萨苏纳",
+   "final_score": "1-0",
+   "final_score_prob_pct": 11.42,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 60.78,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.3532,
+    0.2468,
+    0.4
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.3616,
+    0.2462,
+    0.3922
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 10.89,
+   "global_mode": "1-0",
+   "global_mode_prob_pct": 11.42,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 10,
+   "code": "周六016",
+   "league": "意甲",
+   "home": "蒙扎",
+   "away": "AC米兰",
+   "final_score": "0-1",
+   "final_score_prob_pct": 11.89,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 57.12,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.4424,
+    0.2425,
+    0.3151
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.4288,
+    0.2477,
+    0.3235
+   ],
+   "cat_runner": "0-2",
+   "cat_runner_prob_pct": 10.52,
+   "global_mode": "0-1",
+   "global_mode_prob_pct": 11.89,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 11,
+   "code": "周六017",
+   "league": "西甲",
+   "home": "西班牙人",
+   "away": "巴塞罗那",
+   "final_score": "1-3",
+   "final_score_prob_pct": 8.05,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 82.16,
+   "hcap_marked": 2,
+   "hcap_chosen": 2,
+   "P1_pick": "客胜",
+   "P1": [
+    0.3438,
+    0.1941,
+    0.4621
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.3438,
+    0.1941,
+    0.4621
+   ],
+   "cat_runner": "0-3",
+   "cat_runner_prob_pct": 7.8,
+   "global_mode": "1-3",
+   "global_mode_prob_pct": 8.05,
+   "dual_line": false,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 12,
+   "code": "周六018",
+   "league": "法甲",
+   "home": "图卢兹",
+   "away": "昂热",
+   "final_score": "2-0",
+   "final_score_prob_pct": 12.05,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 70.36,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.4621,
+    0.2277,
+    0.3102
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.4674,
+    0.2362,
+    0.2964
+   ],
+   "cat_runner": "1-0",
+   "cat_runner_prob_pct": 10.71,
+   "global_mode": "2-0",
+   "global_mode_prob_pct": 12.05,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 13,
+   "code": "周六019",
+   "league": "法甲",
+   "home": "特鲁瓦",
+   "away": "雷恩",
+   "final_score": "1-2",
+   "final_score_prob_pct": 9.61,
+   "spf_pick": "客胜",
+   "spf_prob_pct": 50.13,
+   "hcap_marked": 1,
+   "hcap_chosen": 1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.5095,
+    0.2241,
+    0.2664
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.4987,
+    0.229,
+    0.2723
+   ],
+   "cat_runner": "0-1",
+   "cat_runner_prob_pct": 9.38,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 11.12,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 14,
+   "code": "周六020",
+   "league": "法甲",
+   "home": "洛里昂",
+   "away": "欧塞尔",
+   "final_score": "1-0",
+   "final_score_prob_pct": 17.09,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 56.43,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.2865,
+    0.2685,
+    0.445
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.292,
+    0.2723,
+    0.4357
+   ],
+   "cat_runner": "2-0",
+   "cat_runner_prob_pct": 12.62,
+   "global_mode": "1-0",
+   "global_mode_prob_pct": 17.09,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 15,
+   "code": "周六021",
+   "league": "法甲",
+   "home": "摩纳哥",
+   "away": "尼斯",
+   "final_score": "1-0",
+   "final_score_prob_pct": 11.17,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 51.68,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "客胜",
+   "P1": [
+    0.271,
+    0.2347,
+    0.4944
+   ],
+   "model_hcap_pick": "客胜",
+   "model_hcap": [
+    0.277,
+    0.2398,
+    0.4832
+   ],
+   "cat_runner": "2-1",
+   "cat_runner_prob_pct": 9.62,
+   "global_mode": "1-1",
+   "global_mode_prob_pct": 11.63,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  },
+  {
+   "no": 16,
+   "code": "周六022",
+   "league": "葡超",
+   "home": "葡萄牙体育",
+   "away": "圣克拉拉",
+   "final_score": "2-0",
+   "final_score_prob_pct": 15.05,
+   "spf_pick": "主胜",
+   "spf_prob_pct": 76.61,
+   "hcap_marked": -1,
+   "hcap_chosen": -1,
+   "P1_pick": "主胜",
+   "P1": [
+    0.5222,
+    0.2313,
+    0.2466
+   ],
+   "model_hcap_pick": "主胜",
+   "model_hcap": [
+    0.5292,
+    0.2368,
+    0.2339
+   ],
+   "cat_runner": "1-0",
+   "cat_runner_prob_pct": 13.08,
+   "global_mode": "2-0",
+   "global_mode_prob_pct": 15.05,
+   "dual_line": true,
+   "rule": "三向模型概率最高类别内取概率最高单一比分"
+  }
+ ]
+}
